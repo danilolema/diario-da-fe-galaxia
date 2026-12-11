@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12 23:32",
+ "atualizado": "10/12 23:42",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.0 · 18 GB livres",
+   "texto": "Carga 0.1 · 18 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "10/12 22:46",
+  "lido": "10/12 23:42",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
