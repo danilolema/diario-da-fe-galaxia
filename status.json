@@ -1,11 +1,11 @@
 {
- "atualizado": "11/12 07:54",
+ "atualizado": "11/12 08:06",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 11/12 07:51 | homem | https://youtu.be/6IP5wcDYkIU 14:08-15:13",
+   "texto": "Editando desde 11/12 08:05 | homem | https://youtu.be/6IP5wcDYkIU 46:31-47:49",
    "orbita": 1,
    "grande": true
   },
@@ -39,15 +39,15 @@
   },
   {
    "nome": "Instagram Homem",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:00",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:11",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:00",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:11",
    "orbita": 3,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.2 · 15 GB livres",
+   "texto": "Carga 5.8 · 15 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "11/12 07:10",
+  "lido": "11/12 08:06",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34069,
-     "posts": 272,
+     "posts": 273,
      "alcance_dias": [
       {
        "dia": "04/12",
@@ -167,7 +167,7 @@
      "seguidores": 2431,
      "d7": 150,
      "d1": 62,
-     "views7": 14538,
+     "views7": 14730,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -188,26 +188,26 @@
       },
       {
        "dia": "08/12",
-       "v": 6441
+       "v": 6449
       },
       {
        "dia": "09/12",
-       "v": 4959
+       "v": 5001
       },
       {
        "dia": "10/12",
-       "v": 3138
+       "v": 3280
       }
      ]
     },
     "estoque": {
-     "videos": 5,
+     "videos": 9,
      "carrosseis": 4,
-     "dias_videos": 0.6,
+     "dias_videos": 1.1,
      "dias_carrosseis": 1.0
     },
     "grade": {
-     "feitos": 0,
+     "feitos": 1,
      "total": 12
     }
    },
@@ -260,7 +260,7 @@
      "seguidores": 2004,
      "d7": 238,
      "d1": 150,
-     "views7": 24663,
+     "views7": 24819,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -281,15 +281,15 @@
       },
       {
        "dia": "08/12",
-       "v": 12120
+       "v": 12209
       },
       {
        "dia": "09/12",
-       "v": 10710
+       "v": 10760
       },
       {
        "dia": "10/12",
-       "v": 1833
+       "v": 1850
       }
      ]
     },
