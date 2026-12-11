@@ -1,11 +1,11 @@
 {
- "atualizado": "11/12 20:20",
+ "atualizado": "11/12 20:30",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "parada",
-   "texto": "Sem corte novo na última rodada",
+   "estado": "trabalhando",
+   "texto": "Editando desde 11/12 16:23 | mulher | https://youtu.be/w7w2aW5FIqM 29:54-31:00",
    "orbita": 1,
    "grande": true
   },
@@ -32,8 +32,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.8 · 14 GB livres",
+   "texto": "Carga 0.7 · 14 GB livres",
    "orbita": 1,
    "grande": false
   },
