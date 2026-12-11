@@ -1,11 +1,11 @@
 {
- "atualizado": "11/12 16:26",
+ "atualizado": "11/12 16:38",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "falha",
-   "texto": "Desistiu de um corte: mulher: https://youtu.be/w7w2aW5FIqM ERRO (3/3) list index out of range",
+   "estado": "parada",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.6 · 14 GB livres",
+   "texto": "Carga 0.2 · 14 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "11/12 15:34",
+  "lido": "11/12 16:30",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34066,
-     "posts": 281,
+     "posts": 282,
      "alcance_dias": [
       {
        "dia": "04/12",
@@ -201,9 +201,9 @@
      ]
     },
     "estoque": {
-     "videos": 7,
+     "videos": 6,
      "carrosseis": 2,
-     "dias_videos": 0.9,
+     "dias_videos": 0.8,
      "dias_carrosseis": 0.5
     },
     "grade": {
@@ -294,9 +294,9 @@
      ]
     },
     "estoque": {
-     "videos": 2,
+     "videos": 6,
      "carrosseis": 2,
-     "dias_videos": 0.2,
+     "dias_videos": 0.8,
      "dias_carrosseis": 0.5
     },
     "grade": {
