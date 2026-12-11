@@ -1,11 +1,11 @@
 {
- "atualizado": "11/12 08:30",
+ "atualizado": "11/12 08:42",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 11/12 08:23 | homem | https://youtu.be/6IP5wcDYkIU 53:58-55:26",
+   "texto": "Editando desde 11/12 08:36 | homem | https://youtu.be/6IP5wcDYkIU 43:08-44:34",
    "orbita": 1,
    "grande": true
   },
@@ -32,8 +32,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -74,15 +74,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "concluiu",
-   "texto": "Baixando normal (1 pedido por pregação)",
+   "estado": "falha",
+   "texto": "YouTube barrou o servidor: sem downloads até 20:34",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.1 · 15 GB livres",
+   "texto": "Carga 5.0 · 15 GB livres",
    "orbita": 1,
    "grande": false
   },
