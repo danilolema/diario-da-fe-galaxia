@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12 16:04",
+ "atualizado": "11/12 16:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -11,8 +11,8 @@
   },
   {
    "nome": "Aprovação",
-   "estado": "esperando",
-   "texto": "4 corte(s) esperando a tua validação",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
@@ -74,15 +74,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "falha",
-   "texto": "YouTube barrou o servidor: sem downloads até 20:34",
+   "estado": "esperando",
+   "texto": "Barrou às 08:34 (aviso até 20:34); downloads liberados seguem pelo WARP",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.3 · 14 GB livres",
+   "texto": "Carga 0.4 · 14 GB livres",
    "orbita": 1,
    "grande": false
   },
