@@ -1,11 +1,11 @@
 {
- "atualizado": "11/12 07:06",
+ "atualizado": "11/12 07:18",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 10/12 23:57 | homem | https://youtu.be/6IP5wcDYkIU 5:06-6:30",
+   "texto": "Editando desde 11/12 07:12 | homem | https://youtu.be/6IP5wcDYkIU 27:14-28:24",
    "orbita": 1,
    "grande": true
   },
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "parado 11/12 07:03",
+   "estado": "concluiu",
+   "texto": "Pregações transcritas e prontas para escolher trechos",
    "orbita": 1,
    "grande": false
   },
@@ -74,15 +74,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "falha",
-   "texto": "YouTube barrou o servidor: sem downloads até 11:57",
+   "estado": "concluiu",
+   "texto": "Baixando normal (1 pedido por pregação)",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.1 · 16 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 3.9 · 15 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "11/12 06:14",
+  "lido": "11/12 07:10",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
