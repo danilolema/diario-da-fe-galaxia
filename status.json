@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12 00:34",
+ "atualizado": "11/12 00:46",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,15 +18,15 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "trabalhando desde 11/12 00:27 | https://www.youtube.com/watch?v=VTLsn4EX1bc",
+   "estado": "falha",
+   "texto": "erro | https://www.youtube.com/watch?v=w7w2aW5FIqM | não baixou o áudio: ERROR: [youtube] w7w2aW5FIqM: Requested format is not available. Use --list-formats fo…",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Carrosséis",
-   "estado": "esperando",
-   "texto": "Sem carrossel na fila (0 publicado(s) hoje): mandar notícias",
+   "estado": "concluiu",
+   "texto": "0 publicado(s) hoje · 4 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 3.3 · 18 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 1.5 · 17 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "10/12 23:42",
+  "lido": "11/12 00:38",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -124,10 +124,6 @@
      "seguidores": 34069,
      "posts": 272,
      "alcance_dias": [
-      {
-       "dia": "03/12",
-       "v": 52
-      },
       {
        "dia": "04/12",
        "v": 45
@@ -151,27 +147,29 @@
       {
        "dia": "09/12",
        "v": 801
+      },
+      {
+       "dia": "10/12",
+       "v": 1637
       }
      ],
-     "alcance7": 2227,
-     "alcance7_ant": 557,
-     "novos7": 44,
-     "novos_d1": 7,
-     "views7": 5357,
-     "views7_ant": 743,
-     "engajadas7": 253
+     "alcance7": 3812,
+     "alcance7_ant": 471,
+     "novos7": 34,
+     "novos_d1": 0,
+     "views7": 9316,
+     "views7_ant": 589,
+     "engajadas7": 381,
+     "d7": 1,
+     "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2431,
      "d7": 150,
      "d1": 62,
-     "views7": 11196,
+     "views7": 13966,
      "views7_ant": 0,
      "views_dias": [
-      {
-       "dia": "03/12",
-       "v": 0
-      },
       {
        "dia": "04/12",
        "v": 0
@@ -190,19 +188,23 @@
       },
       {
        "dia": "08/12",
-       "v": 6365
+       "v": 6406
       },
       {
        "dia": "09/12",
-       "v": 4831
+       "v": 4901
+      },
+      {
+       "dia": "10/12",
+       "v": 2659
       }
      ]
     },
     "estoque": {
      "videos": 5,
-     "carrosseis": 0,
+     "carrosseis": 2,
      "dias_videos": 0.6,
-     "dias_carrosseis": 0.0
+     "dias_carrosseis": 0.5
     },
     "grade": {
      "feitos": 0,
@@ -213,12 +215,8 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18429,
-     "posts": 163,
+     "posts": 161,
      "alcance_dias": [
-      {
-       "dia": "03/12",
-       "v": 342
-      },
       {
        "dia": "04/12",
        "v": 385
@@ -242,27 +240,29 @@
       {
        "dia": "09/12",
        "v": 887
+      },
+      {
+       "dia": "10/12",
+       "v": 918
       }
      ],
-     "alcance7": 4209,
-     "alcance7_ant": 2483,
-     "novos7": 44,
-     "novos_d1": 13,
-     "views7": 6751,
-     "views7_ant": 2931,
-     "engajadas7": 333
+     "alcance7": 4785,
+     "alcance7_ant": 2371,
+     "novos7": 37,
+     "novos_d1": 0,
+     "views7": 7996,
+     "views7_ant": 2805,
+     "engajadas7": 343,
+     "d7": 0,
+     "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2004,
      "d7": 238,
      "d1": 150,
-     "views7": 22090,
+     "views7": 24279,
      "views7_ant": 0,
      "views_dias": [
-      {
-       "dia": "03/12",
-       "v": 0
-      },
       {
        "dia": "04/12",
        "v": 0
@@ -281,19 +281,23 @@
       },
       {
        "dia": "08/12",
-       "v": 11691
+       "v": 11876
       },
       {
        "dia": "09/12",
-       "v": 10399
+       "v": 10595
+      },
+      {
+       "dia": "10/12",
+       "v": 1808
       }
      ]
     },
     "estoque": {
      "videos": 7,
-     "carrosseis": 0,
+     "carrosseis": 2,
      "dias_videos": 0.9,
-     "dias_carrosseis": 0.0
+     "dias_carrosseis": 0.5
     },
     "grade": {
      "feitos": 0,
