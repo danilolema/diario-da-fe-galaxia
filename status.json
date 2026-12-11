@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12 03:20",
+ "atualizado": "11/12 03:32",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -32,8 +32,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.1 · 17 GB livres",
+   "texto": "Carga 0.0 · 17 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "11/12 02:30",
+  "lido": "11/12 03:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -150,16 +150,16 @@
       },
       {
        "dia": "10/12",
-       "v": 1728
+       "v": 1784
       }
      ],
-     "alcance7": 3903,
+     "alcance7": 3959,
      "alcance7_ant": 471,
      "novos7": 34,
      "novos_d1": 0,
-     "views7": 9489,
+     "views7": 9560,
      "views7_ant": 589,
-     "engajadas7": 390,
+     "engajadas7": 393,
      "d7": 1,
      "d7_desde": "10/12"
     },
@@ -243,14 +243,14 @@
       },
       {
        "dia": "10/12",
-       "v": 969
+       "v": 979
       }
      ],
-     "alcance7": 4836,
+     "alcance7": 4846,
      "alcance7_ant": 2371,
      "novos7": 37,
      "novos_d1": 0,
-     "views7": 8073,
+     "views7": 8078,
      "views7_ant": 2805,
      "engajadas7": 343,
      "d7": 0,
