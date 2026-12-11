@@ -1,11 +1,11 @@
 {
- "atualizado": "11/12 16:16",
+ "atualizado": "11/12 16:26",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 11/12 12:32 | mulher | https://youtu.be/w7w2aW5FIqM 29:54-31:00",
+   "estado": "falha",
+   "texto": "Desistiu de um corte: mulher: https://youtu.be/w7w2aW5FIqM ERRO (3/3) list index out of range",
    "orbita": 1,
    "grande": true
   },
@@ -40,14 +40,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "7 de 12 hoje · próxima 16:16",
+   "texto": "8 de 12 hoje · próxima 17:27",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "7 de 12 hoje · próxima 16:16",
+   "texto": "8 de 12 hoje · próxima 17:27",
    "orbita": 3,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.4 · 14 GB livres",
+   "texto": "Carga 0.6 · 14 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -207,7 +207,7 @@
      "dias_carrosseis": 0.5
     },
     "grade": {
-     "feitos": 7,
+     "feitos": 8,
      "total": 12
     }
    },
