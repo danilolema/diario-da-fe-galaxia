@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12 20:30",
+ "atualizado": "11/12 20:42",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -68,21 +68,21 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 20:34",
+   "texto": "0 de 12 hoje · próxima 21:45",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "YouTube",
-   "estado": "esperando",
-   "texto": "Barrou às 08:34 (aviso até 20:34); downloads liberados seguem pelo WARP",
+   "estado": "parada",
+   "texto": "Fechado. Só abre para a pregação que a Central liberar (1 acesso por vídeo)",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.7 · 14 GB livres",
+   "texto": "Carga 0.1 · 14 GB livres",
    "orbita": 1,
    "grande": false
   },
