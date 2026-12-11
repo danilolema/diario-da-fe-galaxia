@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12 00:22",
+ "atualizado": "11/12 00:34",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "falha",
-   "texto": "erro | https://www.youtube.com/watch?v=w7w2aW5FIqM | não baixou o áudio: ERROR: [youtube] w7w2aW5FIqM: Requested format is not available. Use --list-formats fo…",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 11/12 00:27 | https://www.youtube.com/watch?v=VTLsn4EX1bc",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.5 · 18 GB livres",
+   "texto": "Carga 3.3 · 18 GB livres",
    "orbita": 1,
    "grande": false
   },
