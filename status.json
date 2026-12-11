@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12 22:32",
+ "atualizado": "10/12 22:48",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "concluiu",
-   "texto": "Pregações transcritas e prontas para escolher trechos",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 10/12 22:48 | https://www.youtube.com/watch?v=6IP5wcDYkIU",
    "orbita": 1,
    "grande": false
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "YouTube",
-   "estado": "concluiu",
-   "texto": "Baixando normal (1 pedido por pregação)",
+   "estado": "trabalhando",
+   "texto": "Baixando uma pregação do YouTube agora (1 pedido por pregação)",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "10/12 21:50",
+  "lido": "10/12 22:46",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -165,7 +165,7 @@
      "seguidores": 2431,
      "d7": 150,
      "d1": 62,
-     "views7": 11080,
+     "views7": 11196,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -190,11 +190,11 @@
       },
       {
        "dia": "08/12",
-       "v": 6332
+       "v": 6365
       },
       {
        "dia": "09/12",
-       "v": 4748
+       "v": 4831
       }
      ]
     },
@@ -256,7 +256,7 @@
      "seguidores": 2004,
      "d7": 238,
      "d1": 150,
-     "views7": 21541,
+     "views7": 22090,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -281,11 +281,11 @@
       },
       {
        "dia": "08/12",
-       "v": 11403
+       "v": 11691
       },
       {
        "dia": "09/12",
-       "v": 10138
+       "v": 10399
       }
      ]
     },
