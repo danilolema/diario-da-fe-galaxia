@@ -1,11 +1,11 @@
 {
- "atualizado": "10/12 23:42",
+ "atualizado": "10/12 23:58",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "concluiu",
-   "texto": "Último corte: Homem (Prontos), 10/12 às 20:51",
+   "estado": "parada",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
@@ -74,15 +74,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "concluiu",
-   "texto": "Baixando normal (1 pedido por pregação)",
+   "estado": "falha",
+   "texto": "YouTube barrou o servidor: sem downloads até 11:57",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.1 · 18 GB livres",
+   "texto": "Carga 0.8 · 18 GB livres",
    "orbita": 1,
    "grande": false
   },
