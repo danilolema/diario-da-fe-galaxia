@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12 15:04",
+ "atualizado": "11/12 15:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -40,14 +40,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "6 de 12 hoje · próxima 15:05",
+   "texto": "7 de 12 hoje · próxima 16:16",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "6 de 12 hoje · próxima 15:05",
+   "texto": "7 de 12 hoje · próxima 16:16",
    "orbita": 3,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.3 · 13 GB livres",
+   "texto": "Carga 0.2 · 13 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -207,7 +207,7 @@
      "dias_carrosseis": 0.5
     },
     "grade": {
-     "feitos": 6,
+     "feitos": 7,
      "total": 12
     }
    },
