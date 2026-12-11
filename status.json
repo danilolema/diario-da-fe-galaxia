@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12 14:30",
+ "atualizado": "11/12 14:42",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -26,14 +26,14 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "4 publicado(s) hoje · 6 na fila",
+   "texto": "4 publicado(s) hoje · 4 na fila",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -68,7 +68,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 14:40",
+   "texto": "0 de 12 hoje · próxima 15:50",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.5 · 13 GB livres",
+   "texto": "Carga 0.2 · 13 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "11/12 13:42",
+  "lido": "11/12 14:38",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34066,
-     "posts": 278,
+     "posts": 280,
      "alcance_dias": [
       {
        "dia": "04/12",
@@ -202,9 +202,9 @@
     },
     "estoque": {
      "videos": 8,
-     "carrosseis": 3,
+     "carrosseis": 2,
      "dias_videos": 1.0,
-     "dias_carrosseis": 0.8
+     "dias_carrosseis": 0.5
     },
     "grade": {
      "feitos": 6,
@@ -215,7 +215,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18430,
-     "posts": 165,
+     "posts": 166,
      "alcance_dias": [
       {
        "dia": "04/12",
@@ -295,9 +295,9 @@
     },
     "estoque": {
      "videos": 3,
-     "carrosseis": 3,
+     "carrosseis": 2,
      "dias_videos": 0.4,
-     "dias_carrosseis": 0.8
+     "dias_carrosseis": 0.5
     },
     "grade": {
      "feitos": 6,
