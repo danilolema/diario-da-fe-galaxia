@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12 23:58",
+ "atualizado": "11/12 00:10",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -26,49 +26,49 @@
   {
    "nome": "Carrosséis",
    "estado": "esperando",
-   "texto": "Sem carrossel na fila (3 publicado(s) hoje): mandar notícias",
+   "texto": "Sem carrossel na fila (0 publicado(s) hoje): mandar notícias",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Postador",
-   "estado": "concluiu",
-   "texto": "Grade rodando nas duas redes",
+   "estado": "trabalhando",
+   "texto": "Publicando agora",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Instagram Homem",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:45",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.8 · 18 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 1.6 · 18 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -205,7 +205,7 @@
      "dias_carrosseis": 0.0
     },
     "grade": {
-     "feitos": 12,
+     "feitos": 0,
      "total": 12
     }
    },
@@ -296,7 +296,7 @@
      "dias_carrosseis": 0.0
     },
     "grade": {
-     "feitos": 12,
+     "feitos": 0,
      "total": 12
     }
    },
