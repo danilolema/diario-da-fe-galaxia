@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12 07:30",
+ "atualizado": "12/12 07:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -32,8 +32,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 1.6 · 14 GB livres",
+   "texto": "Carga 2.6 · 14 GB livres",
    "orbita": 1,
    "grande": false
   },
