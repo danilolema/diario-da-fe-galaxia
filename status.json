@@ -1,11 +1,11 @@
 {
- "atualizado": "12/12 10:58",
+ "atualizado": "12/12 11:10",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 12/12 10:54 | homem | https://youtu.be/6IP5wcDYkIU 41:24-42:34",
+   "texto": "Editando desde 12/12 11:06 | homem | https://youtu.be/6IP5wcDYkIU 41:24-42:34",
    "orbita": 1,
    "grande": true
   },
@@ -26,7 +26,7 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "2 publicado(s) hoje · 4 na fila",
+   "texto": "2 publicado(s) hoje · 2 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -68,7 +68,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 11:07",
+   "texto": "0 de 12 hoje · próxima 12:18",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.0 · 12 GB livres",
+   "texto": "Carga 3.9 · 12 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 10:14",
+  "lido": "12/12 11:10",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34067,
-     "posts": 290,
+     "posts": 292,
      "alcance_dias": [
       {
        "dia": "05/12",
@@ -202,9 +202,9 @@
     },
     "estoque": {
      "videos": 2,
-     "carrosseis": 2,
+     "carrosseis": 1,
      "dias_videos": 0.2,
-     "dias_carrosseis": 0.5
+     "dias_carrosseis": 0.2
     },
     "grade": {
      "feitos": 3,
@@ -215,7 +215,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18431,
-     "posts": 176,
+     "posts": 178,
      "alcance_dias": [
       {
        "dia": "05/12",
@@ -294,10 +294,10 @@
      ]
     },
     "estoque": {
-     "videos": 1,
-     "carrosseis": 2,
-     "dias_videos": 0.1,
-     "dias_carrosseis": 0.5
+     "videos": 3,
+     "carrosseis": 1,
+     "dias_videos": 0.4,
+     "dias_carrosseis": 0.2
     },
     "grade": {
      "feitos": 3,
