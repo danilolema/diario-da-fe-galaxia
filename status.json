@@ -1,18 +1,18 @@
 {
- "atualizado": "12/12 18:30",
+ "atualizado": "12/12 18:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 12/12 18:25 | homem | https://youtu.be/CbUYgT0WA_0 16:05-16:38",
+   "texto": "Editando desde 12/12 18:39 | homem | https://youtu.be/CbUYgT0WA_0 22:52-23:50",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "4 corte(s) esperando a tua validação",
+   "texto": "5 corte(s) esperando a tua validação",
    "orbita": 1,
    "grande": false
   },
@@ -26,14 +26,14 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "6 publicado(s) hoje · 3 na fila",
+   "texto": "6 publicado(s) hoje · 2 na fila",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Postador",
-   "estado": "concluiu",
-   "texto": "Grade rodando nas duas redes",
+   "estado": "trabalhando",
+   "texto": "Publicando agora",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.0 · 11 GB livres",
+   "texto": "Carga 2.9 · 11 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 17:42",
+  "lido": "12/12 18:38",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -167,7 +167,7 @@
      "seguidores": 2477,
      "d7": 196,
      "d1": 18,
-     "views7": 19150,
+     "views7": 19234,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -184,19 +184,19 @@
       },
       {
        "dia": "08/12",
-       "v": 6650
+       "v": 6660
       },
       {
        "dia": "09/12",
-       "v": 5500
+       "v": 5503
       },
       {
        "dia": "10/12",
-       "v": 4302
+       "v": 4324
       },
       {
        "dia": "11/12",
-       "v": 2698
+       "v": 2747
       }
      ]
     },
@@ -215,7 +215,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18435,
-     "posts": 184,
+     "posts": 186,
      "alcance_dias": [
       {
        "dia": "05/12",
@@ -295,9 +295,9 @@
     },
     "estoque": {
      "videos": 1,
-     "carrosseis": 2,
+     "carrosseis": 1,
      "dias_videos": 0.1,
-     "dias_carrosseis": 0.5
+     "dias_carrosseis": 0.2
     },
     "grade": {
      "feitos": 9,
