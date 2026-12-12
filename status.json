@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12 15:38",
+ "atualizado": "12/12 15:50",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -68,7 +68,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 15:50",
+   "texto": "0 de 12 hoje · próxima 17:01",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 1.9 · 11 GB livres",
+   "texto": "Carga 4.1 · 10 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 14:54",
+  "lido": "12/12 15:50",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34066,
-     "posts": 296,
+     "posts": 297,
      "alcance_dias": [
       {
        "dia": "05/12",
@@ -215,7 +215,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18435,
-     "posts": 182,
+     "posts": 183,
      "alcance_dias": [
       {
        "dia": "05/12",
@@ -260,7 +260,7 @@
      "seguidores": 2084,
      "d7": 318,
      "d1": 30,
-     "views7": 29032,
+     "views7": 29134,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -277,11 +277,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13225
+       "v": 13260
       },
       {
        "dia": "09/12",
-       "v": 11925
+       "v": 11963
       },
       {
        "dia": "10/12",
@@ -289,14 +289,14 @@
       },
       {
        "dia": "11/12",
-       "v": 1959
+       "v": 1988
       }
      ]
     },
     "estoque": {
-     "videos": 3,
+     "videos": 2,
      "carrosseis": 0,
-     "dias_videos": 0.4,
+     "dias_videos": 0.2,
      "dias_carrosseis": 0.0
     },
     "grade": {
