@@ -1,11 +1,11 @@
 {
- "atualizado": "12/12 06:20",
+ "atualizado": "12/12 06:30",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "parada",
-   "texto": "Sem corte novo na última rodada",
+   "estado": "trabalhando",
+   "texto": "Editando desde 11/12 16:23 | mulher | https://youtu.be/w7w2aW5FIqM 29:54-31:00",
    "orbita": 1,
    "grande": true
   },
@@ -32,8 +32,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 1.2 · 14 GB livres",
+   "texto": "Carga 1.1 · 14 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 05:34",
+  "lido": "12/12 06:30",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -157,7 +157,7 @@
      "alcance7_ant": 446,
      "novos7": 42,
      "novos_d1": 0,
-     "views7": 13965,
+     "views7": 13968,
      "views7_ant": 554,
      "engajadas7": 525,
      "d7": -4,
@@ -167,7 +167,7 @@
      "seguidores": 2459,
      "d7": 178,
      "d1": 28,
-     "views7": 18615,
+     "views7": 18639,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -192,11 +192,11 @@
       },
       {
        "dia": "10/12",
-       "v": 4182
+       "v": 4183
       },
       {
        "dia": "11/12",
-       "v": 2320
+       "v": 2343
       }
      ]
     },
@@ -260,7 +260,7 @@
      "seguidores": 2054,
      "d7": 288,
      "d1": 50,
-     "views7": 28522,
+     "views7": 28551,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -277,11 +277,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13078
+       "v": 13085
       },
       {
        "dia": "09/12",
-       "v": 11719
+       "v": 11726
       },
       {
        "dia": "10/12",
@@ -289,7 +289,7 @@
       },
       {
        "dia": "11/12",
-       "v": 1818
+       "v": 1833
       }
      ]
     },
