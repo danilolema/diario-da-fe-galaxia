@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12 20:24",
+ "atualizado": "12/12 20:36",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -68,7 +68,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 20:34",
+   "texto": "0 de 12 hoje · próxima 21:45",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.1 · 11 GB livres",
+   "texto": "Carga 0.0 · 11 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 19:34",
+  "lido": "12/12 20:30",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34066,
-     "posts": 301,
+     "seguidores": 34067,
+     "posts": 302,
      "alcance_dias": [
       {
        "dia": "05/12",
@@ -160,14 +160,14 @@
      "views7": 13969,
      "views7_ant": 554,
      "engajadas7": 525,
-     "d7": -2,
+     "d7": -1,
      "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2477,
      "d7": 196,
      "d1": 18,
-     "views7": 19234,
+     "views7": 19332,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -184,26 +184,26 @@
       },
       {
        "dia": "08/12",
-       "v": 6660
+       "v": 6668
       },
       {
        "dia": "09/12",
-       "v": 5503
+       "v": 5511
       },
       {
        "dia": "10/12",
-       "v": 4324
+       "v": 4359
       },
       {
        "dia": "11/12",
-       "v": 2747
+       "v": 2794
       }
      ]
     },
     "estoque": {
-     "videos": 2,
+     "videos": 1,
      "carrosseis": 1,
-     "dias_videos": 0.2,
+     "dias_videos": 0.1,
      "dias_carrosseis": 0.2
     },
     "grade": {
@@ -214,7 +214,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18434,
+     "seguidores": 18433,
      "posts": 187,
      "alcance_dias": [
       {
@@ -253,7 +253,7 @@
      "views7": 9542,
      "views7_ant": 2894,
      "engajadas7": 363,
-     "d7": 5,
+     "d7": 4,
      "d7_desde": "10/12"
     },
     "tiktok": {
