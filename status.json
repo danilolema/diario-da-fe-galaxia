@@ -1,18 +1,18 @@
 {
- "atualizado": "12/12 08:16",
+ "atualizado": "12/12 08:28",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 12/12 08:13 | homem | https://youtu.be/6IP5wcDYkIU 50:36-51:11",
+   "texto": "Editando desde 12/12 08:20 | mulher | https://youtu.be/VTLsn4EX1bc 16:51-17:47",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "1 corte(s) esperando a tua validação",
+   "texto": "2 corte(s) esperando a tua validação",
    "orbita": 1,
    "grande": false
   },
@@ -53,15 +53,15 @@
   },
   {
    "nome": "Instagram Mulher",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:25",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:36",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:25",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:36",
    "orbita": 2,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.4 · 14 GB livres",
+   "texto": "Carga 9.7 · 13 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 07:26",
+  "lido": "12/12 08:22",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34064,
-     "posts": 288,
+     "seguidores": 34065,
+     "posts": 289,
      "alcance_dias": [
       {
        "dia": "05/12",
@@ -160,14 +160,14 @@
      "views7": 13968,
      "views7_ant": 554,
      "engajadas7": 525,
-     "d7": -4,
+     "d7": -3,
      "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2459,
      "d7": 178,
      "d1": 28,
-     "views7": 18639,
+     "views7": 18699,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -184,26 +184,26 @@
       },
       {
        "dia": "08/12",
-       "v": 6618
+       "v": 6625
       },
       {
        "dia": "09/12",
-       "v": 5495
+       "v": 5497
       },
       {
        "dia": "10/12",
-       "v": 4183
+       "v": 4184
       },
       {
        "dia": "11/12",
-       "v": 2343
+       "v": 2393
       }
      ]
     },
     "estoque": {
-     "videos": 4,
+     "videos": 3,
      "carrosseis": 0,
-     "dias_videos": 0.5,
+     "dias_videos": 0.4,
      "dias_carrosseis": 0.0
     },
     "grade": {
@@ -260,7 +260,7 @@
      "seguidores": 2054,
      "d7": 288,
      "d1": 50,
-     "views7": 28551,
+     "views7": 28668,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -277,19 +277,19 @@
       },
       {
        "dia": "08/12",
-       "v": 13085
+       "v": 13126
       },
       {
        "dia": "09/12",
-       "v": 11726
+       "v": 11758
       },
       {
        "dia": "10/12",
-       "v": 1907
+       "v": 1919
       },
       {
        "dia": "11/12",
-       "v": 1833
+       "v": 1865
       }
      ]
     },
@@ -300,7 +300,7 @@
      "dias_carrosseis": 0.0
     },
     "grade": {
-     "feitos": 0,
+     "feitos": 1,
      "total": 12
     }
    },
