@@ -1,11 +1,11 @@
 {
- "atualizado": "12/12 10:26",
+ "atualizado": "12/12 10:36",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 12/12 10:15 | homem | https://youtu.be/6IP5wcDYkIU 50:36-51:11",
+   "texto": "Editando desde 12/12 10:31 | homem | https://youtu.be/6IP5wcDYkIU 44:41-45:26",
    "orbita": 1,
    "grande": true
   },
@@ -26,28 +26,28 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "0 publicado(s) hoje · 4 na fila",
+   "texto": "1 publicado(s) hoje · 4 na fila",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "2 de 12 hoje · próxima 10:22",
+   "texto": "3 de 12 hoje · próxima 11:33",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "2 de 12 hoje · próxima 10:22",
+   "texto": "3 de 12 hoje · próxima 11:33",
    "orbita": 3,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 4.2 · 12 GB livres",
+   "texto": "Carga 9.0 · 12 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -207,7 +207,7 @@
      "dias_carrosseis": 0.5
     },
     "grade": {
-     "feitos": 2,
+     "feitos": 3,
      "total": 12
     }
    },
