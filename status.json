@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12 04:32",
+ "atualizado": "12/12 04:44",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 03:42",
+  "lido": "12/12 04:38",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -157,7 +157,7 @@
      "alcance7_ant": 446,
      "novos7": 42,
      "novos_d1": 0,
-     "views7": 13938,
+     "views7": 13942,
      "views7_ant": 554,
      "engajadas7": 525,
      "d7": -4,
@@ -167,7 +167,7 @@
      "seguidores": 2459,
      "d7": 178,
      "d1": 28,
-     "views7": 18554,
+     "views7": 18615,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -184,19 +184,19 @@
       },
       {
        "dia": "08/12",
-       "v": 6617
+       "v": 6618
       },
       {
        "dia": "09/12",
-       "v": 5491
+       "v": 5495
       },
       {
        "dia": "10/12",
-       "v": 4179
+       "v": 4182
       },
       {
        "dia": "11/12",
-       "v": 2267
+       "v": 2320
       }
      ]
     },
@@ -214,7 +214,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18430,
+     "seguidores": 18429,
      "posts": 174,
      "alcance_dias": [
       {
@@ -243,24 +243,24 @@
       },
       {
        "dia": "11/12",
-       "v": 1056
+       "v": 1061
       }
      ],
-     "alcance7": 5533,
+     "alcance7": 5538,
      "alcance7_ant": 2473,
      "novos7": 43,
      "novos_d1": 0,
-     "views7": 9525,
+     "views7": 9534,
      "views7_ant": 2894,
      "engajadas7": 363,
-     "d7": 1,
+     "d7": 0,
      "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2054,
      "d7": 288,
      "d1": 50,
-     "views7": 28486,
+     "views7": 28522,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -277,11 +277,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13067
+       "v": 13078
       },
       {
        "dia": "09/12",
-       "v": 11706
+       "v": 11719
       },
       {
        "dia": "10/12",
@@ -289,7 +289,7 @@
       },
       {
        "dia": "11/12",
-       "v": 1806
+       "v": 1818
       }
      ]
     },
