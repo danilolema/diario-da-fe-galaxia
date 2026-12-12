@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12 20:12",
+ "atualizado": "12/12 20:24",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -54,14 +54,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "10 de 12 hoje · próxima 20:14",
+   "texto": "10 de 12 hoje · próxima 21:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "10 de 12 hoje · próxima 20:14",
+   "texto": "10 de 12 hoje · próxima 21:25",
    "orbita": 2,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.3 · 11 GB livres",
+   "texto": "Carga 0.1 · 11 GB livres",
    "orbita": 1,
    "grande": false
   },
