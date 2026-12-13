@@ -1,11 +1,11 @@
 {
- "atualizado": "12/12 23:08",
+ "atualizado": "12/12 23:18",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "concluiu",
-   "texto": "Último corte: Homem (Teste), 12/12 às 18:59",
+   "estado": "trabalhando",
+   "texto": "Editando desde 12/12 18:59 | homem | https://youtu.be/CbUYgT0WA_0 34:08-35:26",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.2 · 11 GB livres",
+   "texto": "Carga 0.3 · 11 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "12/12 22:22",
+  "lido": "12/12 23:18",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -260,7 +260,7 @@
      "seguidores": 2084,
      "d7": 318,
      "d1": 30,
-     "views7": 29546,
+     "views7": 29601,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -277,11 +277,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13557
+       "v": 13583
       },
       {
        "dia": "09/12",
-       "v": 12029
+       "v": 12046
       },
       {
        "dia": "10/12",
@@ -289,7 +289,7 @@
       },
       {
        "dia": "11/12",
-       "v": 2032
+       "v": 2044
       }
      ]
     },
