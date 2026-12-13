@@ -1,5 +1,5 @@
 {
- "atualizado": "13/12 17:56",
+ "atualizado": "13/12 18:08",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -26,7 +26,7 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "6 publicado(s) hoje · 5 na fila",
+   "texto": "6 publicado(s) hoje · 3 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "13/12 17:02",
+  "lido": "13/12 17:58",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34068,
-     "posts": 314,
+     "posts": 316,
      "alcance_dias": [
       {
        "dia": "06/12",
@@ -202,9 +202,9 @@
     },
     "estoque": {
      "videos": 2,
-     "carrosseis": 2,
+     "carrosseis": 1,
      "dias_videos": 0.2,
-     "dias_carrosseis": 0.5
+     "dias_carrosseis": 0.2
     },
     "grade": {
      "feitos": 9,
@@ -214,8 +214,8 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18434,
-     "posts": 197,
+     "seguidores": 18435,
+     "posts": 199,
      "alcance_dias": [
       {
        "dia": "06/12",
@@ -253,14 +253,14 @@
      "views7": 11879,
      "views7_ant": 2784,
      "engajadas7": 411,
-     "d7": 5,
+     "d7": 6,
      "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2099,
      "d7": 333,
      "d1": 15,
-     "views7": 33050,
+     "views7": 33259,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -273,11 +273,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13734
+       "v": 13765
       },
       {
        "dia": "09/12",
-       "v": 12165
+       "v": 12182
       },
       {
        "dia": "10/12",
@@ -285,19 +285,19 @@
       },
       {
        "dia": "11/12",
-       "v": 2080
+       "v": 2085
       },
       {
        "dia": "12/12",
-       "v": 3140
+       "v": 3296
       }
      ]
     },
     "estoque": {
      "videos": 2,
-     "carrosseis": 3,
+     "carrosseis": 2,
      "dias_videos": 0.2,
-     "dias_carrosseis": 0.8
+     "dias_carrosseis": 0.5
     },
     "grade": {
      "feitos": 9,
