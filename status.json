@@ -1,18 +1,18 @@
 {
- "atualizado": "13/12 10:36",
+ "atualizado": "13/12 10:48",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 13/12 10:36 | mulher | https://youtu.be/rvgZkigN0sQ 30:42-31:27",
+   "estado": "concluiu",
+   "texto": "Último corte: Mulher (Teste), 13/12 às 10:44",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "6 corte(s) esperando a tua validação",
+   "texto": "9 corte(s) esperando a tua validação",
    "orbita": 1,
    "grande": false
   },
