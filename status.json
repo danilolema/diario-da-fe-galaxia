@@ -1,11 +1,11 @@
 {
- "atualizado": "12/12 21:34",
+ "atualizado": "12/12 21:44",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 12/12 18:59 | homem | https://youtu.be/CbUYgT0WA_0 34:08-35:26",
+   "estado": "concluiu",
+   "texto": "Último corte: Homem (Teste), 12/12 às 18:59",
    "orbita": 1,
    "grande": true
   },
