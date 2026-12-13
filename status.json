@@ -1,11 +1,11 @@
 {
- "atualizado": "13/12 09:26",
+ "atualizado": "13/12 09:38",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "concluiu",
-   "texto": "Último corte: Homem (Teste), 13/12 às 09:01",
+   "texto": "Último corte: Mulher (Prontos), 13/12 às 09:30",
    "orbita": 1,
    "grande": true
   },
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "concluiu",
-   "texto": "Pregações transcritas e prontas para escolher trechos",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 13/12 09:36 | https://www.youtube.com/watch?v=rvgZkigN0sQ",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.8 · 9 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 3.5 · 9 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "13/12 08:38",
+  "lido": "13/12 09:34",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34068,
-     "posts": 305,
+     "posts": 306,
      "alcance_dias": [
       {
        "dia": "06/12",
@@ -167,7 +167,7 @@
      "seguidores": 2477,
      "d7": 196,
      "d1": 18,
-     "views7": 21721,
+     "views7": 21850,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -180,30 +180,30 @@
       },
       {
        "dia": "08/12",
-       "v": 6698
+       "v": 6705
       },
       {
        "dia": "09/12",
-       "v": 5533
+       "v": 5573
       },
       {
        "dia": "10/12",
-       "v": 4443
+       "v": 4447
       },
       {
        "dia": "11/12",
-       "v": 2859
+       "v": 2860
       },
       {
        "dia": "12/12",
-       "v": 2188
+       "v": 2265
       }
      ]
     },
     "estoque": {
-     "videos": 4,
+     "videos": 5,
      "carrosseis": 4,
-     "dias_videos": 0.5,
+     "dias_videos": 0.6,
      "dias_carrosseis": 1.0
     },
     "grade": {
