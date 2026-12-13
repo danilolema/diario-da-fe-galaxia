@@ -1,5 +1,5 @@
 {
- "atualizado": "13/12 14:06",
+ "atualizado": "13/12 14:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -26,7 +26,7 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "3 publicado(s) hoje · 7 na fila",
+   "texto": "3 publicado(s) hoje · 6 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "13/12 13:18",
+  "lido": "13/12 14:14",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34067,
-     "posts": 310,
+     "seguidores": 34068,
+     "posts": 312,
      "alcance_dias": [
       {
        "dia": "06/12",
@@ -160,7 +160,7 @@
      "views7": 17128,
      "views7_ant": 517,
      "engajadas7": 563,
-     "d7": -1,
+     "d7": 0,
      "d7_desde": "10/12"
     },
     "tiktok": {
@@ -202,9 +202,9 @@
     },
     "estoque": {
      "videos": 4,
-     "carrosseis": 3,
+     "carrosseis": 2,
      "dias_videos": 0.5,
-     "dias_carrosseis": 0.8
+     "dias_carrosseis": 0.5
     },
     "grade": {
      "feitos": 6,
@@ -260,7 +260,7 @@
      "seguidores": 2099,
      "d7": 333,
      "d1": 15,
-     "views7": 32612,
+     "views7": 32836,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -273,23 +273,23 @@
       },
       {
        "dia": "08/12",
-       "v": 13669
+       "v": 13703
       },
       {
        "dia": "09/12",
-       "v": 12128
+       "v": 12150
       },
       {
        "dia": "10/12",
-       "v": 1930
+       "v": 1931
       },
       {
        "dia": "11/12",
-       "v": 2062
+       "v": 2072
       },
       {
        "dia": "12/12",
-       "v": 2823
+       "v": 2980
       }
      ]
     },
