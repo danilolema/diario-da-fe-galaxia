@@ -1,18 +1,18 @@
 {
- "atualizado": "14/12 06:52",
+ "atualizado": "14/12 07:02",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "concluiu",
-   "texto": "Último corte: Homem (Teste), 14/12 às 06:33",
+   "estado": "falha",
+   "texto": "Desistiu de um corte: homem: https://youtu.be/CbUYgT0WA_0 ERRO (3/3) YouTube fechado: corte do YouTube só sai de pregação guardada (regra 11/12)",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "5 corte(s) esperando a tua validação",
+   "texto": "4 corte(s) esperando a tua validação",
    "orbita": 1,
    "grande": false
   },
@@ -26,7 +26,7 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "0 publicado(s) hoje · 1 na fila",
+   "texto": "0 publicado(s) hoje · 8 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 1.5 · 8 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.4 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "14/12 06:06",
+  "lido": "14/12 07:02",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -150,14 +150,14 @@
       },
       {
        "dia": "13/12",
-       "v": 1430
+       "v": 1436
       }
      ],
-     "alcance7": 8711,
+     "alcance7": 8717,
      "alcance7_ant": 344,
      "novos7": 56,
      "novos_d1": 0,
-     "views7": 20739,
+     "views7": 20838,
      "views7_ant": 437,
      "engajadas7": 600,
      "d7": -4,
@@ -202,9 +202,9 @@
     },
     "estoque": {
      "videos": 2,
-     "carrosseis": 0,
+     "carrosseis": 4,
      "dias_videos": 0.2,
-     "dias_carrosseis": 0.0
+     "dias_carrosseis": 1.0
     },
     "grade": {
      "feitos": 0,
@@ -243,14 +243,14 @@
       },
       {
        "dia": "13/12",
-       "v": 1452
+       "v": 1468
       }
      ],
-     "alcance7": 8096,
+     "alcance7": 8112,
      "alcance7_ant": 2132,
      "novos7": 55,
      "novos_d1": 0,
-     "views7": 14226,
+     "views7": 14246,
      "views7_ant": 2511,
      "engajadas7": 453,
      "d7": 4,
@@ -260,7 +260,7 @@
      "seguidores": 2099,
      "d7": 333,
      "d1": 15,
-     "views7": 35830,
+     "views7": 35899,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -269,11 +269,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13877
+       "v": 13886
       },
       {
        "dia": "09/12",
-       "v": 12275
+       "v": 12280
       },
       {
        "dia": "10/12",
@@ -281,23 +281,23 @@
       },
       {
        "dia": "11/12",
-       "v": 2161
+       "v": 2167
       },
       {
        "dia": "12/12",
-       "v": 3852
+       "v": 3864
       },
       {
        "dia": "13/12",
-       "v": 1724
+       "v": 1761
       }
      ]
     },
     "estoque": {
-     "videos": 1,
-     "carrosseis": 1,
-     "dias_videos": 0.1,
-     "dias_carrosseis": 0.2
+     "videos": 6,
+     "carrosseis": 4,
+     "dias_videos": 0.8,
+     "dias_carrosseis": 1.0
     },
     "grade": {
      "feitos": 0,
