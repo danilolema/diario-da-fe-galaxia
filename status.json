@@ -1,11 +1,11 @@
 {
- "atualizado": "14/12 19:02",
+ "atualizado": "14/12 19:14",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 14/12 19:00 | homem | https://youtu.be/-OANTTqQXw8 19:15-20:02",
+   "texto": "Editando desde 14/12 19:09 | mulher | https://youtu.be/m0nWv1N1hLU 35:55-36:43",
    "orbita": 1,
    "grande": true
   },
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "trabalhando desde 14/12 18:56 | https://www.youtube.com/watch?v=JuMn1rIEBvE | pedaço 20:00 de 1:10:42",
+   "estado": "concluiu",
+   "texto": "Pregações transcritas e prontas para escolher trechos",
    "orbita": 1,
    "grande": false
   },
@@ -32,36 +32,36 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:49",
+   "texto": "10 de 12 hoje · próxima 19:49",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:49",
+   "texto": "10 de 12 hoje · próxima 19:49",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:03",
+   "texto": "10 de 12 hoje · próxima 20:14",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:03",
+   "texto": "10 de 12 hoje · próxima 20:14",
    "orbita": 2,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 4.8 · 8 GB livres",
+   "texto": "Carga 3.4 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "14/12 18:14",
+  "lido": "14/12 19:10",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34070,
-     "posts": 332,
+     "seguidores": 34067,
+     "posts": 333,
      "alcance_dias": [
       {
        "dia": "07/12",
@@ -160,7 +160,7 @@
      "views7": 20867,
      "views7_ant": 437,
      "engajadas7": 600,
-     "d7": 2,
+     "d7": -1,
      "d7_desde": "10/12"
     },
     "tiktok": {
@@ -201,13 +201,13 @@
      ]
     },
     "estoque": {
-     "videos": 12,
+     "videos": 13,
      "carrosseis": 1,
-     "dias_videos": 1.5,
+     "dias_videos": 1.6,
      "dias_carrosseis": 0.2
     },
     "grade": {
-     "feitos": 9,
+     "feitos": 10,
      "total": 12
     }
    },
@@ -215,7 +215,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18430,
-     "posts": 215,
+     "posts": 216,
      "alcance_dias": [
       {
        "dia": "07/12",
@@ -294,13 +294,13 @@
      ]
     },
     "estoque": {
-     "videos": 6,
+     "videos": 7,
      "carrosseis": 1,
-     "dias_videos": 0.8,
+     "dias_videos": 0.9,
      "dias_carrosseis": 0.2
     },
     "grade": {
-     "feitos": 9,
+     "feitos": 10,
      "total": 12
     }
    },
