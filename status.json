@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12 10:22",
+ "atualizado": "14/12 10:34",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -26,7 +26,7 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "0 publicado(s) hoje · 8 na fila",
+   "texto": "1 publicado(s) hoje · 8 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -40,14 +40,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "2 de 12 hoje · próxima 10:22",
+   "texto": "3 de 12 hoje · próxima 11:33",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "2 de 12 hoje · próxima 10:22",
+   "texto": "3 de 12 hoje · próxima 11:33",
    "orbita": 3,
    "grande": true
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 3.0 · 6 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.2 · 6 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -207,7 +207,7 @@
      "dias_carrosseis": 1.0
     },
     "grade": {
-     "feitos": 2,
+     "feitos": 3,
      "total": 12
     }
    },
