@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12 07:24",
+ "atualizado": "14/12 07:36",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "concluiu",
-   "texto": "Pregações transcritas e prontas para escolher trechos",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 14/12 07:36 | https://www.youtube.com/watch?v=-OANTTqQXw8",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.0 · 8 GB livres",
+   "texto": "Carga 1.7 · 7 GB livres",
    "orbita": 1,
    "grande": false
   },
