@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12 04:02",
+ "atualizado": "14/12 04:14",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.4 · 8 GB livres",
+   "texto": "Carga 0.2 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "14/12 03:18",
+  "lido": "14/12 04:14",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -150,17 +150,16 @@
       },
       {
        "dia": "13/12",
-       "v": 1420
+       "v": 1424
       }
      ],
-     "alcance7": 8701,
+     "alcance7": 8705,
      "alcance7_ant": 344,
      "novos7": 56,
      "novos_d1": 0,
-     "views7": null,
-     "views7_ant": null,
+     "views7": 20737,
+     "views7_ant": 437,
      "engajadas7": 600,
-     "views_erro": "An unexpected error has occurred. Please retry your request later.",
      "d7": -2,
      "d7_desde": "10/12"
     },
@@ -168,7 +167,7 @@
      "seguidores": 2487,
      "d7": 206,
      "d1": 10,
-     "views7": 24393,
+     "views7": 24433,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -177,15 +176,15 @@
       },
       {
        "dia": "08/12",
-       "v": 6772
+       "v": 6773
       },
       {
        "dia": "09/12",
-       "v": 5680
+       "v": 5681
       },
       {
        "dia": "10/12",
-       "v": 4456
+       "v": 4457
       },
       {
        "dia": "11/12",
@@ -193,11 +192,11 @@
       },
       {
        "dia": "12/12",
-       "v": 2920
+       "v": 2923
       },
       {
        "dia": "13/12",
-       "v": 1690
+       "v": 1724
       }
      ]
     },
@@ -244,17 +243,16 @@
       },
       {
        "dia": "13/12",
-       "v": 1446
+       "v": 1452
       }
      ],
-     "alcance7": 8090,
+     "alcance7": 8096,
      "alcance7_ant": 2132,
      "novos7": 55,
      "novos_d1": 0,
-     "views7": null,
-     "views7_ant": null,
+     "views7": 14225,
+     "views7_ant": 2511,
      "engajadas7": 453,
-     "views_erro": "An unexpected error has occurred. Please retry your request later.",
      "d7": 6,
      "d7_desde": "10/12"
     },
