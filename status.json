@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12 01:16",
+ "atualizado": "14/12 01:27",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -116,50 +116,20 @@
   }
  ],
  "metricas": {
-  "lido": "14/12 00:30",
+  "lido": "14/12 01:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34066,
      "posts": 320,
-     "alcance_dias": [
-      {
-       "dia": "07/12",
-       "v": 44
-      },
-      {
-       "dia": "08/12",
-       "v": 1193
-      },
-      {
-       "dia": "09/12",
-       "v": 801
-      },
-      {
-       "dia": "10/12",
-       "v": 1825
-      },
-      {
-       "dia": "11/12",
-       "v": 2152
-      },
-      {
-       "dia": "12/12",
-       "v": 1266
-      },
-      {
-       "dia": "13/12",
-       "v": 1398
-      }
-     ],
-     "alcance7": 8679,
-     "alcance7_ant": 344,
+     "alcance_erro": "An unexpected error has occurred. Please retry your request later.",
      "novos7": 56,
      "novos_d1": 0,
-     "views7": 20664,
-     "views7_ant": 437,
-     "engajadas7": 600,
+     "views7": null,
+     "views7_ant": null,
+     "engajadas7": null,
+     "views_erro": "An unexpected error has occurred. Please retry your request later.",
      "d7": -2,
      "d7_desde": "10/12"
     },
@@ -216,43 +186,13 @@
     "instagram": {
      "seguidores": 18436,
      "posts": 203,
-     "alcance_dias": [
-      {
-       "dia": "07/12",
-       "v": 283
-      },
-      {
-       "dia": "08/12",
-       "v": 1920
-      },
-      {
-       "dia": "09/12",
-       "v": 887
-      },
-      {
-       "dia": "10/12",
-       "v": 995
-      },
-      {
-       "dia": "11/12",
-       "v": 1068
-      },
-      {
-       "dia": "12/12",
-       "v": 1491
-      },
-      {
-       "dia": "13/12",
-       "v": 1444
-      }
-     ],
-     "alcance7": 8088,
-     "alcance7_ant": 2132,
+     "alcance_erro": "An unexpected error has occurred. Please retry your request later.",
      "novos7": 55,
      "novos_d1": 0,
-     "views7": 14209,
-     "views7_ant": 2511,
+     "views7": null,
+     "views7_ant": null,
      "engajadas7": 453,
+     "views_erro": "An unexpected error has occurred. Please retry your request later.",
      "d7": 7,
      "d7_desde": "10/12"
     },
@@ -260,7 +200,7 @@
      "seguidores": 2099,
      "d7": 333,
      "d1": 15,
-     "views7": 35123,
+     "views7": 35616,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -269,11 +209,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13832
+       "v": 13859
       },
       {
        "dia": "09/12",
-       "v": 12246
+       "v": 12264
       },
       {
        "dia": "10/12",
@@ -281,15 +221,15 @@
       },
       {
        "dia": "11/12",
-       "v": 2126
+       "v": 2153
       },
       {
        "dia": "12/12",
-       "v": 3618
+       "v": 3768
       },
       {
        "dia": "13/12",
-       "v": 1360
+       "v": 1631
       }
      ]
     },
