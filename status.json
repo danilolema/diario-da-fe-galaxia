@@ -1,18 +1,18 @@
 {
- "atualizado": "14/12 19:48",
+ "atualizado": "14/12 20:00",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 14/12 19:47 | mulher | https://youtu.be/m0nWv1N1hLU 43:03-43:40",
+   "texto": "Editando desde 14/12 19:57 | homem | https://youtu.be/CbUYgT0WA_0 21:30-22:36",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "esperando",
-   "texto": "3 corte(s) segurado(s) para conferência",
+   "estado": "trabalhando",
+   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
    "orbita": 1,
    "grande": false
   },
@@ -40,14 +40,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "10 de 12 hoje · próxima 19:49",
+   "texto": "11 de 12 hoje · próxima 21:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "10 de 12 hoje · próxima 19:49",
+   "texto": "11 de 12 hoje · próxima 21:00",
    "orbita": 3,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.1 · 8 GB livres",
+   "texto": "Carga 3.8 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -207,7 +207,7 @@
      "dias_carrosseis": 0.2
     },
     "grade": {
-     "feitos": 10,
+     "feitos": 11,
      "total": 12
     }
    },
