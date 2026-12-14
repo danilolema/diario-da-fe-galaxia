@@ -1,18 +1,18 @@
 {
- "atualizado": "14/12 05:56",
+ "atualizado": "14/12 06:06",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "concluiu",
-   "texto": "Último corte: Mulher (Teste), 13/12 às 23:34",
+   "estado": "trabalhando",
+   "texto": "Editando desde 13/12 23:34 | mulher | https://youtu.be/rvgZkigN0sQ 27:34-28:16",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "9 corte(s) esperando a tua validação",
+   "texto": "4 corte(s) esperando a tua validação",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.3 · 8 GB livres",
+   "texto": "Carga 0.2 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,12 +116,12 @@
   }
  ],
  "metricas": {
-  "lido": "14/12 05:10",
+  "lido": "14/12 06:06",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34065,
+     "seguidores": 34064,
      "posts": 320,
      "alcance_dias": [
       {
@@ -150,24 +150,24 @@
       },
       {
        "dia": "13/12",
-       "v": 1424
+       "v": 1430
       }
      ],
-     "alcance7": 8705,
+     "alcance7": 8711,
      "alcance7_ant": 344,
      "novos7": 56,
      "novos_d1": 0,
-     "views7": 20737,
+     "views7": 20739,
      "views7_ant": 437,
      "engajadas7": 600,
-     "d7": -3,
+     "d7": -4,
      "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2487,
      "d7": 206,
      "d1": 10,
-     "views7": 24433,
+     "views7": 24441,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -184,7 +184,7 @@
       },
       {
        "dia": "10/12",
-       "v": 4457
+       "v": 4458
       },
       {
        "dia": "11/12",
@@ -196,7 +196,7 @@
       },
       {
        "dia": "13/12",
-       "v": 1724
+       "v": 1731
       }
      ]
     },
@@ -214,7 +214,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18435,
+     "seguidores": 18433,
      "posts": 203,
      "alcance_dias": [
       {
@@ -250,10 +250,10 @@
      "alcance7_ant": 2132,
      "novos7": 55,
      "novos_d1": 0,
-     "views7": 14225,
+     "views7": 14226,
      "views7_ant": 2511,
      "engajadas7": 453,
-     "d7": 6,
+     "d7": 4,
      "d7_desde": "10/12"
     },
     "tiktok": {
