@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12 12:36",
+ "atualizado": "14/12 12:46",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -40,14 +40,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "4 de 12 hoje · próxima 12:44",
+   "texto": "4 de 12 hoje · próxima 13:55",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "4 de 12 hoje · próxima 12:44",
+   "texto": "4 de 12 hoje · próxima 13:55",
    "orbita": 3,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.7 · 6 GB livres",
+   "texto": "Carga 0.2 · 6 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,12 +116,12 @@
   }
  ],
  "metricas": {
-  "lido": "14/12 11:42",
+  "lido": "14/12 12:38",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34065,
+     "seguidores": 34069,
      "posts": 325,
      "alcance_dias": [
       {
@@ -160,7 +160,7 @@
      "views7": 20867,
      "views7_ant": 437,
      "engajadas7": 600,
-     "d7": -3,
+     "d7": 1,
      "d7_desde": "10/12"
     },
     "tiktok": {
@@ -215,7 +215,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18433,
-     "posts": 207,
+     "posts": 208,
      "alcance_dias": [
       {
        "dia": "07/12",
@@ -260,7 +260,7 @@
      "seguidores": 2124,
      "d7": 358,
      "d1": 25,
-     "views7": 36294,
+     "views7": 36493,
      "views7_ant": 0,
      "views_dias": [
       {
@@ -269,11 +269,11 @@
       },
       {
        "dia": "08/12",
-       "v": 13974
+       "v": 14049
       },
       {
        "dia": "09/12",
-       "v": 12302
+       "v": 12322
       },
       {
        "dia": "10/12",
@@ -281,22 +281,22 @@
       },
       {
        "dia": "11/12",
-       "v": 2177
+       "v": 2183
       },
       {
        "dia": "12/12",
-       "v": 4056
+       "v": 4134
       },
       {
        "dia": "13/12",
-       "v": 1844
+       "v": 1864
       }
      ]
     },
     "estoque": {
-     "videos": 4,
+     "videos": 3,
      "carrosseis": 3,
-     "dias_videos": 0.5,
+     "dias_videos": 0.4,
      "dias_carrosseis": 0.8
     },
     "grade": {
