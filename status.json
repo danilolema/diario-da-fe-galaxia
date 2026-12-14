@@ -1,25 +1,25 @@
 {
- "atualizado": "14/12 15:18",
+ "atualizado": "14/12 15:28",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 14/12 15:17 | mulher | https://youtu.be/rvgZkigN0sQ 34:22-35:11",
+   "texto": "Editando desde 14/12 15:27 | homem | https://youtu.be/CbUYgT0WA_0 24:16-24:58",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "2 corte(s) esperando conferência",
+   "texto": "1 corte(s) esperando conferência",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Transcrição",
    "estado": "trabalhando",
-   "texto": "trabalhando desde 14/12 15:12 | https://www.youtube.com/watch?v=-OANTTqQXw8 | pedaço 20:00 de 1:21:24",
+   "texto": "trabalhando desde 14/12 15:25 | https://www.youtube.com/watch?v=-OANTTqQXw8 | pedaço 1:00:00 de 1:21:24",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 4.4 · 9 GB livres",
+   "texto": "Carga 4.0 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "14/12 14:30",
+  "lido": "14/12 15:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34069,
-     "posts": 325,
+     "seguidores": 34070,
+     "posts": 326,
      "alcance_dias": [
       {
        "dia": "07/12",
@@ -160,7 +160,7 @@
      "views7": 20867,
      "views7_ant": 437,
      "engajadas7": 600,
-     "d7": 1,
+     "d7": 2,
      "d7_desde": "10/12"
     },
     "tiktok": {
@@ -201,9 +201,9 @@
      ]
     },
     "estoque": {
-     "videos": 0,
+     "videos": 1,
      "carrosseis": 3,
-     "dias_videos": 0.0,
+     "dias_videos": 0.1,
      "dias_carrosseis": 0.8
     },
     "grade": {
@@ -214,7 +214,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18432,
+     "seguidores": 18430,
      "posts": 211,
      "alcance_dias": [
       {
@@ -253,7 +253,7 @@
      "views7": 14254,
      "views7_ant": 2511,
      "engajadas7": 453,
-     "d7": 3,
+     "d7": 1,
      "d7_desde": "10/12"
     },
     "tiktok": {
