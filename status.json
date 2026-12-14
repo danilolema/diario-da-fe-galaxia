@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12 07:36",
+ "atualizado": "14/12 07:48",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "trabalhando desde 14/12 07:36 | https://www.youtube.com/watch?v=-OANTTqQXw8",
+   "estado": "falha",
+   "texto": "erro | https://www.youtube.com/watch?v=-OANTTqQXw8 | Whisper não devolveu texto:",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 1.7 · 7 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.4 · 7 GB livres",
    "orbita": 1,
    "grande": false
   },
