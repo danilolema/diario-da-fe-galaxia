@@ -1,11 +1,11 @@
 {
- "atualizado": "14/12 07:02",
+ "atualizado": "14/12 07:14",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "falha",
-   "texto": "Desistiu de um corte: homem: https://youtu.be/CbUYgT0WA_0 ERRO (3/3) YouTube fechado: corte do YouTube só sai de pregação guardada (regra 11/12)",
+   "estado": "concluiu",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.4 · 8 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 2.6 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
