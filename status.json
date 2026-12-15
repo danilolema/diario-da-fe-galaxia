@@ -1,11 +1,11 @@
 {
- "atualizado": "15/12 06:10",
+ "atualizado": "15/12 06:22",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "parado 15/12 06:07 (fim da rodada, 0 feitos)",
+   "texto": "parado 15/12 06:19 (fim da rodada, 0 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -25,8 +25,8 @@
   },
   {
    "nome": "Carrosséis",
-   "estado": "esperando",
-   "texto": "Sem carrossel na fila (0 publicado(s) hoje): mandar notícias",
+   "estado": "concluiu",
+   "texto": "0 publicado(s) hoje · 8 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.2 · 12 GB livres",
+   "texto": "Carga 0.3 · 12 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "15/12 05:26",
+  "lido": "15/12 06:22",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -201,10 +201,10 @@
      ]
     },
     "estoque": {
-     "videos": 31,
-     "carrosseis": 0,
-     "dias_videos": 3.9,
-     "dias_carrosseis": 0.0
+     "videos": 32,
+     "carrosseis": 4,
+     "dias_videos": 4.0,
+     "dias_carrosseis": 1.0
     },
     "grade": {
      "feitos": 0,
@@ -294,10 +294,10 @@
      ]
     },
     "estoque": {
-     "videos": 25,
-     "carrosseis": 0,
-     "dias_videos": 3.1,
-     "dias_carrosseis": 0.0
+     "videos": 26,
+     "carrosseis": 4,
+     "dias_videos": 3.2,
+     "dias_carrosseis": 1.0
     },
     "grade": {
      "feitos": 0,
