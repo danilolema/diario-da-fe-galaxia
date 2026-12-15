@@ -1,18 +1,18 @@
 {
- "atualizado": "15/12 12:10",
+ "atualizado": "15/12 12:20",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "parado 15/12 12:03 (fim da rodada, 3 feitos)",
+   "texto": "Editando desde 15/12 12:18 | homem | https://youtu.be/AMeQdBZtXjc 18:07-18:40",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "esperando",
-   "texto": "2 corte(s) segurado(s) para conferência",
+   "estado": "trabalhando",
+   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
    "orbita": 1,
    "grande": false
   },
@@ -68,7 +68,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 12:18",
+   "texto": "0 de 12 hoje · próxima 13:29",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.6 · 7 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 3.1 · 7 GB livres",
    "orbita": 1,
    "grande": false
   },
