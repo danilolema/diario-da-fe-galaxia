@@ -1,18 +1,18 @@
 {
- "atualizado": "15/12 05:50",
+ "atualizado": "15/12 06:00",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "concluiu",
-   "texto": "Sem corte novo na última rodada",
+   "texto": "Último corte: Mulher (Teste), 15/12 às 05:56",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "concluiu",
-   "texto": "Nada esperando aprovação",
+   "estado": "trabalhando",
+   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.2 · 12 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 2.6 · 12 GB livres",
    "orbita": 1,
    "grande": false
   },
