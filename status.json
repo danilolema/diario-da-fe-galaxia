@@ -1,11 +1,11 @@
 {
- "atualizado": "15/12 11:38",
+ "atualizado": "15/12 11:48",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "parado 15/12 11:30 (fim da rodada, 3 feitos)",
+   "texto": "Editando desde 15/12 11:48 | homem | https://youtu.be/AMeQdBZtXjc 14:20-15:33",
    "orbita": 1,
    "grande": true
   },
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "concluiu",
-   "texto": "Pregações transcritas e prontas para escolher trechos",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 15/12 11:45 | https://www.youtube.com/watch?v=_IGyn0wval8 | pedaço 40:00 de 1:19:27",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.4 · 7 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 6.1 · 7 GB livres",
    "orbita": 1,
    "grande": false
   },
