@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12 05:14",
+ "atualizado": "15/12 05:26",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -116,12 +116,12 @@
   }
  ],
  "metricas": {
-  "lido": "15/12 04:30",
+  "lido": "15/12 05:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34064,
+     "seguidores": 34063,
      "posts": 336,
      "alcance_dias": [
       {
@@ -150,29 +150,29 @@
       },
       {
        "dia": "14/12",
-       "v": 1392
+       "v": 1408
       }
      ],
-     "alcance7": 10083,
+     "alcance7": 10099,
      "alcance7_ant": 339,
      "novos7": 57,
      "novos_d1": 0,
-     "views7": 24153,
+     "views7": 24198,
      "views7_ant": 426,
-     "engajadas7": 654,
-     "d7": -4,
+     "engajadas7": 656,
+     "d7": -5,
      "d7_desde": "10/12"
     },
     "tiktok": {
      "seguidores": 2492,
      "d7": 211,
      "d1": 5,
-     "views7": 26747,
+     "views7": 26800,
      "views7_ant": 0,
      "views_dias": [
       {
        "dia": "08/12",
-       "v": 6820
+       "v": 6821
       },
       {
        "dia": "09/12",
@@ -188,15 +188,15 @@
       },
       {
        "dia": "12/12",
-       "v": 2947
+       "v": 2948
       },
       {
        "dia": "13/12",
-       "v": 2442
+       "v": 2469
       },
       {
        "dia": "14/12",
-       "v": 1469
+       "v": 1493
       }
      ]
     },
@@ -243,14 +243,14 @@
       },
       {
        "dia": "14/12",
-       "v": 1105
+       "v": 1119
       }
      ],
-     "alcance7": 8934,
+     "alcance7": 8948,
      "alcance7_ant": 2043,
      "novos7": 60,
      "novos_d1": 0,
-     "views7": 15998,
+     "views7": 16011,
      "views7_ant": 2497,
      "engajadas7": 478,
      "d7": -1,
@@ -260,16 +260,16 @@
      "seguidores": 2124,
      "d7": 358,
      "d1": 25,
-     "views7": 38904,
+     "views7": 38926,
      "views7_ant": 0,
      "views_dias": [
       {
        "dia": "08/12",
-       "v": 14340
+       "v": 14346
       },
       {
        "dia": "09/12",
-       "v": 12430
+       "v": 12433
       },
       {
        "dia": "10/12",
@@ -277,11 +277,11 @@
       },
       {
        "dia": "11/12",
-       "v": 2204
+       "v": 2208
       },
       {
        "dia": "12/12",
-       "v": 4582
+       "v": 4589
       },
       {
        "dia": "13/12",
@@ -289,7 +289,7 @@
       },
       {
        "dia": "14/12",
-       "v": 1494
+       "v": 1496
       }
      ]
     },
