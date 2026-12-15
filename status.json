@@ -1,18 +1,18 @@
 {
- "atualizado": "15/12 11:14",
+ "atualizado": "15/12 11:26",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 15/12 11:12 | homem | https://youtu.be/AMeQdBZtXjc 8:06-9:00",
+   "texto": "Editando desde 15/12 11:25 | homem | https://youtu.be/AMeQdBZtXjc 11:52-12:36",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "concluiu",
-   "texto": "Nada esperando aprovação",
+   "estado": "trabalhando",
+   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.6 · 8 GB livres",
+   "texto": "Carga 3.8 · 8 GB livres",
    "orbita": 1,
    "grande": false
   },
