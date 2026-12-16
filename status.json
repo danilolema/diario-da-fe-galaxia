@@ -1,11 +1,11 @@
 {
- "atualizado": "15/12 23:04",
+ "atualizado": "15/12 23:14",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "parado 15/12 23:00 (fim da rodada, 3 feitos)",
+   "texto": "Editando desde 15/12 23:09 | homem | https://youtu.be/AMeQdBZtXjc 36:32-37:23",
    "orbita": 1,
    "grande": true
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.7 · 42 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 1.9 · 42 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "15/12 22:14",
+  "lido": "15/12 23:10",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -201,9 +201,9 @@
      ]
     },
     "estoque": {
-     "videos": 42,
+     "videos": 43,
      "carrosseis": 0,
-     "dias_videos": 5.2,
+     "dias_videos": 5.4,
      "dias_carrosseis": 0.0
     },
     "grade": {
