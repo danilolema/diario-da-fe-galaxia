@@ -1,11 +1,11 @@
 {
- "atualizado": "16/12 02:52",
+ "atualizado": "16/12 03:04",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "concluiu",
-   "texto": "Sem corte novo na última rodada",
+   "estado": "trabalhando",
+   "texto": "parado 16/12 03:00 (fim da rodada, 0 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "16/12 01:58",
+  "lido": "16/12 02:54",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -150,16 +150,16 @@
       },
       {
        "dia": "15/12",
-       "v": 1961
+       "v": 1980
       }
      ],
-     "alcance7": 10867,
+     "alcance7": 10886,
      "alcance7_ant": 1475,
      "novos7": 57,
      "novos_d1": 0,
-     "views7": 25593,
+     "views7": 25656,
      "views7_ant": 3431,
-     "engajadas7": 653,
+     "engajadas7": 654,
      "d7": -10,
      "d7_desde": "10/12"
     },
@@ -243,16 +243,16 @@
       },
       {
        "dia": "15/12",
-       "v": 1591
+       "v": 1597
       }
      ],
-     "alcance7": 8619,
+     "alcance7": 8625,
      "alcance7_ant": 3643,
      "novos7": 60,
      "novos_d1": 0,
-     "views7": 15227,
+     "views7": 15249,
      "views7_ant": 5532,
-     "engajadas7": 357,
+     "engajadas7": 359,
      "d7": 4,
      "d7_desde": "10/12"
     },
