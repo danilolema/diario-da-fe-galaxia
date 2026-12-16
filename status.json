@@ -1,11 +1,11 @@
 {
- "atualizado": "16/12 05:22",
+ "atualizado": "16/12 05:34",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "parado 16/12 05:15 (fim da rodada, 0 feitos)",
+   "estado": "concluiu",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
