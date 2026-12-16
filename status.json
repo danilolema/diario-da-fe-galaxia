@@ -1,11 +1,11 @@
 {
- "atualizado": "16/12 03:38",
+ "atualizado": "16/12 03:50",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "concluiu",
-   "texto": "Sem corte novo na última rodada",
+   "estado": "trabalhando",
+   "texto": "parado 16/12 03:45 (fim da rodada, 0 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -82,7 +82,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.3 · 43 GB livres",
+   "texto": "Carga 0.2 · 43 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "16/12 02:54",
+  "lido": "16/12 03:50",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -150,16 +150,16 @@
       },
       {
        "dia": "15/12",
-       "v": 1980
+       "v": 1990
       }
      ],
-     "alcance7": 10886,
+     "alcance7": 10896,
      "alcance7_ant": 1475,
      "novos7": 57,
      "novos_d1": 0,
-     "views7": 25656,
+     "views7": 25685,
      "views7_ant": 3431,
-     "engajadas7": 654,
+     "engajadas7": 656,
      "d7": -10,
      "d7_desde": "10/12"
     },
@@ -167,20 +167,20 @@
      "seguidores": 2499,
      "d7": 218,
      "d1": 7,
-     "views7": 22604,
+     "views7": 22638,
      "views7_ant": 6830,
      "views_dias": [
       {
        "dia": "09/12",
-       "v": 6217
+       "v": 6218
       },
       {
        "dia": "10/12",
-       "v": 4566
+       "v": 4567
       },
       {
        "dia": "11/12",
-       "v": 2902
+       "v": 2906
       },
       {
        "dia": "12/12",
@@ -188,7 +188,7 @@
       },
       {
        "dia": "13/12",
-       "v": 2847
+       "v": 2860
       },
       {
        "dia": "14/12",
@@ -196,7 +196,7 @@
       },
       {
        "dia": "15/12",
-       "v": 1437
+       "v": 1452
       }
      ]
     },
@@ -243,14 +243,14 @@
       },
       {
        "dia": "15/12",
-       "v": 1597
+       "v": 1601
       }
      ],
-     "alcance7": 8625,
+     "alcance7": 8629,
      "alcance7_ant": 3643,
      "novos7": 60,
      "novos_d1": 0,
-     "views7": 15249,
+     "views7": 15252,
      "views7_ant": 5532,
      "engajadas7": 359,
      "d7": 4,
@@ -260,12 +260,12 @@
      "seguidores": 2139,
      "d7": 373,
      "d1": 15,
-     "views7": 27199,
-     "views7_ant": 14434,
+     "views7": 27253,
+     "views7_ant": 14437,
      "views_dias": [
       {
        "dia": "09/12",
-       "v": 12807
+       "v": 12815
       },
       {
        "dia": "10/12",
@@ -277,7 +277,7 @@
       },
       {
        "dia": "12/12",
-       "v": 4959
+       "v": 4970
       },
       {
        "dia": "13/12",
@@ -285,11 +285,11 @@
       },
       {
        "dia": "14/12",
-       "v": 1648
+       "v": 1649
       },
       {
        "dia": "15/12",
-       "v": 1639
+       "v": 1673
       }
      ]
     },
