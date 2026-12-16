@@ -1,18 +1,18 @@
 {
- "atualizado": "16/12 16:02",
+ "atualizado": "16/12 16:12",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 16/12 15:53 | homem | https://youtu.be/slJUlGoXHUU 13:48-14:51",
+   "texto": "parado 16/12 16:10 (fim da rodada, 3 feitos)",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "concluiu",
-   "texto": "Nada esperando aprovação",
+   "estado": "trabalhando",
+   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.5 · 37 GB livres",
+   "texto": "Carga 2.5 · 36 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,12 +109,12 @@
   }
  ],
  "metricas": {
-  "lido": "16/12 15:16",
+  "lido": "16/12 16:12",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34049,
+     "seguidores": 34048,
      "posts": 359,
      "alcance_dias": [
       {
@@ -153,7 +153,7 @@
      "views7": 25743,
      "views7_ant": 3431,
      "engajadas7": 656,
-     "d7": -19,
+     "d7": -20,
      "d7_desde": "10/12"
     },
     "tiktok": {
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 37,
+     "videos": 39,
      "carrosseis": 0,
-     "dias_videos": 3.1,
+     "dias_videos": 3.2,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18429,
-     "posts": 241,
+     "posts": 242,
      "alcance_dias": [
       {
        "dia": "09/12",
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 40,
+     "videos": 39,
      "carrosseis": 0,
-     "dias_videos": 3.3,
+     "dias_videos": 3.2,
      "dias_carrosseis": null
     },
     "grade": {
