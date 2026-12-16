@@ -1,11 +1,11 @@
 {
- "atualizado": "15/12 21:10",
+ "atualizado": "15/12 21:22",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 15/12 21:08 | homem | https://youtu.be/AMeQdBZtXjc 27:39-28:32",
+   "texto": "parado 15/12 21:16 (fim da rodada, 3 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -26,7 +26,7 @@
   {
    "nome": "Carrosséis",
    "estado": "concluiu",
-   "texto": "7 publicado(s) hoje · 2 na fila",
+   "texto": "7 publicado(s) hoje · 1 na fila",
    "orbita": 1,
    "grande": false
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 6.2 · 41 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 1.5 · 41 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,13 +116,13 @@
   }
  ],
  "metricas": {
-  "lido": "15/12 20:22",
+  "lido": "15/12 21:18",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34061,
-     "posts": 350,
+     "posts": 352,
      "alcance_dias": [
       {
        "dia": "08/12",
@@ -201,10 +201,10 @@
      ]
     },
     "estoque": {
-     "videos": 39,
-     "carrosseis": 1,
-     "dias_videos": 4.9,
-     "dias_carrosseis": 0.2
+     "videos": 42,
+     "carrosseis": 0,
+     "dias_videos": 5.2,
+     "dias_carrosseis": 0.0
     },
     "grade": {
      "feitos": 12,
@@ -294,9 +294,9 @@
      ]
     },
     "estoque": {
-     "videos": 47,
+     "videos": 46,
      "carrosseis": 1,
-     "dias_videos": 5.9,
+     "dias_videos": 5.8,
      "dias_carrosseis": 0.2
     },
     "grade": {
