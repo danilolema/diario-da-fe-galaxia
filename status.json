@@ -1,11 +1,11 @@
 {
- "atualizado": "16/12 07:28",
+ "atualizado": "16/12 07:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "parado 16/12 07:21 (fim da rodada, 0 feitos)",
+   "estado": "concluiu",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
@@ -81,8 +81,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 1.4 · 43 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 2.1 · 43 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +116,7 @@
   }
  ],
  "metricas": {
-  "lido": "16/12 06:38",
+  "lido": "16/12 07:34",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -167,12 +167,12 @@
      "seguidores": 2499,
      "d7": 218,
      "d1": 7,
-     "views7": 22651,
+     "views7": 22682,
      "views7_ant": 6833,
      "views_dias": [
       {
        "dia": "09/12",
-       "v": 6220
+       "v": 6221
       },
       {
        "dia": "10/12",
@@ -184,11 +184,11 @@
       },
       {
        "dia": "12/12",
-       "v": 2962
+       "v": 2963
       },
       {
        "dia": "13/12",
-       "v": 2860
+       "v": 2866
       },
       {
        "dia": "14/12",
@@ -196,7 +196,7 @@
       },
       {
        "dia": "15/12",
-       "v": 1461
+       "v": 1484
       }
      ]
     },
@@ -260,12 +260,12 @@
      "seguidores": 2139,
      "d7": 373,
      "d1": 15,
-     "views7": 27267,
+     "views7": 27287,
      "views7_ant": 14437,
      "views_dias": [
       {
        "dia": "09/12",
-       "v": 12816
+       "v": 12818
       },
       {
        "dia": "10/12",
@@ -273,11 +273,11 @@
       },
       {
        "dia": "11/12",
-       "v": 2261
+       "v": 2262
       },
       {
        "dia": "12/12",
-       "v": 4976
+       "v": 4981
       },
       {
        "dia": "13/12",
@@ -285,11 +285,11 @@
       },
       {
        "dia": "14/12",
-       "v": 1649
+       "v": 1651
       },
       {
        "dia": "15/12",
-       "v": 1679
+       "v": 1689
       }
      ]
     },
