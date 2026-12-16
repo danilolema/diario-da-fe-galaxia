@@ -1,11 +1,11 @@
 {
- "atualizado": "16/12 08:36",
+ "atualizado": "16/12 08:48",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "parado 16/12 08:34 (fim da rodada, 0 feitos)",
+   "texto": "parado 16/12 08:43 (fim da rodada, 0 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -20,13 +20,6 @@
    "nome": "Transcrição",
    "estado": "concluiu",
    "texto": "Pregações transcritas e prontas para escolher trechos",
-   "orbita": 1,
-   "grande": false
-  },
-  {
-   "nome": "Carrosséis",
-   "estado": "esperando",
-   "texto": "Sem carrossel na fila (0 publicado(s) hoje): mandar notícias",
    "orbita": 1,
    "grande": false
   },
@@ -68,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:45",
+   "texto": "0 de 12 hoje · próxima 09:56",
    "orbita": 1,
    "grande": false
   },
@@ -82,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.1 · 40 GB livres",
+   "texto": "Carga 7.5 · 39 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -116,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "16/12 08:30",
+  "lido": "16/12 08:44",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -203,8 +196,8 @@
     "estoque": {
      "videos": 43,
      "carrosseis": 0,
-     "dias_videos": 5.4,
-     "dias_carrosseis": 0.0
+     "dias_videos": 3.6,
+     "dias_carrosseis": null
     },
     "grade": {
      "feitos": 1,
@@ -296,8 +289,8 @@
     "estoque": {
      "videos": 45,
      "carrosseis": 0,
-     "dias_videos": 5.6,
-     "dias_carrosseis": 0.0
+     "dias_videos": 3.8,
+     "dias_carrosseis": null
     },
     "grade": {
      "feitos": 1,

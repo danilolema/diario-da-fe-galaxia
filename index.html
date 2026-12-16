@@ -204,8 +204,8 @@ function cartao(cid, titulo){
     <div class="rodape">
       Grade de hoje: <b>${gr?`${gr.feitos} de ${gr.total}`:"—"}</b>
       <div class="prog"><i style="width:${gr?Math.min(100,gr.feitos/gr.total*100):0}%"></i></div>
-      Estoque: <span class="${falta(es.dias_videos,1)}">${es.videos??"—"} cortes (${es.dias_videos??"—"} dia${es.dias_videos===1?"":"s"})</span> ·
-      <span class="${falta(es.dias_carrosseis,1)}">${es.carrosseis??"—"} carrosséis</span>
+      Estoque: <span class="${falta(es.dias_videos,1)}">${es.videos??"—"} cortes (${es.dias_videos??"—"} dia${es.dias_videos===1?"":"s"})</span>
+      ${es.dias_carrosseis==null?"":` · <span class="${falta(es.dias_carrosseis,1)}">${es.carrosseis} carrosséis</span>`}
     </div>`;
 }
 
