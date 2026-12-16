@@ -1,11 +1,11 @@
 {
- "atualizado": "16/12 11:50",
+ "atualizado": "16/12 12:00",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "parado 16/12 11:44 (fim da rodada, 0 feitos)",
+   "texto": "parado 16/12 11:53 (fim da rodada, 0 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -25,8 +25,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "concluiu",
-   "texto": "Grade rodando nas duas redes",
+   "estado": "trabalhando",
+   "texto": "Publicando agora",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.7 · 37 GB livres",
+   "texto": "Carga 4.7 · 37 GB livres",
    "orbita": 1,
    "grande": false
   },
