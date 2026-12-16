@@ -1,18 +1,18 @@
 {
- "atualizado": "16/12 17:52",
+ "atualizado": "16/12 18:04",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 16/12 17:35 | homem | https://youtu.be/slJUlGoXHUU 23:48-24:49",
+   "texto": "Editando desde 16/12 18:03 | mulher | https://youtu.be/FOBWdbmgtuI 34:00-34:48",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "trabalhando",
-   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
@@ -47,14 +47,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "8 de 12 hoje · próxima 17:52",
+   "texto": "9 de 12 hoje · próxima 19:03",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "8 de 12 hoje · próxima 17:52",
+   "texto": "9 de 12 hoje · próxima 19:03",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 8.9 · 36 GB livres",
+   "texto": "Carga 6.5 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "16/12 17:08",
+  "lido": "16/12 18:04",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34048,
-     "posts": 360,
+     "posts": 361,
      "alcance_dias": [
       {
        "dia": "09/12",
@@ -194,7 +194,7 @@
      ]
     },
     "estoque": {
-     "videos": 38,
+     "videos": 39,
      "carrosseis": 0,
      "dias_videos": 3.2,
      "dias_carrosseis": null
@@ -207,8 +207,8 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18430,
-     "posts": 243,
+     "seguidores": 18431,
+     "posts": 244,
      "alcance_dias": [
       {
        "dia": "09/12",
@@ -243,10 +243,10 @@
      "alcance7_ant": 3643,
      "novos7": 64,
      "novos_d1": 4,
-     "views7": 15258,
+     "views7": 15263,
      "views7_ant": 5532,
      "engajadas7": 359,
-     "d7": 1,
+     "d7": 2,
      "d7_desde": "10/12"
     },
     "tiktok": {
@@ -287,13 +287,13 @@
      ]
     },
     "estoque": {
-     "videos": 38,
+     "videos": 37,
      "carrosseis": 0,
-     "dias_videos": 3.2,
+     "dias_videos": 3.1,
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 8,
+     "feitos": 9,
      "total": 12
     }
    },
