@@ -1,18 +1,18 @@
 {
- "atualizado": "17/12 07:38",
+ "atualizado": "17/12 07:48",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 17/12 06:27 | homem | https://youtu.be/slJUlGoXHUU 48:20-49:38",
+   "texto": "Editando desde 17/12 07:45 | homem | https://youtu.be/slJUlGoXHUU 48:20-49:38",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "esperando",
-   "texto": "1 corte(s) segurado(s) para conferência",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
