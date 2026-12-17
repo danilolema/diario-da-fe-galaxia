@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 13:26",
+ "atualizado": "17/12 13:38",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "concluiu",
-   "texto": "Pregações transcritas e prontas para escolher trechos",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 17/12 13:32 | https://www.youtube.com/watch?v=bKvkb7JeRiA | 2ª passada, trecho 3:14 a 5:13, faltam 19",
    "orbita": 1,
    "grande": false
   },
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 13:29",
+   "texto": "0 de 12 hoje · próxima 14:40",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 8.7 · 34 GB livres",
+   "texto": "Carga 9.5 · 33 GB livres",
    "orbita": 1,
    "grande": false
   },
