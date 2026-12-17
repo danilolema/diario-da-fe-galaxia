@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 15:06",
+ "atualizado": "17/12 15:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -19,28 +19,28 @@
   {
    "nome": "Transcrição",
    "estado": "trabalhando",
-   "texto": "trabalhando desde 17/12 14:54 | https://www.youtube.com/watch?v=bKvkb7JeRiA | 2ª passada, trecho 23:28 a 26:26, faltam 10",
+   "texto": "trabalhando desde 17/12 15:15 | https://www.youtube.com/watch?v=bKvkb7JeRiA | 2ª passada, trecho 28:21 a 28:46, faltam 8",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Instagram Homem",
-   "estado": "concluiu",
-   "texto": "6 de 12 hoje · próxima 15:05",
+   "estado": "falha",
+   "texto": "15:05 20261215-004451-6a9e8361fd.mp4 | tiktok publicado | instagram erro | https://www.tiktok.com/@diariodafehomem/video/7720335732153322773",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "6 de 12 hoje · próxima 15:05",
+   "texto": "7 de 12 hoje · próxima 16:16",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.6 · 33 GB livres",
+   "texto": "Carga 7.1 · 33 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 6,
+     "feitos": 7,
      "total": 12
     }
    },
