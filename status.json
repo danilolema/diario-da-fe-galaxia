@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 16:40",
+ "atualizado": "17/12 16:52",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -47,14 +47,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "7 de 12 hoje · próxima 16:41",
+   "texto": "8 de 12 hoje · próxima 17:52",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "7 de 12 hoje · próxima 16:41",
+   "texto": "8 de 12 hoje · próxima 17:52",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 4.9 · 34 GB livres",
+   "texto": "Carga 10.4 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "17/12 15:52",
+  "lido": "17/12 16:48",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34046,
-     "posts": 370,
+     "seguidores": 34045,
+     "posts": 372,
      "alcance_dias": [
       {
        "dia": "10/12",
@@ -153,7 +153,7 @@
      "views7": 27862,
      "views7_ant": 5358,
      "engajadas7": 687,
-     "d7": -22,
+     "d7": -23,
      "d7_desde": "10/12"
     },
     "tiktok": {
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 32,
+     "videos": 31,
      "carrosseis": 0,
-     "dias_videos": 2.7,
+     "dias_videos": 2.6,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18429,
-     "posts": 254,
+     "posts": 255,
      "alcance_dias": [
       {
        "dia": "10/12",
@@ -253,8 +253,8 @@
      "seguidores": 2162,
      "d7": 308,
      "d1": 15,
-     "views7": 16687,
-     "views7_ant": 27516,
+     "views7": 16733,
+     "views7_ant": 27521,
      "views_dias": [
       {
        "dia": "10/12",
@@ -262,11 +262,11 @@
       },
       {
        "dia": "11/12",
-       "v": 2307
+       "v": 2309
       },
       {
        "dia": "12/12",
-       "v": 5241
+       "v": 5255
       },
       {
        "dia": "13/12",
@@ -274,26 +274,26 @@
       },
       {
        "dia": "14/12",
-       "v": 1672
+       "v": 1673
       },
       {
        "dia": "15/12",
-       "v": 1892
+       "v": 1903
       },
       {
        "dia": "16/12",
-       "v": 1673
+       "v": 1691
       }
      ]
     },
     "estoque": {
-     "videos": 32,
+     "videos": 31,
      "carrosseis": 0,
-     "dias_videos": 2.7,
+     "dias_videos": 2.6,
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 7,
+     "feitos": 8,
      "total": 12
     }
    },
