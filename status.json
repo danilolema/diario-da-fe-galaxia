@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 14:52",
+ "atualizado": "17/12 15:06",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -19,14 +19,14 @@
   {
    "nome": "Transcrição",
    "estado": "trabalhando",
-   "texto": "trabalhando desde 17/12 14:50 | https://www.youtube.com/watch?v=bKvkb7JeRiA | 2ª passada, trecho 20:10 a 20:52, faltam 11",
+   "texto": "trabalhando desde 17/12 14:54 | https://www.youtube.com/watch?v=bKvkb7JeRiA | 2ª passada, trecho 23:28 a 26:26, faltam 10",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Postador",
-   "estado": "concluiu",
-   "texto": "Grade rodando nas duas redes",
+   "estado": "trabalhando",
+   "texto": "Publicando agora",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.5 · 33 GB livres",
+   "texto": "Carga 5.6 · 33 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "17/12 13:58",
+  "lido": "17/12 14:56",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18429,
-     "posts": 252,
+     "posts": 253,
      "alcance_dias": [
       {
        "dia": "10/12",
@@ -253,8 +253,8 @@
      "seguidores": 2162,
      "d7": 308,
      "d1": 15,
-     "views7": 16651,
-     "views7_ant": 27505,
+     "views7": 16687,
+     "views7_ant": 27516,
      "views_dias": [
       {
        "dia": "10/12",
@@ -262,15 +262,15 @@
       },
       {
        "dia": "11/12",
-       "v": 2304
+       "v": 2307
       },
       {
        "dia": "12/12",
-       "v": 5225
+       "v": 5241
       },
       {
        "dia": "13/12",
-       "v": 1945
+       "v": 1946
       },
       {
        "dia": "14/12",
@@ -278,11 +278,11 @@
       },
       {
        "dia": "15/12",
-       "v": 1890
+       "v": 1892
       },
       {
        "dia": "16/12",
-       "v": 1659
+       "v": 1673
       }
      ]
     },
