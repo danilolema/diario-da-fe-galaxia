@@ -1,18 +1,18 @@
 {
- "atualizado": "17/12 06:14",
+ "atualizado": "17/12 06:26",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 17/12 05:21 | mulher | https://youtu.be/FOBWdbmgtuI 12:56-13:28",
+   "estado": "concluiu",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "esperando",
-   "texto": "1 corte(s) segurado(s) para conferência",
+   "estado": "trabalhando",
+   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 10.7 · 35 GB livres",
+   "texto": "Carga 9.9 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "17/12 05:28",
+  "lido": "17/12 06:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -160,12 +160,12 @@
      "seguidores": 2508,
      "d7": 139,
      "d1": 9,
-     "views7": 18710,
+     "views7": 18744,
      "views7_ant": 13078,
      "views_dias": [
       {
        "dia": "10/12",
-       "v": 4599
+       "v": 4602
       },
       {
        "dia": "11/12",
@@ -173,11 +173,11 @@
       },
       {
        "dia": "12/12",
-       "v": 3263
+       "v": 3273
       },
       {
        "dia": "13/12",
-       "v": 2968
+       "v": 2970
       },
       {
        "dia": "14/12",
@@ -185,16 +185,16 @@
       },
       {
        "dia": "15/12",
-       "v": 1702
+       "v": 1703
       },
       {
        "dia": "16/12",
-       "v": 1561
+       "v": 1579
       }
      ]
     },
     "estoque": {
-     "videos": 38,
+     "videos": 39,
      "carrosseis": 0,
      "dias_videos": 3.2,
      "dias_carrosseis": null
@@ -253,7 +253,7 @@
      "seguidores": 2147,
      "d7": 293,
      "d1": 8,
-     "views7": 16538,
+     "views7": 16549,
      "views7_ant": 27434,
      "views_dias": [
       {
@@ -266,7 +266,7 @@
       },
       {
        "dia": "12/12",
-       "v": 5174
+       "v": 5182
       },
       {
        "dia": "13/12",
@@ -274,11 +274,11 @@
       },
       {
        "dia": "14/12",
-       "v": 1668
+       "v": 1669
       },
       {
        "dia": "15/12",
-       "v": 1874
+       "v": 1876
       },
       {
        "dia": "16/12",
