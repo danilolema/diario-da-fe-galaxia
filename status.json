@@ -1,25 +1,25 @@
 {
- "atualizado": "17/12 15:16",
+ "atualizado": "17/12 15:28",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 17/12 14:03 | homem | https://youtu.be/slJUlGoXHUU 13:48-14:39",
+   "texto": "Editando desde 17/12 15:27 | mulher | https://youtu.be/FOBWdbmgtuI 21:28-22:26",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "1 corte(s) segurado(s) para conferência",
+   "texto": "2 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "trabalhando desde 17/12 15:15 | https://www.youtube.com/watch?v=bKvkb7JeRiA | 2ª passada, trecho 28:21 a 28:46, faltam 8",
+   "estado": "concluiu",
+   "texto": "Pregações transcritas e prontas para escolher trechos",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.1 · 33 GB livres",
+   "texto": "Carga 5.7 · 33 GB livres",
    "orbita": 1,
    "grande": false
   },
