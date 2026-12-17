@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 02:30",
+ "atualizado": "17/12 02:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 8.2 · 35 GB livres",
+   "texto": "Carga 9.4 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "17/12 01:40",
+  "lido": "17/12 02:36",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,14 +143,14 @@
       },
       {
        "dia": "16/12",
-       "v": 1830
+       "v": 1850
       }
      ],
-     "alcance7": 11928,
+     "alcance7": 11948,
      "alcance7_ant": 2227,
      "novos7": 59,
      "novos_d1": 0,
-     "views7": 27757,
+     "views7": 27808,
      "views7_ant": 5358,
      "engajadas7": 683,
      "d7": -23,
@@ -160,12 +160,12 @@
      "seguidores": 2508,
      "d7": 139,
      "d1": 9,
-     "views7": 18599,
+     "views7": 18687,
      "views7_ant": 13077,
      "views_dias": [
       {
        "dia": "10/12",
-       "v": 4595
+       "v": 4597
       },
       {
        "dia": "11/12",
@@ -173,23 +173,23 @@
       },
       {
        "dia": "12/12",
-       "v": 3205
+       "v": 3257
       },
       {
        "dia": "13/12",
-       "v": 2959
+       "v": 2967
       },
       {
        "dia": "14/12",
-       "v": 1706
+       "v": 1708
       },
       {
        "dia": "15/12",
-       "v": 1699
+       "v": 1702
       },
       {
        "dia": "16/12",
-       "v": 1527
+       "v": 1548
       }
      ]
     },
@@ -236,14 +236,14 @@
       },
       {
        "dia": "16/12",
-       "v": 1322
+       "v": 1333
       }
      ],
-     "alcance7": 9067,
+     "alcance7": 9078,
      "alcance7_ant": 4209,
      "novos7": 51,
      "novos_d1": 0,
-     "views7": 15950,
+     "views7": 15969,
      "views7_ant": 6751,
      "engajadas7": 379,
      "d7": 4,
@@ -253,7 +253,7 @@
      "seguidores": 2147,
      "d7": 293,
      "d1": 8,
-     "views7": 16437,
+     "views7": 16514,
      "views7_ant": 27433,
      "views_dias": [
       {
@@ -262,11 +262,11 @@
       },
       {
        "dia": "11/12",
-       "v": 2291
+       "v": 2296
       },
       {
        "dia": "12/12",
-       "v": 5139
+       "v": 5164
       },
       {
        "dia": "13/12",
@@ -274,15 +274,15 @@
       },
       {
        "dia": "14/12",
-       "v": 1666
+       "v": 1668
       },
       {
        "dia": "15/12",
-       "v": 1866
+       "v": 1869
       },
       {
        "dia": "16/12",
-       "v": 1578
+       "v": 1620
       }
      ]
     },
