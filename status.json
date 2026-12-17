@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 11:52",
+ "atualizado": "17/12 12:05",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "trabalhando desde 17/12 11:42 | https://www.youtube.com/watch?v=bKvkb7JeRiA | pedaço 20:00 de 40:39",
+   "estado": "concluiu",
+   "texto": "Pregações transcritas e prontas para escolher trechos",
    "orbita": 1,
    "grande": false
   },
@@ -47,14 +47,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "3 de 12 hoje · próxima 11:58",
+   "texto": "4 de 12 hoje · próxima 13:09",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "3 de 12 hoje · próxima 11:58",
+   "texto": "4 de 12 hoje · próxima 13:09",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 8.2 · 34 GB livres",
+   "texto": "Carga 9.0 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "17/12 11:06",
+  "lido": "17/12 12:04",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34046,
-     "posts": 367,
+     "posts": 368,
      "alcance_dias": [
       {
        "dia": "10/12",
@@ -157,39 +157,39 @@
      "d7_desde": "10/12"
     },
     "tiktok": {
-     "seguidores": 2508,
-     "d7": 139,
-     "d1": 9,
-     "views7": 18916,
-     "views7_ant": 13087,
+     "seguidores": 2529,
+     "d7": 160,
+     "d1": 21,
+     "views7": 18988,
+     "views7_ant": 13092,
      "views_dias": [
       {
        "dia": "10/12",
-       "v": 4621
+       "v": 4630
       },
       {
        "dia": "11/12",
-       "v": 2912
+       "v": 2923
       },
       {
        "dia": "12/12",
-       "v": 3361
+       "v": 3368
       },
       {
        "dia": "13/12",
-       "v": 2983
+       "v": 2995
       },
       {
        "dia": "14/12",
-       "v": 1711
+       "v": 1712
       },
       {
        "dia": "15/12",
-       "v": 1709
+       "v": 1711
       },
       {
        "dia": "16/12",
-       "v": 1619
+       "v": 1649
       }
      ]
     },
@@ -207,8 +207,8 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18430,
-     "posts": 250,
+     "seguidores": 18429,
+     "posts": 251,
      "alcance_dias": [
       {
        "dia": "10/12",
@@ -246,13 +246,13 @@
      "views7": 15991,
      "views7_ant": 6751,
      "engajadas7": 380,
-     "d7": 1,
+     "d7": 0,
      "d7_desde": "10/12"
     },
     "tiktok": {
-     "seguidores": 2147,
-     "d7": 293,
-     "d1": 8,
+     "seguidores": 2162,
+     "d7": 308,
+     "d1": 15,
      "views7": 16608,
      "views7_ant": 27478,
      "views_dias": [
@@ -287,13 +287,13 @@
      ]
     },
     "estoque": {
-     "videos": 35,
+     "videos": 34,
      "carrosseis": 0,
-     "dias_videos": 2.9,
+     "dias_videos": 2.8,
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 3,
+     "feitos": 4,
      "total": 12
     }
    },
