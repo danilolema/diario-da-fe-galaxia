@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 16:28",
+ "atualizado": "17/12 16:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -32,8 +32,8 @@
   },
   {
    "nome": "Instagram Homem",
-   "estado": "falha",
-   "texto": "15:05 20261215-004451-6a9e8361fd.mp4 | tiktok publicado | instagram erro | https://www.tiktok.com/@diariodafehomem/video/7720335732153322773",
+   "estado": "concluiu",
+   "texto": "8 de 12 hoje · próxima 17:27",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.5 · 34 GB livres",
+   "texto": "Carga 4.9 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
