@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 04:24",
+ "atualizado": "17/12 04:34",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 4.3 · 35 GB livres",
+   "texto": "Carga 8.0 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "17/12 03:34",
+  "lido": "17/12 04:30",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -150,9 +150,9 @@
      "alcance7_ant": 2227,
      "novos7": 59,
      "novos_d1": 0,
-     "views7": 27822,
+     "views7": 27835,
      "views7_ant": 5358,
-     "engajadas7": 683,
+     "engajadas7": 686,
      "d7": -23,
      "d7_desde": "10/12"
     },
@@ -160,12 +160,12 @@
      "seguidores": 2508,
      "d7": 139,
      "d1": 9,
-     "views7": 18687,
-     "views7_ant": 13077,
+     "views7": 18710,
+     "views7_ant": 13078,
      "views_dias": [
       {
        "dia": "10/12",
-       "v": 4597
+       "v": 4599
       },
       {
        "dia": "11/12",
@@ -173,15 +173,15 @@
       },
       {
        "dia": "12/12",
-       "v": 3257
+       "v": 3263
       },
       {
        "dia": "13/12",
-       "v": 2967
+       "v": 2968
       },
       {
        "dia": "14/12",
-       "v": 1708
+       "v": 1709
       },
       {
        "dia": "15/12",
@@ -189,14 +189,14 @@
       },
       {
        "dia": "16/12",
-       "v": 1548
+       "v": 1561
       }
      ]
     },
     "estoque": {
-     "videos": 37,
+     "videos": 38,
      "carrosseis": 0,
-     "dias_videos": 3.1,
+     "dias_videos": 3.2,
      "dias_carrosseis": null
     },
     "grade": {
@@ -243,7 +243,7 @@
      "alcance7_ant": 4209,
      "novos7": 51,
      "novos_d1": 0,
-     "views7": 15977,
+     "views7": 15980,
      "views7_ant": 6751,
      "engajadas7": 380,
      "d7": 3,
@@ -253,8 +253,8 @@
      "seguidores": 2147,
      "d7": 293,
      "d1": 8,
-     "views7": 16514,
-     "views7_ant": 27433,
+     "views7": 16538,
+     "views7_ant": 27434,
      "views_dias": [
       {
        "dia": "10/12",
@@ -266,7 +266,7 @@
       },
       {
        "dia": "12/12",
-       "v": 5164
+       "v": 5174
       },
       {
        "dia": "13/12",
@@ -278,18 +278,18 @@
       },
       {
        "dia": "15/12",
-       "v": 1869
+       "v": 1874
       },
       {
        "dia": "16/12",
-       "v": 1620
+       "v": 1629
       }
      ]
     },
     "estoque": {
-     "videos": 35,
+     "videos": 36,
      "carrosseis": 0,
-     "dias_videos": 2.9,
+     "dias_videos": 3.0,
      "dias_carrosseis": null
     },
     "grade": {
