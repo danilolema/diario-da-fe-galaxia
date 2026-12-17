@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 16:16",
+ "atualizado": "17/12 16:28",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -11,8 +11,8 @@
   },
   {
    "nome": "Aprovação",
-   "estado": "esperando",
-   "texto": "2 corte(s) segurado(s) para conferência",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
@@ -40,7 +40,7 @@
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "7 de 12 hoje · próxima 16:16",
+   "texto": "8 de 12 hoje · próxima 17:27",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.2 · 34 GB livres",
+   "texto": "Carga 6.5 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 7,
+     "feitos": 8,
      "total": 12
     }
    },
