@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12 02:56",
+ "atualizado": "18/12 03:08",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.2 · 34 GB livres",
+   "texto": "Carga 0.5 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "18/12 02:08",
+  "lido": "18/12 03:04",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,14 +143,14 @@
       },
       {
        "dia": "17/12",
-       "v": 1093
+       "v": 1096
       }
      ],
-     "alcance7": 11228,
+     "alcance7": 11231,
      "alcance7_ant": 4000,
      "novos7": 47,
      "novos_d1": 0,
-     "views7": 25706,
+     "views7": 25722,
      "views7_ant": 9639,
      "engajadas7": 593,
      "d7": -27,
@@ -160,7 +160,7 @@
      "seguidores": 2529,
      "d7": 98,
      "d1": 21,
-     "views7": 16414,
+     "views7": 16483,
      "views7_ant": 17779,
      "views_dias": [
       {
@@ -169,19 +169,19 @@
       },
       {
        "dia": "12/12",
-       "v": 3853
+       "v": 3856
       },
       {
        "dia": "13/12",
-       "v": 3071
+       "v": 3083
       },
       {
        "dia": "14/12",
-       "v": 1727
+       "v": 1731
       },
       {
        "dia": "15/12",
-       "v": 1744
+       "v": 1745
       },
       {
        "dia": "16/12",
@@ -189,14 +189,14 @@
       },
       {
        "dia": "17/12",
-       "v": 1344
+       "v": 1393
       }
      ]
     },
     "estoque": {
-     "videos": 31,
+     "videos": 33,
      "carrosseis": 0,
-     "dias_videos": 2.6,
+     "dias_videos": 2.8,
      "dias_carrosseis": null
     },
     "grade": {
@@ -236,14 +236,14 @@
       },
       {
        "dia": "17/12",
-       "v": 1305
+       "v": 1307
       }
      ],
-     "alcance7": 9398,
+     "alcance7": 9400,
      "alcance7_ant": 4862,
      "novos7": 50,
      "novos_d1": 0,
-     "views7": 15984,
+     "views7": 15993,
      "views7_ant": 8093,
      "engajadas7": 406,
      "d7": 1,
@@ -253,7 +253,7 @@
      "seguidores": 2162,
      "d7": 158,
      "d1": 15,
-     "views7": 17629,
+     "views7": 17751,
      "views7_ant": 29565,
      "views_dias": [
       {
@@ -262,7 +262,7 @@
       },
       {
        "dia": "12/12",
-       "v": 5325
+       "v": 5338
       },
       {
        "dia": "13/12",
@@ -278,11 +278,11 @@
       },
       {
        "dia": "16/12",
-       "v": 1726
+       "v": 1732
       },
       {
        "dia": "17/12",
-       "v": 2672
+       "v": 2775
       }
      ]
     },
