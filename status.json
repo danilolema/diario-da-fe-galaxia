@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12 14:06",
+ "atualizado": "18/12 14:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.1 · 35 GB livres",
+   "texto": "Carga 0.5 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "18/12 13:20",
+  "lido": "18/12 14:16",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34040,
-     "posts": 381,
+     "posts": 382,
      "alcance_dias": [
       {
        "dia": "11/12",
@@ -160,8 +160,8 @@
      "seguidores": 2538,
      "d7": 107,
      "d1": 9,
-     "views7": 16665,
-     "views7_ant": 17797,
+     "views7": 16712,
+     "views7_ant": 17838,
      "views_dias": [
       {
        "dia": "11/12",
@@ -173,15 +173,15 @@
       },
       {
        "dia": "13/12",
-       "v": 3100
+       "v": 3112
       },
       {
        "dia": "14/12",
-       "v": 1733
+       "v": 1737
       },
       {
        "dia": "15/12",
-       "v": 1745
+       "v": 1747
       },
       {
        "dia": "16/12",
@@ -189,14 +189,14 @@
       },
       {
        "dia": "17/12",
-       "v": 1545
+       "v": 1574
       }
      ]
     },
     "estoque": {
-     "videos": 28,
+     "videos": 27,
      "carrosseis": 0,
-     "dias_videos": 2.3,
+     "dias_videos": 2.2,
      "dias_carrosseis": null
     },
     "grade": {
@@ -253,8 +253,8 @@
      "seguidores": 2203,
      "d7": 199,
      "d1": 41,
-     "views7": 18363,
-     "views7_ant": 29623,
+     "views7": 18559,
+     "views7_ant": 29652,
      "views_dias": [
       {
        "dia": "11/12",
@@ -262,7 +262,7 @@
       },
       {
        "dia": "12/12",
-       "v": 5372
+       "v": 5379
       },
       {
        "dia": "13/12",
@@ -270,19 +270,19 @@
       },
       {
        "dia": "14/12",
-       "v": 1690
+       "v": 1691
       },
       {
        "dia": "15/12",
-       "v": 1942
+       "v": 1943
       },
       {
        "dia": "16/12",
-       "v": 1741
+       "v": 1749
       },
       {
        "dia": "17/12",
-       "v": 3331
+       "v": 3510
       }
      ]
     },
