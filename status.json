@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12 20:16",
+ "atualizado": "18/12 20:22",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -25,8 +25,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -54,7 +54,7 @@
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "10 de 12 hoje · próxima 20:14",
+   "texto": "11 de 12 hoje · próxima 21:25",
    "orbita": 2,
    "grande": true
   },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 10,
+     "feitos": 11,
      "total": 12
     }
    },
