@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 23:06",
+ "atualizado": "17/12 23:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -19,7 +19,7 @@
   {
    "nome": "Transcrição",
    "estado": "trabalhando",
-   "texto": "trabalhando desde 17/12 22:39 | https://www.youtube.com/watch?v=a1FTRBGhi5U | pedaço 20:00 de 53:33",
+   "texto": "trabalhando desde 17/12 23:12 | https://www.youtube.com/watch?v=a1FTRBGhi5U | pedaço 40:00 de 53:33",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.5 · 34 GB livres",
+   "texto": "Carga 4.4 · 33 GB livres",
    "orbita": 1,
    "grande": false
   },
