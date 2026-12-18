@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12 11:16",
+ "atualizado": "18/12 11:28",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "18/12 10:32",
+  "lido": "18/12 11:28",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18425,
-     "posts": 261,
+     "posts": 262,
      "alcance_dias": [
       {
        "dia": "11/12",
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 38,
+     "videos": 37,
      "carrosseis": 0,
-     "dias_videos": 3.2,
+     "dias_videos": 3.1,
      "dias_carrosseis": null
     },
     "grade": {
