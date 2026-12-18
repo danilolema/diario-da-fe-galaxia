@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12 18:54",
+ "atualizado": "18/12 19:02",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "trabalhando desde 18/12 18:54 | https://www.youtube.com/watch?v=eFX9kamR050",
+   "estado": "concluiu",
+   "texto": "Pregações transcritas e prontas para escolher trechos",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.4 · 34 GB livres",
+   "texto": "Carga 0.2 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "18/12 18:00",
+  "lido": "18/12 18:56",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34041,
-     "posts": 385,
+     "posts": 386,
      "alcance_dias": [
       {
        "dia": "11/12",
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 24,
+     "videos": 23,
      "carrosseis": 0,
-     "dias_videos": 2.0,
+     "dias_videos": 1.9,
      "dias_carrosseis": null
     },
     "grade": {
@@ -207,7 +207,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18425,
+     "seguidores": 18422,
      "posts": 268,
      "alcance_dias": [
       {
@@ -246,7 +246,7 @@
      "views7": 16073,
      "views7_ant": 8093,
      "engajadas7": 408,
-     "d7": -4,
+     "d7": -7,
      "d7_desde": "11/12"
     },
     "tiktok": {
