@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12 23:52",
+ "atualizado": "18/12 00:02",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -11,8 +11,8 @@
   },
   {
    "nome": "Aprovação",
-   "estado": "trabalhando",
-   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
@@ -32,36 +32,36 @@
   },
   {
    "nome": "Instagram Homem",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:45",
    "orbita": 1,
    "grande": false
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 1.1 · 34 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 2.5 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 12,
+     "feitos": 0,
      "total": 12
     }
    },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 12,
+     "feitos": 0,
      "total": 12
     }
    },
