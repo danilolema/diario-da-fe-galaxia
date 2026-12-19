@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12 07:52",
+ "atualizado": "19/12 08:04",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -32,15 +32,15 @@
   },
   {
    "nome": "Instagram Homem",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:00",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:11",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:00",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:11",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.7 · 35 GB livres",
+   "texto": "Carga 1.1 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,12 +109,12 @@
   }
  ],
  "metricas": {
-  "lido": "19/12 07:04",
+  "lido": "19/12 08:00",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34036,
+     "seguidores": 34035,
      "posts": 388,
      "alcance_dias": [
       {
@@ -153,7 +153,7 @@
      "views7": 23413,
      "views7_ant": 13970,
      "engajadas7": 498,
-     "d7": -28,
+     "d7": -29,
      "d7_desde": "12/12"
     },
     "tiktok": {
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 0,
+     "feitos": 1,
      "total": 12
     }
    },
@@ -253,12 +253,12 @@
      "seguidores": 2203,
      "d7": 149,
      "d1": 41,
-     "views7": 20067,
-     "views7_ant": 32147,
+     "views7": 20207,
+     "views7_ant": 32148,
      "views_dias": [
       {
        "dia": "12/12",
-       "v": 5471
+       "v": 5472
       },
       {
        "dia": "13/12",
@@ -266,7 +266,7 @@
       },
       {
        "dia": "14/12",
-       "v": 1696
+       "v": 1697
       },
       {
        "dia": "15/12",
@@ -274,15 +274,15 @@
       },
       {
        "dia": "16/12",
-       "v": 1758
+       "v": 1759
       },
       {
        "dia": "17/12",
-       "v": 4628
+       "v": 4695
       },
       {
        "dia": "18/12",
-       "v": 2598
+       "v": 2668
       }
      ]
     },
