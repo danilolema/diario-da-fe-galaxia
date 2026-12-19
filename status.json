@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12 23:52",
+ "atualizado": "19/12 00:04",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -32,36 +32,36 @@
   },
   {
    "nome": "Instagram Homem",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
-   "estado": "falha",
-   "texto": "19:05 20261215-171211-9f75d3282a.mp4 | tiktok publicado | instagram erro | https://www.tiktok.com/@diariodafemulher/video/7720768517133389062 | motivo instagra…",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
-   "estado": "concluiu",
-   "texto": "12 de 12 hoje",
+   "estado": "parada",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:45",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.6 · 35 GB livres",
+   "texto": "Carga 0.8 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 12,
+     "feitos": 0,
      "total": 12
     }
    },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 12,
+     "feitos": 0,
      "total": 12
     }
    },
