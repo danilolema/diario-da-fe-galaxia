@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12 08:52",
+ "atualizado": "19/12 09:00",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.4 · 35 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 1.8 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "19/12 08:00",
+  "lido": "19/12 08:56",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34035,
-     "posts": 388,
+     "seguidores": 34034,
+     "posts": 389,
      "alcance_dias": [
       {
        "dia": "12/12",
@@ -153,15 +153,15 @@
      "views7": 23413,
      "views7_ant": 13970,
      "engajadas7": 498,
-     "d7": -29,
+     "d7": -30,
      "d7_desde": "12/12"
     },
     "tiktok": {
      "seguidores": 2538,
      "d7": 79,
      "d1": 9,
-     "views7": 15359,
-     "views7_ant": 20798,
+     "views7": 15388,
+     "views7_ant": 20799,
      "views_dias": [
       {
        "dia": "12/12",
@@ -169,7 +169,7 @@
       },
       {
        "dia": "13/12",
-       "v": 3134
+       "v": 3136
       },
       {
        "dia": "14/12",
@@ -181,22 +181,22 @@
       },
       {
        "dia": "16/12",
-       "v": 1746
+       "v": 1747
       },
       {
        "dia": "17/12",
-       "v": 1743
+       "v": 1745
       },
       {
        "dia": "18/12",
-       "v": 1381
+       "v": 1405
       }
      ]
     },
     "estoque": {
-     "videos": 21,
+     "videos": 20,
      "carrosseis": 0,
-     "dias_videos": 1.8,
+     "dias_videos": 1.7,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18423,
-     "posts": 271,
+     "posts": 272,
      "alcance_dias": [
       {
        "dia": "12/12",
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 28,
+     "videos": 27,
      "carrosseis": 0,
-     "dias_videos": 2.3,
+     "dias_videos": 2.2,
      "dias_carrosseis": null
     },
     "grade": {
