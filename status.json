@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12 18:10",
+ "atualizado": "19/12 18:22",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 18:12",
+   "texto": "0 de 12 hoje · próxima 19:23",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.2 · 35 GB livres",
+   "texto": "Carga 0.7 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "19/12 17:20",
+  "lido": "19/12 18:16",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34026,
-     "posts": 396,
+     "seguidores": 34025,
+     "posts": 397,
      "alcance_dias": [
       {
        "dia": "12/12",
@@ -153,14 +153,14 @@
      "views7": 23413,
      "views7_ant": 13970,
      "engajadas7": 498,
-     "d7": -38,
+     "d7": -39,
      "d7_desde": "12/12"
     },
     "tiktok": {
      "seguidores": 2544,
      "d7": 85,
      "d1": 6,
-     "views7": 15551,
+     "views7": 15586,
      "views7_ant": 20828,
      "views_dias": [
       {
@@ -169,11 +169,11 @@
       },
       {
        "dia": "13/12",
-       "v": 3140
+       "v": 3141
       },
       {
        "dia": "14/12",
-       "v": 1748
+       "v": 1749
       },
       {
        "dia": "15/12",
@@ -181,7 +181,7 @@
       },
       {
        "dia": "16/12",
-       "v": 1755
+       "v": 1757
       },
       {
        "dia": "17/12",
@@ -189,14 +189,14 @@
       },
       {
        "dia": "18/12",
-       "v": 1514
+       "v": 1545
       }
      ]
     },
     "estoque": {
-     "videos": 13,
+     "videos": 12,
      "carrosseis": 0,
-     "dias_videos": 1.1,
+     "dias_videos": 1.0,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18421,
-     "posts": 279,
+     "posts": 280,
      "alcance_dias": [
       {
        "dia": "12/12",
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 20,
+     "videos": 19,
      "carrosseis": 0,
-     "dias_videos": 1.7,
+     "dias_videos": 1.6,
      "dias_carrosseis": null
     },
     "grade": {
