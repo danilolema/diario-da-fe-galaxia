@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12 14:22",
+ "atualizado": "19/12 14:32",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "19/12 13:36",
+  "lido": "19/12 14:32",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34026,
-     "posts": 393,
+     "posts": 394,
      "alcance_dias": [
       {
        "dia": "12/12",
@@ -148,8 +148,8 @@
      ],
      "alcance7": 9986,
      "alcance7_ant": 6107,
-     "novos7": 41,
-     "novos_d1": 0,
+     "novos7": 45,
+     "novos_d1": 4,
      "views7": 23413,
      "views7_ant": 13970,
      "engajadas7": 498,
@@ -160,8 +160,8 @@
      "seguidores": 2544,
      "d7": 85,
      "d1": 6,
-     "views7": 15472,
-     "views7_ant": 20813,
+     "views7": 15508,
+     "views7_ant": 20823,
      "views_dias": [
       {
        "dia": "12/12",
@@ -181,22 +181,22 @@
       },
       {
        "dia": "16/12",
-       "v": 1748
+       "v": 1750
       },
       {
        "dia": "17/12",
-       "v": 1763
+       "v": 1773
       },
       {
        "dia": "18/12",
-       "v": 1462
+       "v": 1486
       }
      ]
     },
     "estoque": {
-     "videos": 16,
+     "videos": 15,
      "carrosseis": 0,
-     "dias_videos": 1.3,
+     "dias_videos": 1.2,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18422,
-     "posts": 276,
+     "posts": 277,
      "alcance_dias": [
       {
        "dia": "12/12",
@@ -241,8 +241,8 @@
      ],
      "alcance7": 9584,
      "alcance7_ant": 5545,
-     "novos7": 52,
-     "novos_d1": 0,
+     "novos7": 58,
+     "novos_d1": 6,
      "views7": 16317,
      "views7_ant": 9542,
      "engajadas7": 402,
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 23,
+     "videos": 22,
      "carrosseis": 0,
-     "dias_videos": 1.9,
+     "dias_videos": 1.8,
      "dias_carrosseis": null
     },
     "grade": {
