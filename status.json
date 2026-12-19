@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12 21:22",
+ "atualizado": "18/12 21:34",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -54,7 +54,7 @@
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "11 de 12 hoje · próxima 21:25",
+   "texto": "12 de 12 hoje",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.5 · 35 GB livres",
+   "texto": "Carga 0.6 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 11,
+     "feitos": 12,
      "total": 12
     }
    },
