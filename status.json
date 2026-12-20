@@ -1,11 +1,11 @@
 {
- "atualizado": "20/12 16:18",
+ "atualizado": "20/12 16:30",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 20/12 16:18 | homem | https://youtu.be/eFX9kamR050 31:12-32:20",
+   "estado": "concluiu",
+   "texto": "Último corte: Mulher (Teste), 20/12 às 16:23",
    "orbita": 1,
    "grande": true
   },
@@ -33,14 +33,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "7 de 12 hoje · próxima 16:16",
+   "texto": "8 de 12 hoje · próxima 17:27",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "7 de 12 hoje · próxima 16:16",
+   "texto": "8 de 12 hoje · próxima 17:27",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 1.7 · 34 GB livres",
+   "texto": "Carga 1.6 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 7,
+     "feitos": 8,
      "total": 12
     }
    },
