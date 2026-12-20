@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12 02:28",
+ "atualizado": "20/12 02:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "20/12 01:44",
+  "lido": "20/12 02:40",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "19/12",
-       "v": 1483
+       "v": 1510
       }
      ],
-     "alcance7": 10203,
+     "alcance7": 10230,
      "alcance7_ant": 7325,
      "novos7": 35,
      "novos_d1": 0,
-     "views7": 23060,
+     "views7": 23111,
      "views7_ant": 17129,
-     "engajadas7": 515,
+     "engajadas7": 516,
      "d7": -43,
      "d7_desde": "13/12"
     },
@@ -236,14 +236,14 @@
       },
       {
        "dia": "19/12",
-       "v": 1223
+       "v": 1232
       }
      ],
-     "alcance7": 9316,
+     "alcance7": 9325,
      "alcance7_ant": 6838,
      "novos7": 44,
      "novos_d1": 0,
-     "views7": 15688,
+     "views7": 15712,
      "views7_ant": 11879,
      "engajadas7": 403,
      "d7": -14,
@@ -253,12 +253,12 @@
      "seguidores": 2234,
      "d7": 150,
      "d1": 31,
-     "views7": 19782,
-     "views7_ant": 37934,
+     "views7": 19948,
+     "views7_ant": 37935,
      "views_dias": [
       {
        "dia": "13/12",
-       "v": 1981
+       "v": 1984
       },
       {
        "dia": "14/12",
@@ -270,19 +270,19 @@
       },
       {
        "dia": "16/12",
-       "v": 1780
+       "v": 1781
       },
       {
        "dia": "17/12",
-       "v": 6869
+       "v": 6969
       },
       {
        "dia": "18/12",
-       "v": 3237
+       "v": 3266
       },
       {
        "dia": "19/12",
-       "v": 2241
+       "v": 2274
       }
      ]
     },
