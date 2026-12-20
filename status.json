@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12 10:58",
+ "atualizado": "20/12 11:10",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 11:07",
+   "texto": "0 de 12 hoje · próxima 12:18",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.3 · 35 GB livres",
+   "texto": "Carga 1.0 · 35 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "20/12 10:08",
+  "lido": "20/12 11:04",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34019,
-     "posts": 402,
+     "seguidores": 34018,
+     "posts": 403,
      "alcance_dias": [
       {
        "dia": "13/12",
@@ -153,27 +153,27 @@
      "views7": 23199,
      "views7_ant": 17129,
      "engajadas7": 518,
-     "d7": -49,
+     "d7": -50,
      "d7_desde": "13/12"
     },
     "tiktok": {
      "seguidores": 2548,
      "d7": 71,
      "d1": 4,
-     "views7": 13758,
-     "views7_ant": 24695,
+     "views7": 13793,
+     "views7_ant": 24711,
      "views_dias": [
       {
        "dia": "13/12",
-       "v": 3153
+       "v": 3155
       },
       {
        "dia": "14/12",
-       "v": 1753
+       "v": 1755
       },
       {
        "dia": "15/12",
-       "v": 1762
+       "v": 1763
       },
       {
        "dia": "16/12",
@@ -181,22 +181,22 @@
       },
       {
        "dia": "17/12",
-       "v": 1816
+       "v": 1817
       },
       {
        "dia": "18/12",
-       "v": 1778
+       "v": 1786
       },
       {
        "dia": "19/12",
-       "v": 1728
+       "v": 1749
       }
      ]
     },
     "estoque": {
-     "videos": 7,
+     "videos": 6,
      "carrosseis": 0,
-     "dias_videos": 0.6,
+     "dias_videos": 0.5,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18423,
-     "posts": 285,
+     "posts": 286,
      "alcance_dias": [
       {
        "dia": "13/12",
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 14,
+     "videos": 13,
      "carrosseis": 0,
-     "dias_videos": 1.2,
+     "dias_videos": 1.1,
      "dias_carrosseis": null
     },
     "grade": {
