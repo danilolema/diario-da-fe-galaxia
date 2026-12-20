@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12 16:30",
+ "atualizado": "20/12 16:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 1.6 · 34 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.9 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "20/12 15:44",
+  "lido": "20/12 16:40",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 34019,
-     "posts": 407,
+     "seguidores": 34018,
+     "posts": 408,
      "alcance_dias": [
       {
        "dia": "13/12",
@@ -153,15 +153,15 @@
      "views7": 23199,
      "views7_ant": 17129,
      "engajadas7": 518,
-     "d7": -49,
+     "d7": -50,
      "d7_desde": "13/12"
     },
     "tiktok": {
      "seguidores": 2548,
      "d7": 71,
      "d1": 4,
-     "views7": 13822,
-     "views7_ant": 24731,
+     "views7": 13834,
+     "views7_ant": 24737,
      "views_dias": [
       {
        "dia": "13/12",
@@ -169,7 +169,7 @@
       },
       {
        "dia": "14/12",
-       "v": 1759
+       "v": 1763
       },
       {
        "dia": "15/12",
@@ -177,24 +177,24 @@
       },
       {
        "dia": "16/12",
-       "v": 1770
+       "v": 1771
       },
       {
        "dia": "17/12",
-       "v": 1818
+       "v": 1819
       },
       {
        "dia": "18/12",
-       "v": 1787
+       "v": 1788
       },
       {
        "dia": "19/12",
-       "v": 1767
+       "v": 1772
       }
      ]
     },
     "estoque": {
-     "videos": 27,
+     "videos": 26,
      "carrosseis": 0,
      "dias_videos": 2.2,
      "dias_carrosseis": null
@@ -207,7 +207,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18427,
+     "seguidores": 18428,
      "posts": 290,
      "alcance_dias": [
       {
@@ -246,7 +246,7 @@
      "views7": 15724,
      "views7_ant": 11879,
      "engajadas7": 403,
-     "d7": -7,
+     "d7": -6,
      "d7_desde": "13/12"
     },
     "tiktok": {
