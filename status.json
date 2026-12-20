@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12 14:46",
+ "atualizado": "20/12 14:58",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.8 · 34 GB livres",
+   "texto": "Carga 0.2 · 34 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "20/12 13:52",
+  "lido": "20/12 14:48",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34018,
-     "posts": 405,
+     "posts": 406,
      "alcance_dias": [
       {
        "dia": "13/12",
@@ -160,8 +160,8 @@
      "seguidores": 2548,
      "d7": 71,
      "d1": 4,
-     "views7": 13813,
-     "views7_ant": 24719,
+     "views7": 13822,
+     "views7_ant": 24731,
      "views_dias": [
       {
        "dia": "13/12",
@@ -169,7 +169,7 @@
       },
       {
        "dia": "14/12",
-       "v": 1758
+       "v": 1759
       },
       {
        "dia": "15/12",
@@ -185,18 +185,18 @@
       },
       {
        "dia": "18/12",
-       "v": 1786
+       "v": 1787
       },
       {
        "dia": "19/12",
-       "v": 1760
+       "v": 1767
       }
      ]
     },
     "estoque": {
-     "videos": 23,
+     "videos": 28,
      "carrosseis": 0,
-     "dias_videos": 1.9,
+     "dias_videos": 2.3,
      "dias_carrosseis": null
     },
     "grade": {
@@ -207,8 +207,8 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18424,
-     "posts": 288,
+     "seguidores": 18426,
+     "posts": 289,
      "alcance_dias": [
       {
        "dia": "13/12",
@@ -246,7 +246,7 @@
      "views7": 15724,
      "views7_ant": 11879,
      "engajadas7": 403,
-     "d7": -10,
+     "d7": -8,
      "d7_desde": "13/12"
     },
     "tiktok": {
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 25,
+     "videos": 24,
      "carrosseis": 0,
-     "dias_videos": 2.1,
+     "dias_videos": 2.0,
      "dias_carrosseis": null
     },
     "grade": {
