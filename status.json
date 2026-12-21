@@ -1,11 +1,11 @@
 {
- "atualizado": "21/12 13:18",
+ "atualizado": "21/12 13:30",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 21/12 13:06 | mulher | https://youtu.be/bKvkb7JeRiA 14:14-14:56",
+   "texto": "Editando desde 21/12 13:23 | mulher | https://youtu.be/bKvkb7JeRiA 21:54-22:42",
    "orbita": 1,
    "grande": true
   },
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 13:29",
+   "texto": "0 de 12 hoje · próxima 14:40",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 1.8 · 32 GB livres",
+   "texto": "Carga 7.2 · 32 GB livres",
    "orbita": 1,
    "grande": false
   },
