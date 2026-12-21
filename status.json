@@ -1,18 +1,18 @@
 {
- "atualizado": "21/12 19:10",
+ "atualizado": "21/12 19:20",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "parado 21/12 19:08 (fim da rodada, 1 feitos)",
+   "estado": "concluiu",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "trabalhando",
-   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
@@ -67,15 +67,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "trabalhando",
-   "texto": "Baixando a pregação liberada (acesso único)",
+   "estado": "parada",
+   "texto": "Fechado. Só abre para a pregação que a Central liberar (1 acesso por vídeo)",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.4 · 31 GB livres",
+   "texto": "Carga 7.5 · 32 GB livres",
    "orbita": 1,
    "grande": false
   },
