@@ -1,11 +1,11 @@
 {
- "atualizado": "21/12 07:02",
+ "atualizado": "21/12 07:14",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "falha",
-   "texto": "Desistiu de um corte: mulher: https://youtu.be/FOBWdbmgtuI ERRO (3/3) v12 falhou: 2.py\", line 1300, in montar",
+   "estado": "trabalhando",
+   "texto": "Editando desde 21/12 07:06 | mulher | https://youtu.be/FOBWdbmgtuI 28:37-29:44",
    "orbita": 1,
    "grande": true
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.2 · 33 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 4.8 · 33 GB livres",
    "orbita": 1,
    "grande": false
   },
