@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12 18:46",
+ "atualizado": "21/12 18:58",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -11,8 +11,8 @@
   },
   {
    "nome": "Aprovação",
-   "estado": "trabalhando",
-   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
+   "estado": "esperando",
+   "texto": "1 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.3 · 32 GB livres",
+   "texto": "Carga 6.4 · 31 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "21/12 17:58",
+  "lido": "21/12 18:54",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34011,
-     "posts": 421,
+     "posts": 422,
      "alcance_dias": [
       {
        "dia": "14/12",
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 13,
+     "videos": 12,
      "carrosseis": 0,
-     "dias_videos": 1.1,
+     "dias_videos": 1.0,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18426,
-     "posts": 303,
+     "posts": 304,
      "alcance_dias": [
       {
        "dia": "14/12",
@@ -253,8 +253,8 @@
      "seguidores": 2321,
      "d7": 222,
      "d1": 38,
-     "views7": 23680,
-     "views7_ant": 40747,
+     "views7": 23764,
+     "views7_ant": 40765,
      "views_dias": [
       {
        "dia": "14/12",
@@ -270,19 +270,19 @@
       },
       {
        "dia": "17/12",
-       "v": 8791
+       "v": 8829
       },
       {
        "dia": "18/12",
-       "v": 3993
+       "v": 4018
       },
       {
        "dia": "19/12",
-       "v": 2566
+       "v": 2575
       },
       {
        "dia": "20/12",
-       "v": 2824
+       "v": 2836
       }
      ]
     },
