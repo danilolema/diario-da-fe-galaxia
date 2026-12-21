@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12 07:24",
+ "atualizado": "21/12 07:36",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.7 · 33 GB livres",
+   "texto": "Carga 5.4 · 33 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "21/12 06:40",
+  "lido": "21/12 07:36",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -160,12 +160,12 @@
      "seguidores": 2548,
      "d7": 61,
      "d1": 4,
-     "views7": 12798,
-     "views7_ant": 27900,
+     "views7": 12818,
+     "views7_ant": 27905,
      "views_dias": [
       {
        "dia": "14/12",
-       "v": 1783
+       "v": 1784
       },
       {
        "dia": "15/12",
@@ -189,7 +189,7 @@
       },
       {
        "dia": "20/12",
-       "v": 2039
+       "v": 2058
       }
      ]
     },
@@ -253,7 +253,7 @@
      "seguidores": 2283,
      "d7": 184,
      "d1": 49,
-     "views7": 22992,
+     "views7": 23071,
      "views7_ant": 40419,
      "views_dias": [
       {
@@ -262,27 +262,27 @@
       },
       {
        "dia": "15/12",
-       "v": 1979
+       "v": 1980
       },
       {
        "dia": "16/12",
-       "v": 1802
+       "v": 1803
       },
       {
        "dia": "17/12",
-       "v": 8470
+       "v": 8496
       },
       {
        "dia": "18/12",
-       "v": 3856
+       "v": 3868
       },
       {
        "dia": "19/12",
-       "v": 2516
+       "v": 2521
       },
       {
        "dia": "20/12",
-       "v": 2649
+       "v": 2683
       }
      ]
     },
