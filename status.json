@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12 20:44",
+ "atualizado": "22/12 20:56",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.2 · 29 GB livres",
+   "texto": "Carga 8.5 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "22/12 19:50",
+  "lido": "22/12 20:48",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -160,8 +160,8 @@
      "seguidores": 2558,
      "d7": 66,
      "d1": 4,
-     "views7": 13136,
-     "views7_ant": 29797,
+     "views7": 13166,
+     "views7_ant": 29799,
      "views_dias": [
       {
        "dia": "15/12",
@@ -169,7 +169,7 @@
       },
       {
        "dia": "16/12",
-       "v": 1783
+       "v": 1784
       },
       {
        "dia": "17/12",
@@ -177,19 +177,19 @@
       },
       {
        "dia": "18/12",
-       "v": 1803
+       "v": 1806
       },
       {
        "dia": "19/12",
-       "v": 1834
+       "v": 1835
       },
       {
        "dia": "20/12",
-       "v": 2203
+       "v": 2212
       },
       {
        "dia": "21/12",
-       "v": 1911
+       "v": 1927
       }
      ]
     },
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18429,
-     "posts": 317,
+     "posts": 318,
      "alcance_dias": [
       {
        "dia": "15/12",
@@ -253,8 +253,8 @@
      "seguidores": 2341,
      "d7": 217,
      "d1": 20,
-     "views7": 25618,
-     "views7_ant": 42879,
+     "views7": 25710,
+     "views7_ant": 42886,
      "views_dias": [
       {
        "dia": "15/12",
@@ -266,30 +266,30 @@
       },
       {
        "dia": "17/12",
-       "v": 9167
+       "v": 9199
       },
       {
        "dia": "18/12",
-       "v": 4305
+       "v": 4332
       },
       {
        "dia": "19/12",
-       "v": 2630
+       "v": 2633
       },
       {
        "dia": "20/12",
-       "v": 2893
+       "v": 2899
       },
       {
        "dia": "21/12",
-       "v": 2829
+       "v": 2853
       }
      ]
     },
     "estoque": {
-     "videos": 1,
+     "videos": 0,
      "carrosseis": 0,
-     "dias_videos": 0.1,
+     "dias_videos": 0.0,
      "dias_carrosseis": null
     },
     "grade": {
