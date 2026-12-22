@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12 10:46",
+ "atualizado": "22/12 10:57",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "concluiu",
-   "texto": "Pregações transcritas e prontas para escolher trechos",
+   "estado": "trabalhando",
+   "texto": "parado 22/12 10:54",
    "orbita": 1,
    "grande": false
   },
@@ -47,14 +47,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "2 de 12 hoje · próxima 10:47",
+   "texto": "3 de 12 hoje · próxima 11:58",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "2 de 12 hoje · próxima 10:47",
+   "texto": "3 de 12 hoje · próxima 11:58",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.4 · 30 GB livres",
+   "texto": "Carga 2.8 · 30 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "22/12 10:00",
+  "lido": "22/12 10:56",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34005,
-     "posts": 426,
+     "posts": 427,
      "alcance_dias": [
       {
        "dia": "15/12",
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 8,
+     "videos": 7,
      "carrosseis": 0,
-     "dias_videos": 0.7,
+     "dias_videos": 0.6,
      "dias_carrosseis": null
     },
     "grade": {
@@ -207,8 +207,8 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18426,
-     "posts": 309,
+     "seguidores": 18427,
+     "posts": 310,
      "alcance_dias": [
       {
        "dia": "15/12",
@@ -246,19 +246,19 @@
      "views7": 14910,
      "views7_ant": 16014,
      "engajadas7": 428,
-     "d7": -3,
+     "d7": -2,
      "d7_desde": "15/12"
     },
     "tiktok": {
      "seguidores": 2321,
      "d7": 197,
      "d1": 38,
-     "views7": 25002,
-     "views7_ant": 42657,
+     "views7": 25127,
+     "views7_ant": 42659,
      "views_dias": [
       {
        "dia": "15/12",
-       "v": 1985
+       "v": 1986
       },
       {
        "dia": "16/12",
@@ -266,23 +266,23 @@
       },
       {
        "dia": "17/12",
-       "v": 9026
+       "v": 9046
       },
       {
        "dia": "18/12",
-       "v": 4197
+       "v": 4215
       },
       {
        "dia": "19/12",
-       "v": 2620
+       "v": 2622
       },
       {
        "dia": "20/12",
-       "v": 2871
+       "v": 2875
       },
       {
        "dia": "21/12",
-       "v": 2499
+       "v": 2579
       }
      ]
     },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 2,
+     "feitos": 3,
      "total": 12
     }
    },
