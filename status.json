@@ -1,11 +1,11 @@
 {
- "atualizado": "23/12 00:28",
+ "atualizado": "23/12 00:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 22/12 23:54 | mulher | https://youtu.be/rDC1ItgksdE 1:19:26-1:20:11",
+   "texto": "Editando desde 23/12 00:34 | homem | https://youtu.be/s5oztdk3YO0 16:35-17:46",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 9.7 · 29 GB livres",
+   "texto": "Carga 11.3 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "22/12 23:40",
+  "lido": "23/12 00:36",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -117,10 +117,6 @@
      "seguidores": 34002,
      "posts": 435,
      "alcance_dias": [
-      {
-       "dia": "15/12",
-       "v": 1993
-      },
       {
        "dia": "16/12",
        "v": 1862
@@ -144,29 +140,29 @@
       {
        "dia": "21/12",
        "v": 1051
+      },
+      {
+       "dia": "22/12",
+       "v": 444
       }
      ],
-     "alcance7": 9791,
-     "alcance7_ant": 10099,
-     "novos7": 35,
-     "novos_d1": 4,
-     "views7": 20708,
-     "views7_ant": 24200,
-     "engajadas7": 502,
-     "d7": -62,
-     "d7_desde": "15/12"
+     "alcance7": 8242,
+     "alcance7_ant": 10899,
+     "novos7": 26,
+     "novos_d1": 0,
+     "views7": 17075,
+     "views7_ant": 25743,
+     "engajadas7": 417,
+     "d7": -57,
+     "d7_desde": "16/12"
     },
     "tiktok": {
      "seguidores": 2558,
-     "d7": 66,
+     "d7": 59,
      "d1": 4,
-     "views7": 13175,
-     "views7_ant": 29803,
+     "views7": 13266,
+     "views7_ant": 24627,
      "views_dias": [
-      {
-       "dia": "15/12",
-       "v": 1777
-      },
       {
        "dia": "16/12",
        "v": 1784
@@ -177,26 +173,30 @@
       },
       {
        "dia": "18/12",
-       "v": 1808
+       "v": 1811
       },
       {
        "dia": "19/12",
-       "v": 1835
+       "v": 1837
       },
       {
        "dia": "20/12",
-       "v": 2215
+       "v": 2216
       },
       {
        "dia": "21/12",
-       "v": 1931
+       "v": 1932
+      },
+      {
+       "dia": "22/12",
+       "v": 1861
       }
      ]
     },
     "estoque": {
-     "videos": 0,
+     "videos": 1,
      "carrosseis": 0,
-     "dias_videos": 0.0,
+     "dias_videos": 0.1,
      "dias_carrosseis": null
     },
     "grade": {
@@ -210,10 +210,6 @@
      "seguidores": 18431,
      "posts": 318,
      "alcance_dias": [
-      {
-       "dia": "15/12",
-       "v": 1604
-      },
       {
        "dia": "16/12",
        "v": 1343
@@ -237,52 +233,56 @@
       {
        "dia": "21/12",
        "v": 1299
+      },
+      {
+       "dia": "22/12",
+       "v": 1044
       }
      ],
-     "alcance7": 9186,
-     "alcance7_ant": 8948,
-     "novos7": 53,
-     "novos_d1": 10,
-     "views7": 14910,
-     "views7_ant": 16014,
-     "engajadas7": 428,
-     "d7": 2,
-     "d7_desde": "15/12"
+     "alcance7": 8626,
+     "alcance7_ant": 8632,
+     "novos7": 49,
+     "novos_d1": 0,
+     "views7": 13798,
+     "views7_ant": 15263,
+     "engajadas7": 446,
+     "d7": -1,
+     "d7_desde": "16/12"
     },
     "tiktok": {
      "seguidores": 2341,
-     "d7": 217,
+     "d7": 202,
      "d1": 20,
-     "views7": 25834,
-     "views7_ant": 42888,
+     "views7": 26131,
+     "views7_ant": 29465,
      "views_dias": [
-      {
-       "dia": "15/12",
-       "v": 1991
-      },
       {
        "dia": "16/12",
        "v": 1807
       },
       {
        "dia": "17/12",
-       "v": 9256
+       "v": 9280
       },
       {
        "dia": "18/12",
-       "v": 4363
+       "v": 4382
       },
       {
        "dia": "19/12",
-       "v": 2634
+       "v": 2635
       },
       {
        "dia": "20/12",
-       "v": 2902
+       "v": 2904
       },
       {
        "dia": "21/12",
-       "v": 2881
+       "v": 2888
+      },
+      {
+       "dia": "22/12",
+       "v": 2235
       }
      ]
     },
