@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12 23:30",
+ "atualizado": "22/12 23:41",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.4 · 29 GB livres",
+   "texto": "Carga 8.6 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "22/12 22:44",
+  "lido": "22/12 23:40",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 34002,
-     "posts": 434,
+     "posts": 435,
      "alcance_dias": [
       {
        "dia": "15/12",
@@ -207,7 +207,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18430,
+     "seguidores": 18431,
      "posts": 318,
      "alcance_dias": [
       {
@@ -246,7 +246,7 @@
      "views7": 14910,
      "views7_ant": 16014,
      "engajadas7": 428,
-     "d7": 1,
+     "d7": 2,
      "d7_desde": "15/12"
     },
     "tiktok": {
