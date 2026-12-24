@@ -1,11 +1,11 @@
 {
- "atualizado": "24/12 02:04",
+ "atualizado": "24/12 02:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 24/12 01:33 | mulher | https://youtu.be/FOBWdbmgtuI 49:18-49:58",
+   "texto": "Editando desde 24/12 02:06 | homem | https://youtu.be/Ff1YWTXrKhY 17:10-18:04",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 8.6 · 21 GB livres",
+   "texto": "Carga 7.1 · 21 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 01:15",
+  "lido": "24/12 02:12",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "23/12",
-       "v": 1284
+       "v": 1303
       }
      ],
-     "alcance7": 7695,
+     "alcance7": 7714,
      "alcance7_ant": 11960,
      "novos7": 27,
      "novos_d1": 0,
-     "views7": 15758,
+     "views7": 15857,
      "views7_ant": 27864,
-     "engajadas7": 411,
+     "engajadas7": 413,
      "d7": -50,
      "d7_desde": "17/12"
     },
@@ -160,7 +160,7 @@
      "seguidores": 2570,
      "d7": 62,
      "d1": 12,
-     "views7": 13714,
+     "views7": 13896,
      "views7_ant": 20183,
      "views_dias": [
       {
@@ -173,7 +173,7 @@
       },
       {
        "dia": "19/12",
-       "v": 1845
+       "v": 1846
       },
       {
        "dia": "20/12",
@@ -181,22 +181,22 @@
       },
       {
        "dia": "21/12",
-       "v": 1946
+       "v": 1947
       },
       {
        "dia": "22/12",
-       "v": 2506
+       "v": 2558
       },
       {
        "dia": "23/12",
-       "v": 1552
+       "v": 1680
       }
      ]
     },
     "estoque": {
-     "videos": 5,
+     "videos": 6,
      "carrosseis": 0,
-     "dias_videos": 0.4,
+     "dias_videos": 0.5,
      "dias_carrosseis": null
     },
     "grade": {
@@ -236,16 +236,16 @@
       },
       {
        "dia": "23/12",
-       "v": 1584
+       "v": 1612
       }
      ],
-     "alcance7": 8911,
+     "alcance7": 8939,
      "alcance7_ant": 9088,
      "novos7": 53,
      "novos_d1": 0,
-     "views7": 13830,
+     "views7": 13871,
      "views7_ant": 15992,
-     "engajadas7": 470,
+     "engajadas7": 471,
      "d7": 9,
      "d7_desde": "17/12"
     },
@@ -287,7 +287,7 @@
      ]
     },
     "estoque": {
-     "videos": 2,
+     "videos": 3,
      "carrosseis": 0,
      "dias_videos": 0.2,
      "dias_carrosseis": null
