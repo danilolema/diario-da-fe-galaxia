@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12 03:00",
+ "atualizado": "24/12 03:11",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.1 · 21 GB livres",
+   "texto": "Carga 11.3 · 23 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 02:12",
+  "lido": "24/12 03:10",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "23/12",
-       "v": 1303
+       "v": 1324
       }
      ],
-     "alcance7": 7714,
+     "alcance7": 7735,
      "alcance7_ant": 11960,
      "novos7": 27,
      "novos_d1": 0,
-     "views7": 15857,
+     "views7": 15908,
      "views7_ant": 27864,
-     "engajadas7": 413,
+     "engajadas7": 414,
      "d7": -50,
      "d7_desde": "17/12"
     },
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 6,
+     "videos": 7,
      "carrosseis": 0,
-     "dias_videos": 0.5,
+     "dias_videos": 0.6,
      "dias_carrosseis": null
     },
     "grade": {
@@ -236,14 +236,14 @@
       },
       {
        "dia": "23/12",
-       "v": 1612
+       "v": 1632
       }
      ],
-     "alcance7": 8939,
+     "alcance7": 8959,
      "alcance7_ant": 9088,
      "novos7": 53,
      "novos_d1": 0,
-     "views7": 13871,
+     "views7": 13899,
      "views7_ant": 15992,
      "engajadas7": 471,
      "d7": 9,
@@ -253,7 +253,7 @@
      "seguidores": 2357,
      "d7": 210,
      "d1": 16,
-     "views7": 26488,
+     "views7": 26504,
      "views7_ant": 17680,
      "views_dias": [
       {
@@ -262,7 +262,7 @@
       },
       {
        "dia": "18/12",
-       "v": 4463
+       "v": 4470
       },
       {
        "dia": "19/12",
@@ -278,18 +278,18 @@
       },
       {
        "dia": "22/12",
-       "v": 2423
+       "v": 2427
       },
       {
        "dia": "23/12",
-       "v": 1428
+       "v": 1433
       }
      ]
     },
     "estoque": {
-     "videos": 3,
+     "videos": 4,
      "carrosseis": 0,
-     "dias_videos": 0.2,
+     "dias_videos": 0.3,
      "dias_carrosseis": null
     },
     "grade": {
