@@ -1,18 +1,18 @@
 {
- "atualizado": "24/12 14:26",
+ "atualizado": "24/12 14:38",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 24/12 13:56 | mulher | https://youtu.be/FOBWdbmgtuI 1:42-2:52",
+   "texto": "Editando desde 24/12 14:36 | mulher | https://youtu.be/FOBWdbmgtuI 1:42-2:52",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "5 corte(s) segurado(s) para conferência",
+   "texto": "6 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.6 · 22 GB livres",
+   "texto": "Carga 2.1 · 22 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 13:32",
+  "lido": "24/12 14:31",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33996,
-     "posts": 452,
+     "posts": 453,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -194,7 +194,7 @@
      ]
     },
     "estoque": {
-     "videos": 10,
+     "videos": 9,
      "carrosseis": 0,
      "dias_videos": 0.8,
      "dias_carrosseis": null
@@ -207,8 +207,8 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18445,
-     "posts": 334,
+     "seguidores": 18446,
+     "posts": 335,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -246,7 +246,7 @@
      "views7": 13917,
      "views7_ant": 15992,
      "engajadas7": 471,
-     "d7": 11,
+     "d7": 12,
      "d7_desde": "17/12"
     },
     "tiktok": {
