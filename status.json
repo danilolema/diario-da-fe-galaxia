@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12 07:50",
+ "atualizado": "24/12 08:03",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -32,15 +32,15 @@
   },
   {
    "nome": "Instagram Homem",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:00",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:11",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
-   "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:00",
+   "estado": "concluiu",
+   "texto": "1 de 12 hoje · próxima 09:11",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 7.1 · 21 GB livres",
+   "texto": "Carga 10.0 · 21 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 06:58",
+  "lido": "24/12 07:54",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -160,8 +160,8 @@
      "seguidores": 2570,
      "d7": 62,
      "d1": 12,
-     "views7": 14035,
-     "views7_ant": 20183,
+     "views7": 14242,
+     "views7_ant": 20188,
      "views_dias": [
       {
        "dia": "17/12",
@@ -185,22 +185,22 @@
       },
       {
        "dia": "22/12",
-       "v": 2599
+       "v": 2691
       },
       {
        "dia": "23/12",
-       "v": 1778
+       "v": 1893
       }
      ]
     },
     "estoque": {
-     "videos": 10,
+     "videos": 11,
      "carrosseis": 0,
-     "dias_videos": 0.8,
+     "dias_videos": 0.9,
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 0,
+     "feitos": 1,
      "total": 12
     }
    },
@@ -243,7 +243,7 @@
      "alcance7_ant": 9088,
      "novos7": 53,
      "novos_d1": 0,
-     "views7": 13916,
+     "views7": 13917,
      "views7_ant": 15992,
      "engajadas7": 471,
      "d7": 9,
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 9,
+     "videos": 11,
      "carrosseis": 0,
-     "dias_videos": 0.8,
+     "dias_videos": 0.9,
      "dias_carrosseis": null
     },
     "grade": {
