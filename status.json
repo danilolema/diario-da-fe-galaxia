@@ -1,11 +1,11 @@
 {
- "atualizado": "24/12 10:38",
+ "atualizado": "24/12 10:50",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 24/12 10:18 | homem | https://youtu.be/Ff1YWTXrKhY 01:28-02:31",
+   "texto": "Editando desde 24/12 10:42 | mulher | https://youtu.be/m0nWv1N1hLU 6:53-7:54",
    "orbita": 1,
    "grande": true
   },
@@ -25,8 +25,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "concluiu",
-   "texto": "Grade rodando nas duas redes",
+   "estado": "trabalhando",
+   "texto": "Publicando agora",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.9 · 25 GB livres",
+   "texto": "Carga 7.6 · 25 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 09:46",
+  "lido": "24/12 10:42",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33997,
-     "posts": 449,
+     "posts": 450,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -157,9 +157,9 @@
      "d7_desde": "17/12"
     },
     "tiktok": {
-     "seguidores": 2570,
-     "d7": 62,
-     "d1": 12,
+     "seguidores": 2580,
+     "d7": 72,
+     "d1": 10,
      "views7": 14401,
      "views7_ant": 20188,
      "views_dias": [
@@ -250,19 +250,19 @@
      "d7_desde": "17/12"
     },
     "tiktok": {
-     "seguidores": 2357,
-     "d7": 210,
-     "d1": 16,
-     "views7": 26550,
-     "views7_ant": 17680,
+     "seguidores": 2376,
+     "d7": 229,
+     "d1": 19,
+     "views7": 26583,
+     "views7_ant": 17682,
      "views_dias": [
       {
        "dia": "17/12",
-       "v": 9631
+       "v": 9648
       },
       {
        "dia": "18/12",
-       "v": 4474
+       "v": 4481
       },
       {
        "dia": "19/12",
@@ -278,11 +278,11 @@
       },
       {
        "dia": "22/12",
-       "v": 2430
+       "v": 2433
       },
       {
        "dia": "23/12",
-       "v": 1438
+       "v": 1444
       }
      ]
     },
