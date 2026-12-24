@@ -1,11 +1,11 @@
 {
- "atualizado": "24/12 12:28",
+ "atualizado": "24/12 12:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 24/12 12:15 | homem | https://youtu.be/6IP5wcDYkIU 26:21-27:13",
+   "texto": "Editando desde 24/12 12:37 | mulher | https://youtu.be/rvgZkigN0sQ 26:00-26:54",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.7 · 25 GB livres",
+   "texto": "Carga 4.3 · 24 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 11:40",
+  "lido": "24/12 12:36",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -148,8 +148,8 @@
      ],
      "alcance7": 7768,
      "alcance7_ant": 11960,
-     "novos7": 27,
-     "novos_d1": 0,
+     "novos7": 40,
+     "novos_d1": 13,
      "views7": 15963,
      "views7_ant": 27864,
      "engajadas7": 417,
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 8,
+     "videos": 10,
      "carrosseis": 0,
-     "dias_videos": 0.7,
+     "dias_videos": 0.8,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18445,
-     "posts": 332,
+     "posts": 333,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -253,36 +253,36 @@
      "seguidores": 2376,
      "d7": 229,
      "d1": 19,
-     "views7": 26583,
-     "views7_ant": 17682,
+     "views7": 26622,
+     "views7_ant": 17691,
      "views_dias": [
       {
        "dia": "17/12",
-       "v": 9648
+       "v": 9662
       },
       {
        "dia": "18/12",
-       "v": 4481
+       "v": 4488
       },
       {
        "dia": "19/12",
-       "v": 2657
+       "v": 2659
       },
       {
        "dia": "20/12",
-       "v": 2924
+       "v": 2925
       },
       {
        "dia": "21/12",
-       "v": 2996
+       "v": 2998
       },
       {
        "dia": "22/12",
-       "v": 2433
+       "v": 2436
       },
       {
        "dia": "23/12",
-       "v": 1444
+       "v": 1454
       }
      ]
     },
