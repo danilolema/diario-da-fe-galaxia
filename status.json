@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12 15:12",
+ "atualizado": "24/12 15:27",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.0 · 23 GB livres",
+   "texto": "Carga 5.0 · 25 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 14:31",
+  "lido": "24/12 15:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33996,
-     "posts": 453,
+     "posts": 454,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -160,7 +160,7 @@
      "seguidores": 2580,
      "d7": 72,
      "d1": 10,
-     "views7": 14602,
+     "views7": 14678,
      "views7_ant": 20195,
      "views_dias": [
       {
@@ -181,22 +181,22 @@
       },
       {
        "dia": "21/12",
-       "v": 1951
+       "v": 1954
       },
       {
        "dia": "22/12",
-       "v": 2701
+       "v": 2708
       },
       {
        "dia": "23/12",
-       "v": 2231
+       "v": 2297
       }
      ]
     },
     "estoque": {
-     "videos": 9,
+     "videos": 7,
      "carrosseis": 0,
-     "dias_videos": 0.8,
+     "dias_videos": 0.6,
      "dias_carrosseis": null
     },
     "grade": {
@@ -253,8 +253,8 @@
      "seguidores": 2376,
      "d7": 229,
      "d1": 19,
-     "views7": 26622,
-     "views7_ant": 17691,
+     "views7": 26646,
+     "views7_ant": 17773,
      "views_dias": [
       {
        "dia": "17/12",
@@ -262,27 +262,27 @@
       },
       {
        "dia": "18/12",
-       "v": 4488
+       "v": 4495
       },
       {
        "dia": "19/12",
-       "v": 2659
+       "v": 2660
       },
       {
        "dia": "20/12",
-       "v": 2925
+       "v": 2929
       },
       {
        "dia": "21/12",
-       "v": 2998
+       "v": 3000
       },
       {
        "dia": "22/12",
-       "v": 2436
+       "v": 2439
       },
       {
        "dia": "23/12",
-       "v": 1454
+       "v": 1461
       }
      ]
     },
