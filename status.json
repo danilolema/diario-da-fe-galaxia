@@ -1,11 +1,11 @@
 {
- "atualizado": "24/12 13:30",
+ "atualizado": "24/12 13:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 24/12 13:21 | mulher | https://youtu.be/_IGyn0wval8 48:24-49:14",
+   "texto": "Editando desde 24/12 13:40 | homem | https://youtu.be/CbUYgT0WA_0 07:58-08:45",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.8 · 23 GB livres",
+   "texto": "Carga 2.5 · 22 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 12:36",
+  "lido": "24/12 13:32",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 33997,
-     "posts": 451,
+     "seguidores": 33996,
+     "posts": 452,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -153,14 +153,14 @@
      "views7": 15963,
      "views7_ant": 27864,
      "engajadas7": 417,
-     "d7": -48,
+     "d7": -49,
      "d7_desde": "17/12"
     },
     "tiktok": {
      "seguidores": 2580,
      "d7": 72,
      "d1": 10,
-     "views7": 14529,
+     "views7": 14602,
      "views7_ant": 20195,
      "views_dias": [
       {
@@ -173,23 +173,23 @@
       },
       {
        "dia": "19/12",
-       "v": 1846
+       "v": 1847
       },
       {
        "dia": "20/12",
-       "v": 2226
+       "v": 2230
       },
       {
        "dia": "21/12",
-       "v": 1949
+       "v": 1951
       },
       {
        "dia": "22/12",
-       "v": 2698
+       "v": 2701
       },
       {
        "dia": "23/12",
-       "v": 2168
+       "v": 2231
       }
      ]
     },
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18445,
-     "posts": 333,
+     "posts": 334,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -241,8 +241,8 @@
      ],
      "alcance7": 8966,
      "alcance7_ant": 9088,
-     "novos7": 53,
-     "novos_d1": 0,
+     "novos7": 65,
+     "novos_d1": 12,
      "views7": 13917,
      "views7_ant": 15992,
      "engajadas7": 471,
