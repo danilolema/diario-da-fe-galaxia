@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12 19:04",
+ "atualizado": "24/12 19:16",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -47,14 +47,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:03",
+   "texto": "10 de 12 hoje · próxima 20:14",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:03",
+   "texto": "10 de 12 hoje · próxima 20:14",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.4 · 24 GB livres",
+   "texto": "Carga 2.9 · 24 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 18:14",
+  "lido": "24/12 19:12",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33995,
-     "posts": 456,
+     "posts": 457,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -160,8 +160,8 @@
      "seguidores": 2580,
      "d7": 72,
      "d1": 10,
-     "views7": 14773,
-     "views7_ant": 20203,
+     "views7": 14920,
+     "views7_ant": 20208,
      "views_dias": [
       {
        "dia": "17/12",
@@ -177,19 +177,19 @@
       },
       {
        "dia": "20/12",
-       "v": 2230
+       "v": 2233
       },
       {
        "dia": "21/12",
-       "v": 1954
+       "v": 1956
       },
       {
        "dia": "22/12",
-       "v": 2712
+       "v": 2721
       },
       {
        "dia": "23/12",
-       "v": 2388
+       "v": 2521
       }
      ]
     },
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18448,
-     "posts": 338,
+     "posts": 339,
      "alcance_dias": [
       {
        "dia": "17/12",
@@ -287,13 +287,13 @@
      ]
     },
     "estoque": {
-     "videos": 10,
+     "videos": 9,
      "carrosseis": 0,
      "dias_videos": 0.8,
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 9,
+     "feitos": 10,
      "total": 12
     }
    },
