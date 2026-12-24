@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12 06:12",
+ "atualizado": "24/12 06:27",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -11,8 +11,8 @@
   },
   {
    "nome": "Aprovação",
-   "estado": "trabalhando",
-   "texto": "Conferindo 1 corte(s) novo(s) — liberação automática",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.7 · 23 GB livres",
+   "texto": "Carga 6.3 · 23 GB livres",
    "orbita": 1,
    "grande": false
   },
