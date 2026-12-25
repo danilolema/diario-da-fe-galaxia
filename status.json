@@ -1,11 +1,11 @@
 {
- "atualizado": "25/12 04:28",
+ "atualizado": "25/12 04:41",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 25/12 04:20 | homem | https://youtu.be/s5oztdk3YO0 1:20:36-1:21:26",
+   "texto": "Editando desde 25/12 04:36 | homem | https://youtu.be/slJUlGoXHUU 9:14-10:06",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.6 · 27 GB livres",
+   "texto": "Carga 3.1 · 26 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "25/12 03:44",
+  "lido": "25/12 04:40",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "24/12",
-       "v": 2104
+       "v": 2118
       }
      ],
-     "alcance7": 8764,
+     "alcance7": 8778,
      "alcance7_ant": 11243,
      "novos7": 35,
      "novos_d1": 0,
-     "views7": 18213,
+     "views7": 18232,
      "views7_ant": 25743,
-     "engajadas7": 493,
+     "engajadas7": 494,
      "d7": -47,
      "d7_desde": "18/12"
     },
@@ -160,7 +160,7 @@
      "seguidores": 2580,
      "d7": 51,
      "d1": 10,
-     "views7": 15043,
+     "views7": 15136,
      "views7_ant": 17269,
      "views_dias": [
       {
@@ -177,7 +177,7 @@
       },
       {
        "dia": "21/12",
-       "v": 1958
+       "v": 1959
       },
       {
        "dia": "22/12",
@@ -185,18 +185,18 @@
       },
       {
        "dia": "23/12",
-       "v": 2881
+       "v": 2933
       },
       {
        "dia": "24/12",
-       "v": 1490
+       "v": 1530
       }
      ]
     },
     "estoque": {
-     "videos": 10,
+     "videos": 12,
      "carrosseis": 0,
-     "dias_videos": 0.8,
+     "dias_videos": 1.0,
      "dias_carrosseis": null
     },
     "grade": {
@@ -236,14 +236,14 @@
       },
       {
        "dia": "24/12",
-       "v": 1452
+       "v": 1454
       }
      ],
-     "alcance7": 9077,
+     "alcance7": 9079,
      "alcance7_ant": 9434,
      "novos7": 57,
      "novos_d1": 0,
-     "views7": 14411,
+     "views7": 14415,
      "views7_ant": 16073,
      "engajadas7": 486,
      "d7": 17,
