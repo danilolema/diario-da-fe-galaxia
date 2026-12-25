@@ -1,5 +1,5 @@
 {
- "atualizado": "25/12 00:48",
+ "atualizado": "25/12 01:00",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.2 · 27 GB livres",
+   "texto": "Carga 8.4 · 27 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,18 +109,14 @@
   }
  ],
  "metricas": {
-  "lido": "24/12 23:54",
+  "lido": "25/12 00:52",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 33995,
+     "seguidores": 33994,
      "posts": 459,
      "alcance_dias": [
-      {
-       "dia": "17/12",
-       "v": 1108
-      },
       {
        "dia": "18/12",
        "v": 895
@@ -144,29 +140,29 @@
       {
        "dia": "23/12",
        "v": 1357
+      },
+      {
+       "dia": "24/12",
+       "v": 2014
       }
      ],
-     "alcance7": 7768,
-     "alcance7_ant": 11960,
-     "novos7": 40,
-     "novos_d1": 13,
-     "views7": 15964,
-     "views7_ant": 27864,
-     "engajadas7": 417,
-     "d7": -50,
-     "d7_desde": "17/12"
+     "alcance7": 8674,
+     "alcance7_ant": 11243,
+     "novos7": 35,
+     "novos_d1": 0,
+     "views7": 17975,
+     "views7_ant": 25743,
+     "engajadas7": 489,
+     "d7": -48,
+     "d7_desde": "18/12"
     },
     "tiktok": {
      "seguidores": 2580,
-     "d7": 72,
+     "d7": 51,
      "d1": 10,
-     "views7": 15224,
-     "views7_ant": 20213,
+     "views7": 14934,
+     "views7_ant": 17269,
      "views_dias": [
-      {
-       "dia": "17/12",
-       "v": 1825
-      },
       {
        "dia": "18/12",
        "v": 1818
@@ -177,7 +173,7 @@
       },
       {
        "dia": "20/12",
-       "v": 2233
+       "v": 2234
       },
       {
        "dia": "21/12",
@@ -185,18 +181,22 @@
       },
       {
        "dia": "22/12",
-       "v": 2761
+       "v": 2810
       },
       {
        "dia": "23/12",
-       "v": 2780
+       "v": 2819
+      },
+      {
+       "dia": "24/12",
+       "v": 1446
       }
      ]
     },
     "estoque": {
-     "videos": 5,
+     "videos": 6,
      "carrosseis": 0,
-     "dias_videos": 0.4,
+     "dias_videos": 0.5,
      "dias_carrosseis": null
     },
     "grade": {
@@ -210,10 +210,6 @@
      "seguidores": 18448,
      "posts": 341,
      "alcance_dias": [
-      {
-       "dia": "17/12",
-       "v": 1341
-      },
       {
        "dia": "18/12",
        "v": 1218
@@ -237,29 +233,29 @@
       {
        "dia": "23/12",
        "v": 1639
+      },
+      {
+       "dia": "24/12",
+       "v": 1434
       }
      ],
-     "alcance7": 8966,
-     "alcance7_ant": 9088,
-     "novos7": 65,
-     "novos_d1": 12,
-     "views7": 13918,
-     "views7_ant": 15992,
-     "engajadas7": 471,
-     "d7": 14,
-     "d7_desde": "17/12"
+     "alcance7": 9059,
+     "alcance7_ant": 9434,
+     "novos7": 57,
+     "novos_d1": 0,
+     "views7": 14325,
+     "views7_ant": 16073,
+     "engajadas7": 484,
+     "d7": 17,
+     "d7_desde": "18/12"
     },
     "tiktok": {
      "seguidores": 2376,
-     "d7": 229,
+     "d7": 214,
      "d1": 19,
-     "views7": 26789,
-     "views7_ant": 17788,
+     "views7": 19567,
+     "views7_ant": 25512,
      "views_dias": [
-      {
-       "dia": "17/12",
-       "v": 9683
-      },
       {
        "dia": "18/12",
        "v": 4523
@@ -283,13 +279,17 @@
       {
        "dia": "23/12",
        "v": 1482
+      },
+      {
+       "dia": "24/12",
+       "v": 2461
       }
      ]
     },
     "estoque": {
-     "videos": 9,
+     "videos": 11,
      "carrosseis": 0,
-     "dias_videos": 0.8,
+     "dias_videos": 0.9,
      "dias_carrosseis": null
     },
     "grade": {
