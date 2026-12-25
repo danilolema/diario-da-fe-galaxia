@@ -1,11 +1,11 @@
 {
- "atualizado": "25/12 02:30",
+ "atualizado": "25/12 02:42",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 25/12 02:12 | mulher | https://youtu.be/m0nWv1N1hLU 41:50-42:52",
+   "texto": "Editando desde 25/12 02:32 | homem | https://youtu.be/s5oztdk3YO0 1:01:52-1:03:03",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 4.9 · 27 GB livres",
+   "texto": "Carga 3.0 · 27 GB livres",
    "orbita": 1,
    "grande": false
   },
