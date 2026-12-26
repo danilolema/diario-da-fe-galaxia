@@ -1,18 +1,18 @@
 {
- "atualizado": "26/12 10:28",
+ "atualizado": "26/12 10:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "parada",
-   "texto": "Sem corte novo na última rodada",
+   "estado": "trabalhando",
+   "texto": "Editando desde 26/12 10:38 | homem | https://youtu.be/-OANTTqQXw8 32:12-33:27",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "concluiu",
-   "texto": "Nada esperando aprovação",
+   "estado": "esperando",
+   "texto": "1 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 0.3 · 28 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 5.4 · 28 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "26/12 09:36",
+  "lido": "26/12 10:32",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33993,
-     "posts": 473,
+     "posts": 474,
      "alcance_dias": [
       {
        "dia": "19/12",
@@ -194,7 +194,7 @@
      ]
     },
     "estoque": {
-     "videos": 3,
+     "videos": 2,
      "carrosseis": 0,
      "dias_videos": 0.2,
      "dias_carrosseis": null
@@ -236,14 +236,14 @@
       },
       {
        "dia": "25/12",
-       "v": 971
+       "v": 972
       }
      ],
-     "alcance7": 8834,
+     "alcance7": 8835,
      "alcance7_ant": 9584,
      "novos7": 59,
      "novos_d1": 0,
-     "views7": 14103,
+     "views7": 14104,
      "views7_ant": 16317,
      "engajadas7": 489,
      "d7": 27,
