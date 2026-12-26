@@ -1,11 +1,11 @@
 {
- "atualizado": "26/12 14:16",
+ "atualizado": "26/12 14:28",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 26/12 14:15 | homem | https://youtu.be/CbUYgT0WA_0 48:36-49:29",
+   "estado": "parada",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
@@ -47,14 +47,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "4 de 12 hoje · próxima 14:20",
+   "texto": "4 de 12 hoje · próxima 15:30",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "4 de 12 hoje · próxima 14:20",
+   "texto": "4 de 12 hoje · próxima 15:30",
    "orbita": 2,
    "grande": true
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 2.9 · 23 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.3 · 23 GB livres",
    "orbita": 1,
    "grande": false
   },
