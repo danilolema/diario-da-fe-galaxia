@@ -1,5 +1,5 @@
 {
- "atualizado": "26/12 08:40",
+ "atualizado": "26/12 08:52",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:45",
+   "texto": "0 de 12 hoje · próxima 09:56",
    "orbita": 1,
    "grande": false
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 1.6 · 28 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.9 · 28 GB livres",
    "orbita": 1,
    "grande": false
   },
