@@ -1,5 +1,5 @@
 {
- "atualizado": "26/12 04:46",
+ "atualizado": "26/12 04:56",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.2 · 28 GB livres",
+   "texto": "Carga 0.5 · 28 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "26/12 04:00",
+  "lido": "26/12 04:56",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "25/12",
-       "v": 1655
+       "v": 1661
       }
      ],
-     "alcance7": 9552,
+     "alcance7": 9558,
      "alcance7_ant": 9986,
      "novos7": 38,
      "novos_d1": 0,
-     "views7": 19958,
+     "views7": 19974,
      "views7_ant": 23413,
-     "engajadas7": 551,
+     "engajadas7": 552,
      "d7": -41,
      "d7_desde": "19/12"
     },
@@ -160,7 +160,7 @@
      "seguidores": 2588,
      "d7": 50,
      "d1": 8,
-     "views7": 15166,
+     "views7": 15188,
      "views7_ant": 16157,
      "views_dias": [
       {
@@ -181,15 +181,15 @@
       },
       {
        "dia": "23/12",
-       "v": 3066
+       "v": 3079
       },
       {
        "dia": "24/12",
-       "v": 1785
+       "v": 1786
       },
       {
        "dia": "25/12",
-       "v": 1439
+       "v": 1447
       }
      ]
     },
@@ -236,14 +236,14 @@
       },
       {
        "dia": "25/12",
-       "v": 961
+       "v": 969
       }
      ],
-     "alcance7": 8824,
+     "alcance7": 8832,
      "alcance7_ant": 9584,
      "novos7": 59,
      "novos_d1": 0,
-     "views7": 14094,
+     "views7": 14103,
      "views7_ant": 16317,
      "engajadas7": 489,
      "d7": 26,
@@ -253,7 +253,7 @@
      "seguidores": 2402,
      "d7": 199,
      "d1": 26,
-     "views7": 17387,
+     "views7": 17408,
      "views7_ant": 27955,
      "views_dias": [
       {
@@ -278,11 +278,11 @@
       },
       {
        "dia": "24/12",
-       "v": 2710
+       "v": 2712
       },
       {
        "dia": "25/12",
-       "v": 2018
+       "v": 2037
       }
      ]
     },
