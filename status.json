@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12 03:08",
+ "atualizado": "27/12 03:20",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.5 · 29 GB livres",
+   "texto": "Carga 0.7 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,12 +109,12 @@
   }
  ],
  "metricas": {
-  "lido": "27/12 02:24",
+  "lido": "27/12 03:20",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 33993,
+     "seguidores": 33992,
      "posts": 481,
      "alcance_dias": [
       {
@@ -143,29 +143,29 @@
       },
       {
        "dia": "26/12",
-       "v": 1458
+       "v": 1470
       }
      ],
-     "alcance7": 9467,
+     "alcance7": 9479,
      "alcance7_ant": 10276,
      "novos7": 43,
      "novos_d1": 0,
-     "views7": 20037,
+     "views7": 20070,
      "views7_ant": 23199,
      "engajadas7": 561,
-     "d7": -32,
+     "d7": -33,
      "d7_desde": "20/12"
     },
     "tiktok": {
      "seguidores": 2601,
      "d7": 57,
      "d1": 13,
-     "views7": 15262,
+     "views7": 15298,
      "views7_ant": 14142,
      "views_dias": [
       {
        "dia": "20/12",
-       "v": 2245
+       "v": 2246
       },
       {
        "dia": "21/12",
@@ -177,7 +177,7 @@
       },
       {
        "dia": "23/12",
-       "v": 3305
+       "v": 3312
       },
       {
        "dia": "24/12",
@@ -189,7 +189,7 @@
       },
       {
        "dia": "26/12",
-       "v": 1590
+       "v": 1618
       }
      ]
     },
@@ -236,14 +236,14 @@
       },
       {
        "dia": "26/12",
-       "v": 683
+       "v": 685
       }
      ],
-     "alcance7": 8284,
+     "alcance7": 8286,
      "alcance7_ant": 9329,
      "novos7": 61,
      "novos_d1": 0,
-     "views7": 13246,
+     "views7": 13251,
      "views7_ant": 15724,
      "engajadas7": 459,
      "d7": 29,
