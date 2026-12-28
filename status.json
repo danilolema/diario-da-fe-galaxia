@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12 09:56",
+ "atualizado": "28/12 10:08",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 09:56",
+   "texto": "0 de 12 hoje · próxima 11:07",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "28/12 09:12",
+  "lido": "28/12 10:08",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -150,7 +150,7 @@
      "alcance7_ant": 10148,
      "novos7": 48,
      "novos_d1": 0,
-     "views7": 19765,
+     "views7": 19768,
      "views7_ant": 22038,
      "engajadas7": 572,
      "d7": -31,
@@ -160,12 +160,12 @@
      "seguidores": 2608,
      "d7": 60,
      "d1": 1,
-     "views7": 13263,
+     "views7": 13266,
      "views7_ant": 13230,
      "views_dias": [
       {
        "dia": "21/12",
-       "v": 1980
+       "v": 1981
       },
       {
        "dia": "22/12",
@@ -185,7 +185,7 @@
       },
       {
        "dia": "26/12",
-       "v": 1689
+       "v": 1691
       },
       {
        "dia": "27/12",
@@ -253,8 +253,8 @@
      "seguidores": 2457,
      "d7": 174,
      "d1": 9,
-     "views7": 12912,
-     "views7_ant": 26137,
+     "views7": 12930,
+     "views7_ant": 26141,
      "views_dias": [
       {
        "dia": "21/12",
@@ -262,19 +262,19 @@
       },
       {
        "dia": "22/12",
-       "v": 2517
+       "v": 2519
       },
       {
        "dia": "23/12",
-       "v": 1555
+       "v": 1559
       },
       {
        "dia": "24/12",
-       "v": 2803
+       "v": 2806
       },
       {
        "dia": "25/12",
-       "v": 2253
+       "v": 2262
       },
       {
        "dia": "26/12",
