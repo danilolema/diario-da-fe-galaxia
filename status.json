@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12 20:52",
+ "atualizado": "27/12 21:04",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -33,14 +33,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 21:00",
+   "texto": "0 de 12 hoje",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 21:00",
+   "texto": "0 de 12 hoje",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.4 · 29 GB livres",
+   "texto": "Carga 0.2 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "27/12 20:08",
+  "lido": "27/12 21:04",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -160,7 +160,7 @@
      "seguidores": 2607,
      "d7": 63,
      "d1": 6,
-     "views7": 15479,
+     "views7": 15487,
      "views7_ant": 14172,
      "views_dias": [
       {
@@ -169,19 +169,19 @@
       },
       {
        "dia": "21/12",
-       "v": 1975
+       "v": 1976
       },
       {
        "dia": "22/12",
-       "v": 2838
+       "v": 2841
       },
       {
        "dia": "23/12",
-       "v": 3371
+       "v": 3372
       },
       {
        "dia": "24/12",
-       "v": 1817
+       "v": 1818
       },
       {
        "dia": "25/12",
@@ -189,7 +189,7 @@
       },
       {
        "dia": "26/12",
-       "v": 1672
+       "v": 1674
       }
      ]
     },
@@ -253,8 +253,8 @@
      "seguidores": 2448,
      "d7": 214,
      "d1": 17,
-     "views7": 15788,
-     "views7_ant": 25052,
+     "views7": 15790,
+     "views7_ant": 25195,
      "views_dias": [
       {
        "dia": "20/12",
@@ -270,7 +270,7 @@
       },
       {
        "dia": "23/12",
-       "v": 1544
+       "v": 1546
       },
       {
        "dia": "24/12",
