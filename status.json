@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12 08:24",
+ "atualizado": "29/12 08:36",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -47,14 +47,14 @@
   {
    "nome": "Instagram Mulher",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:25",
+   "texto": "0 de 12 hoje · próxima 09:36",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 08:25",
+   "texto": "0 de 12 hoje · próxima 09:36",
    "orbita": 2,
    "grande": true
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 1.5 · 29 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.9 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "29/12 07:36",
+  "lido": "29/12 08:32",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -157,9 +157,9 @@
      "d7_desde": "22/12"
     },
     "tiktok": {
-     "seguidores": 2608,
-     "d7": 54,
-     "d1": 1,
+     "seguidores": 2614,
+     "d7": 60,
+     "d1": 6,
      "views7": 11652,
      "views7_ant": 13366,
      "views_dias": [
@@ -250,9 +250,9 @@
      "d7_desde": "22/12"
     },
     "tiktok": {
-     "seguidores": 2457,
-     "d7": 136,
-     "d1": 9,
+     "seguidores": 2473,
+     "d7": 152,
+     "d1": 16,
      "views7": 10024,
      "views7_ant": 27841,
      "views_dias": [
