@@ -1,11 +1,11 @@
 {
- "atualizado": "29/12 09:58",
+ "atualizado": "29/12 10:08",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "parada",
-   "texto": "Sem corte novo na última rodada",
+   "estado": "trabalhando",
+   "texto": "Editando desde 29/12 10:03 | mulher | https://youtu.be/SFw3F6LHIqQ 3:24-4:28",
    "orbita": 1,
    "grande": true
   },
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "trabalhando",
-   "texto": "trabalhando desde 29/12 09:58 | https://www.youtube.com/watch?v=SFw3F6LHIqQ | pedaço 1:00:00 de 1:04:02",
+   "estado": "concluiu",
+   "texto": "Pregações transcritas e prontas para escolher trechos",
    "orbita": 1,
    "grande": false
   },
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 09:56",
+   "texto": "0 de 12 hoje · próxima 11:07",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.3 · 29 GB livres",
+   "texto": "Carga 3.1 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
