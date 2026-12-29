@@ -1,11 +1,11 @@
 {
- "atualizado": "29/12 12:32",
+ "atualizado": "29/12 12:44",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 29/12 12:31 | mulher | https://youtu.be/SFw3F6LHIqQ 40:20-40:59",
+   "estado": "falha",
+   "texto": "Desistiu de um corte: homem: https://youtu.be/Hdx-_AgqSRE ERRO (3/3) câmera fora do meio: 4.33s seguidos fora do meio (máx 1.5s), 22.9% no total: corte não ent…",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.0 · 29 GB livres",
+   "texto": "Carga 2.6 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
