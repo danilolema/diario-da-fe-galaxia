@@ -1,11 +1,11 @@
 {
- "atualizado": "29/12 11:14",
+ "atualizado": "29/12 11:26",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 29/12 11:13 | mulher | https://youtu.be/SFw3F6LHIqQ 21:51-22:39",
+   "texto": "Editando desde 29/12 11:25 | mulher | https://youtu.be/SFw3F6LHIqQ 25:15-26:12",
    "orbita": 1,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 5.0 · 29 GB livres",
+   "texto": "Carga 3.4 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,12 +109,12 @@
   }
  ],
  "metricas": {
-  "lido": "29/12 10:24",
+  "lido": "29/12 11:20",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 33977,
+     "seguidores": 33976,
      "posts": 481,
      "alcance_dias": [
       {
@@ -153,19 +153,19 @@
      "views7": 18929,
      "views7_ant": 20708,
      "engajadas7": 552,
-     "d7": -31,
+     "d7": -32,
      "d7_desde": "22/12"
     },
     "tiktok": {
      "seguidores": 2614,
      "d7": 60,
      "d1": 6,
-     "views7": 11653,
-     "views7_ant": 13366,
+     "views7": 11662,
+     "views7_ant": 13368,
      "views_dias": [
       {
        "dia": "22/12",
-       "v": 2851
+       "v": 2852
       },
       {
        "dia": "23/12",
@@ -173,7 +173,7 @@
       },
       {
        "dia": "24/12",
-       "v": 1823
+       "v": 1825
       },
       {
        "dia": "25/12",
@@ -181,7 +181,7 @@
       },
       {
        "dia": "26/12",
-       "v": 1710
+       "v": 1716
       },
       {
        "dia": "27/12",
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18456,
-     "posts": 358,
+     "posts": 359,
      "alcance_dias": [
       {
        "dia": "22/12",
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 1,
+     "videos": 2,
      "carrosseis": 0,
-     "dias_videos": 0.1,
+     "dias_videos": 0.2,
      "dias_carrosseis": null
     },
     "grade": {
