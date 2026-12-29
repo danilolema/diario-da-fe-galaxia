@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12 23:52",
+ "atualizado": "29/12 00:04",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -33,35 +33,35 @@
   {
    "nome": "Instagram Homem",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:25",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje",
+   "texto": "0 de 12 hoje · próxima 08:45",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.2 · 29 GB livres",
+   "texto": "Carga 0.3 · 29 GB livres",
    "orbita": 1,
    "grande": false
   },
