@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12 19:46",
+ "atualizado": "29/12 19:58",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -33,14 +33,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:49",
+   "texto": "9 de 12 hoje · próxima 21:00",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "9 de 12 hoje · próxima 19:49",
+   "texto": "9 de 12 hoje · próxima 21:00",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.7 · 28 GB livres",
+   "texto": "Carga 0.4 · 28 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "29/12 18:54",
+  "lido": "29/12 19:50",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33970,
-     "posts": 489,
+     "posts": 490,
      "alcance_dias": [
       {
        "dia": "22/12",
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 8,
+     "videos": 7,
      "carrosseis": 0,
-     "dias_videos": 0.7,
+     "dias_videos": 0.6,
      "dias_carrosseis": null
     },
     "grade": {
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18460,
-     "posts": 366,
+     "posts": 367,
      "alcance_dias": [
       {
        "dia": "22/12",
@@ -287,7 +287,7 @@
      ]
     },
     "estoque": {
-     "videos": 3,
+     "videos": 2,
      "carrosseis": 0,
      "dias_videos": 0.2,
      "dias_carrosseis": null
