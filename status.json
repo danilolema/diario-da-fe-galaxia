@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12 09:52",
+ "atualizado": "30/12 10:04",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -12,7 +12,7 @@
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "6 corte(s) segurado(s) para conferência",
+   "texto": "8 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
@@ -61,7 +61,7 @@
   {
    "nome": "Instagram Compras",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 09:56",
+   "texto": "0 de 12 hoje · próxima 11:07",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 8.4 · 25 GB livres",
+   "texto": "Carga 8.0 · 25 GB livres",
    "orbita": 1,
    "grande": false
   },
