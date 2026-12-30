@@ -1,18 +1,18 @@
 {
- "atualizado": "30/12 09:42",
+ "atualizado": "30/12 09:52",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 30/12 09:41 | mulher | https://youtu.be/SFw3F6LHIqQ 28:47-30:05",
+   "texto": "Editando desde 30/12 09:51 | mulher | https://youtu.be/SFw3F6LHIqQ 32:15-32:55",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "5 corte(s) segurado(s) para conferência",
+   "texto": "6 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 9.0 · 25 GB livres",
+   "texto": "Carga 8.4 · 25 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,12 +109,12 @@
   }
  ],
  "metricas": {
-  "lido": "30/12 08:54",
+  "lido": "30/12 09:50",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 33966,
+     "seguidores": 33961,
      "posts": 494,
      "alcance_dias": [
       {
@@ -153,13 +153,13 @@
      "views7": 19322,
      "views7_ant": 17133,
      "engajadas7": 588,
-     "d7": -36,
+     "d7": -41,
      "d7_desde": "23/12"
     },
     "tiktok": {
-     "seguidores": 2614,
-     "d7": 56,
-     "d1": 6,
+     "seguidores": 2636,
+     "d7": 78,
+     "d1": 22,
      "views7": 10359,
      "views7_ant": 14427,
      "views_dias": [
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 1,
+     "videos": 13,
      "carrosseis": 0,
-     "dias_videos": 0.1,
+     "dias_videos": 1.1,
      "dias_carrosseis": null
     },
     "grade": {
@@ -207,7 +207,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18461,
+     "seguidores": 18463,
      "posts": 370,
      "alcance_dias": [
       {
@@ -246,13 +246,13 @@
      "views7": 11517,
      "views7_ant": 13869,
      "engajadas7": 465,
-     "d7": 30,
+     "d7": 32,
      "d7_desde": "23/12"
     },
     "tiktok": {
-     "seguidores": 2473,
-     "d7": 132,
-     "d1": 16,
+     "seguidores": 2527,
+     "d7": 186,
+     "d1": 54,
      "views7": 10759,
      "views7_ant": 28645,
      "views_dias": [
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 0,
+     "videos": 6,
      "carrosseis": 0,
-     "dias_videos": 0.0,
+     "dias_videos": 0.5,
      "dias_carrosseis": null
     },
     "grade": {
