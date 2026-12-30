@@ -1,11 +1,11 @@
 {
- "atualizado": "30/12 12:31",
+ "atualizado": "30/12 12:42",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 30/12 11:46 | mulher | https://youtu.be/SFw3F6LHIqQ 58:02-58:48",
+   "texto": "parado 30/12 12:41 (fim da rodada, 2 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -67,15 +67,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "parada",
-   "texto": "Fechado. Só abre para a pregação que a Central liberar (1 acesso por vídeo)",
+   "estado": "trabalhando",
+   "texto": "Baixando a pregação liberada (acesso único)",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 9.8 · 26 GB livres",
+   "texto": "Carga 9.6 · 26 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "30/12 11:42",
+  "lido": "30/12 12:39",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -243,7 +243,7 @@
      "alcance7_ant": 8670,
      "novos7": 52,
      "novos_d1": 0,
-     "views7": 11517,
+     "views7": 11519,
      "views7_ant": 13869,
      "engajadas7": 465,
      "d7": 32,
@@ -253,16 +253,16 @@
      "seguidores": 2527,
      "d7": 186,
      "d1": 54,
-     "views7": 10877,
-     "views7_ant": 28646,
+     "views7": 10943,
+     "views7_ant": 28653,
      "views_dias": [
       {
        "dia": "23/12",
-       "v": 1606
+       "v": 1607
       },
       {
        "dia": "24/12",
-       "v": 2926
+       "v": 2930
       },
       {
        "dia": "25/12",
@@ -282,14 +282,14 @@
       },
       {
        "dia": "29/12",
-       "v": 3261
+       "v": 3322
       }
      ]
     },
     "estoque": {
-     "videos": 7,
+     "videos": 8,
      "carrosseis": 0,
-     "dias_videos": 0.6,
+     "dias_videos": 0.7,
      "dias_carrosseis": null
     },
     "grade": {
