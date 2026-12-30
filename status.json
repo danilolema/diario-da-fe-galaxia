@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12 01:22",
+ "atualizado": "30/12 01:34",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.5 · 28 GB livres",
+   "texto": "Carga 0.2 · 28 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "30/12 00:30",
+  "lido": "30/12 01:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "29/12",
-       "v": 723
+       "v": 731
       }
      ],
-     "alcance7": 9190,
+     "alcance7": 9198,
      "alcance7_ant": 8273,
      "novos7": 53,
      "novos_d1": 0,
-     "views7": 19255,
+     "views7": 19276,
      "views7_ant": 17133,
-     "engajadas7": 587,
+     "engajadas7": 588,
      "d7": -35,
      "d7_desde": "23/12"
     },
@@ -160,24 +160,24 @@
      "seguidores": 2614,
      "d7": 56,
      "d1": 6,
-     "views7": 10075,
-     "views7_ant": 14421,
+     "views7": 10345,
+     "views7_ant": 14425,
      "views_dias": [
       {
        "dia": "23/12",
-       "v": 3704
+       "v": 3707
       },
       {
        "dia": "24/12",
-       "v": 1826
+       "v": 1832
       },
       {
        "dia": "25/12",
-       "v": 1567
+       "v": 1568
       },
       {
        "dia": "26/12",
-       "v": 1718
+       "v": 1722
       },
       {
        "dia": "27/12",
@@ -189,7 +189,7 @@
       },
       {
        "dia": "29/12",
-       "v": 1260
+       "v": 1516
       }
      ]
     },
@@ -207,7 +207,7 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18461,
+     "seguidores": 18460,
      "posts": 369,
      "alcance_dias": [
       {
@@ -236,17 +236,17 @@
       },
       {
        "dia": "29/12",
-       "v": 1436
+       "v": 1476
       }
      ],
-     "alcance7": 7290,
+     "alcance7": 7330,
      "alcance7_ant": 8670,
      "novos7": 52,
      "novos_d1": 0,
-     "views7": 11415,
+     "views7": 11452,
      "views7_ant": 13869,
-     "engajadas7": 457,
-     "d7": 30,
+     "engajadas7": 461,
+     "d7": 29,
      "d7_desde": "23/12"
     },
     "tiktok": {
