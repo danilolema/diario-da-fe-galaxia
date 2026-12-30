@@ -1,11 +1,11 @@
 {
- "atualizado": "30/12 14:20",
+ "atualizado": "30/12 14:31",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 30/12 13:23 | mulher | https://youtu.be/JuMn1rIEBvE 45:09-46:16",
+   "texto": "parado 30/12 14:30 (fim da rodada, 1 feitos)",
    "orbita": 1,
    "grande": true
   },
@@ -67,15 +67,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "parada",
-   "texto": "Fechado. Só abre para a pregação que a Central liberar (1 acesso por vídeo)",
+   "estado": "trabalhando",
+   "texto": "Baixando a pregação liberada (acesso único)",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 6.3 · 24 GB livres",
+   "texto": "Carga 4.9 · 25 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "30/12 13:34",
+  "lido": "30/12 14:31",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -148,8 +148,8 @@
      ],
      "alcance7": 9214,
      "alcance7_ant": 8273,
-     "novos7": 53,
-     "novos_d1": 0,
+     "novos7": 64,
+     "novos_d1": 11,
      "views7": 19322,
      "views7_ant": 17133,
      "engajadas7": 588,
@@ -241,8 +241,8 @@
      ],
      "alcance7": 7382,
      "alcance7_ant": 8670,
-     "novos7": 52,
-     "novos_d1": 0,
+     "novos7": 64,
+     "novos_d1": 12,
      "views7": 11519,
      "views7_ant": 13869,
      "engajadas7": 465,
