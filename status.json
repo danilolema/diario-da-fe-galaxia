@@ -1,25 +1,25 @@
 {
- "atualizado": "30/12 15:50",
+ "atualizado": "30/12 16:00",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "parada",
-   "texto": "Sem corte novo na última rodada",
+   "estado": "trabalhando",
+   "texto": "Editando desde 30/12 16:00 | mulher | https://youtu.be/SFw3F6LHIqQ 55:00-55:56",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "11 corte(s) segurado(s) para conferência",
+   "texto": "13 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Transcrição",
-   "estado": "falha",
-   "texto": "erro | https://www.youtube.com/watch?v=nEu-jwBgJS4 | Command '['nice', '-n', '19', '/opt/diario-whisper/bin/python', '/opt/diario-da-fe/editor/leitor_fala.py',…",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 30/12 15:56 | https://www.youtube.com/watch?v=nEu-jwBgJS4 | pedaço 0:00 de 1:06:28",
    "orbita": 1,
    "grande": false
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 1.1 · 26 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 7.8 · 24 GB livres",
    "orbita": 1,
    "grande": false
   },
