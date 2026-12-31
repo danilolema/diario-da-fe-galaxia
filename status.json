@@ -1,11 +1,11 @@
 {
- "atualizado": "30/12 20:54",
+ "atualizado": "30/12 21:06",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "parado 30/12 20:54 (cedendo a vez ao download)",
+   "estado": "parada",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
@@ -67,15 +67,15 @@
   },
   {
    "nome": "YouTube",
-   "estado": "trabalhando",
-   "texto": "Baixando a pregação liberada (acesso único)",
+   "estado": "parada",
+   "texto": "Fechado. Só abre para a pregação que a Central liberar (1 acesso por vídeo)",
    "orbita": 1,
    "grande": false
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 1.0 · 24 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 1.8 · 24 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "30/12 20:06",
+  "lido": "30/12 21:02",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -160,7 +160,7 @@
      "seguidores": 2636,
      "d7": 78,
      "d1": 22,
-     "views7": 10396,
+     "views7": 10409,
      "views7_ant": 14437,
      "views_dias": [
       {
@@ -189,7 +189,7 @@
       },
       {
        "dia": "29/12",
-       "v": 1562
+       "v": 1575
       }
      ]
     },
@@ -287,9 +287,9 @@
      ]
     },
     "estoque": {
-     "videos": 17,
+     "videos": 16,
      "carrosseis": 0,
-     "dias_videos": 1.4,
+     "dias_videos": 1.3,
      "dias_carrosseis": null
     },
     "grade": {
