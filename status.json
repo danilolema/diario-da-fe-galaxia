@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12 09:00",
+ "atualizado": "31/12 09:10",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -11,8 +11,8 @@
   },
   {
    "nome": "Aprovação",
-   "estado": "esperando",
-   "texto": "1 corte(s) segurado(s) para conferência",
+   "estado": "concluiu",
+   "texto": "Nada esperando aprovação",
    "orbita": 1,
    "grande": false
   },
@@ -25,22 +25,22 @@
   },
   {
    "nome": "Postador",
-   "estado": "concluiu",
-   "texto": "Grade rodando nas duas redes",
+   "estado": "trabalhando",
+   "texto": "Publicando agora",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "9 de 100 hoje · próxima 09:05",
+   "texto": "9 de 100 hoje · próxima 09:16",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "9 de 100 hoje · próxima 09:05",
+   "texto": "9 de 100 hoje · próxima 09:16",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.3 · 19 GB livres",
+   "texto": "Carga 2.3 · 19 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "31/12 08:14",
+  "lido": "31/12 09:10",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33953,
-     "posts": 501,
+     "posts": 503,
      "alcance_dias": [
       {
        "dia": "24/12",
@@ -194,9 +194,9 @@
      ]
     },
     "estoque": {
-     "videos": 32,
+     "videos": 30,
      "carrosseis": 0,
-     "dias_videos": 2.7,
+     "dias_videos": 2.5,
      "dias_carrosseis": null
     },
     "grade": {
@@ -207,8 +207,8 @@
    "mulher": {
     "nome": "Diário da Fé Mulher",
     "instagram": {
-     "seguidores": 18467,
-     "posts": 376,
+     "seguidores": 18468,
+     "posts": 378,
      "alcance_dias": [
       {
        "dia": "24/12",
@@ -243,30 +243,30 @@
      "alcance7_ant": 8966,
      "novos7": 52,
      "novos_d1": 0,
-     "views7": 10129,
+     "views7": 10131,
      "views7_ant": 13918,
      "engajadas7": 411,
-     "d7": 23,
+     "d7": 24,
      "d7_desde": "24/12"
     },
     "tiktok": {
      "seguidores": 2527,
      "d7": 170,
      "d1": 54,
-     "views7": 9838,
+     "views7": 9855,
      "views7_ant": 28601,
      "views_dias": [
       {
        "dia": "24/12",
-       "v": 2943
+       "v": 2945
       },
       {
        "dia": "25/12",
-       "v": 2342
+       "v": 2344
       },
       {
        "dia": "26/12",
-       "v": 757
+       "v": 758
       },
       {
        "dia": "27/12",
@@ -278,18 +278,18 @@
       },
       {
        "dia": "29/12",
-       "v": 3530
+       "v": 3541
       },
       {
        "dia": "30/12",
-       "v": 266
+       "v": 267
       }
      ]
     },
     "estoque": {
-     "videos": 29,
+     "videos": 33,
      "carrosseis": 0,
-     "dias_videos": 2.4,
+     "dias_videos": 2.8,
      "dias_carrosseis": null
     },
     "grade": {
