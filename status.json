@@ -1,11 +1,11 @@
 {
- "atualizado": "31/12 05:30",
+ "atualizado": "31/12 05:42",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 31/12 05:18 | mulher | https://youtu.be/nEu-jwBgJS4 24:24-25:16",
+   "texto": "Editando desde 31/12 05:39 | mulher | https://youtu.be/nEu-jwBgJS4 29:04-29:57",
    "orbita": 1,
    "grande": true
   },
@@ -18,8 +18,8 @@
   },
   {
    "nome": "Transcrição",
-   "estado": "concluiu",
-   "texto": "Pregações transcritas e prontas para escolher trechos",
+   "estado": "trabalhando",
+   "texto": "trabalhando desde 31/12 05:41 | https://www.youtube.com/watch?v=I9UBJU9D9jg | pedaço 0:00 de 50:57",
    "orbita": 1,
    "grande": false
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 7.5 · 19 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.9 · 18 GB livres",
    "orbita": 1,
    "grande": false
   },
