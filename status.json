@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12 05:54",
+ "atualizado": "31/12 06:06",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -19,7 +19,7 @@
   {
    "nome": "Transcrição",
    "estado": "trabalhando",
-   "texto": "trabalhando desde 31/12 05:49 | https://www.youtube.com/watch?v=I9UBJU9D9jg | pedaço 10:00 de 50:57",
+   "texto": "trabalhando desde 31/12 06:01 | https://www.youtube.com/watch?v=I9UBJU9D9jg | pedaço 20:00 de 50:57",
    "orbita": 1,
    "grande": false
   },
@@ -32,15 +32,15 @@
   },
   {
    "nome": "Instagram Homem",
-   "estado": "parada",
-   "texto": "0 de 100 hoje · próxima 06:00",
+   "estado": "concluiu",
+   "texto": "1 de 100 hoje · próxima 06:10",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
-   "estado": "parada",
-   "texto": "0 de 100 hoje · próxima 06:00",
+   "estado": "concluiu",
+   "texto": "1 de 100 hoje · próxima 06:10",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 9.3 · 18 GB livres",
+   "texto": "Carga 1.6 · 18 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 0,
+     "feitos": 1,
      "total": 100
     }
    },
