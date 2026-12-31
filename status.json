@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12 01:46",
+ "atualizado": "31/12 01:58",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.1 · 20 GB livres",
+   "texto": "Carga 3.5 · 19 GB livres",
    "orbita": 1,
    "grande": false
   },
