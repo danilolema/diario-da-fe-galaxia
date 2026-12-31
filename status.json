@@ -1,11 +1,11 @@
 {
- "atualizado": "31/12 07:28",
+ "atualizado": "31/12 07:40",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 31/12 07:04 | mulher | https://youtu.be/nEu-jwBgJS4 37:26-38:32",
+   "texto": "Editando desde 31/12 07:30 | mulher | https://youtu.be/nEu-jwBgJS4 38:36-39:35",
    "orbita": 1,
    "grande": true
   },
@@ -19,7 +19,7 @@
   {
    "nome": "Transcrição",
    "estado": "trabalhando",
-   "texto": "trabalhando desde 31/12 07:27 | https://www.youtube.com/watch?v=4dP5PFHWZoY | pedaço 1:00:00 de 1:24:15",
+   "texto": "trabalhando desde 31/12 07:38 | https://www.youtube.com/watch?v=4dP5PFHWZoY | pedaço 1:20:00 de 1:24:15",
    "orbita": 1,
    "grande": false
   },
@@ -33,28 +33,28 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "4 de 100 hoje · próxima 07:33",
+   "texto": "5 de 100 hoje · próxima 07:43",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "4 de 100 hoje · próxima 07:33",
+   "texto": "5 de 100 hoje · próxima 07:43",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "3 de 100 hoje · próxima 07:27",
+   "texto": "4 de 100 hoje · próxima 07:47",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "3 de 100 hoje · próxima 07:27",
+   "texto": "4 de 100 hoje · próxima 07:47",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.0 · 17 GB livres",
+   "texto": "Carga 7.4 · 17 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 4,
+     "feitos": 5,
      "total": 100
     }
    },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 3,
+     "feitos": 4,
      "total": 100
     }
    },
