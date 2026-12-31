@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12 04:06",
+ "atualizado": "31/12 04:18",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -12,7 +12,7 @@
   {
    "nome": "Aprovação",
    "estado": "esperando",
-   "texto": "1 corte(s) segurado(s) para conferência",
+   "texto": "2 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 11.1 · 19 GB livres",
+   "texto": "Carga 1.6 · 19 GB livres",
    "orbita": 1,
    "grande": false
   },
