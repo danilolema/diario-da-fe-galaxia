@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12 09:10",
+ "atualizado": "31/12 09:22",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -25,36 +25,36 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "9 de 100 hoje · próxima 09:16",
+   "texto": "10 de 100 hoje · próxima 09:26",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "9 de 100 hoje · próxima 09:16",
+   "texto": "10 de 100 hoje · próxima 09:26",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "8 de 100 hoje · próxima 09:10",
+   "texto": "9 de 100 hoje · próxima 09:30",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "8 de 100 hoje · próxima 09:10",
+   "texto": "9 de 100 hoje · próxima 09:30",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 2.3 · 19 GB livres",
+   "texto": "Carga 8.3 · 19 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 9,
+     "feitos": 10,
      "total": 100
     }
    },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 8,
+     "feitos": 9,
      "total": 100
     }
    },
