@@ -1,11 +1,11 @@
 {
- "atualizado": "01/01 02:48",
+ "atualizado": "01/01 03:00",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 01/01 02:40 | mulher | https://youtu.be/4dP5PFHWZoY 29:41-30:35",
+   "texto": "Editando desde 01/01 02:54 | mulher | https://youtu.be/4dP5PFHWZoY 30:47-31:48",
    "orbita": 1,
    "grande": true
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 1.5 · 15 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 5.3 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,12 +109,12 @@
   }
  ],
  "metricas": {
-  "lido": "01/01 01:58",
+  "lido": "01/01 02:54",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
-     "seguidores": 33955,
+     "seguidores": 33956,
      "posts": 555,
      "alcance_dias": [
       {
@@ -143,24 +143,24 @@
       },
       {
        "dia": "31/12",
-       "v": 1820
+       "v": 1892
       }
      ],
-     "alcance7": 7754,
+     "alcance7": 7826,
      "alcance7_ant": 8792,
      "novos7": 49,
      "novos_d1": 0,
-     "views7": 16687,
+     "views7": 16934,
      "views7_ant": 18261,
-     "engajadas7": 512,
-     "d7": -39,
+     "engajadas7": 517,
+     "d7": -38,
      "d7_desde": "25/12"
     },
     "tiktok": {
      "seguidores": 2695,
      "d7": 115,
      "d1": 59,
-     "views7": 8636,
+     "views7": 8715,
      "views7_ant": 16364,
      "views_dias": [
       {
@@ -181,15 +181,15 @@
       },
       {
        "dia": "29/12",
-       "v": 1585
+       "v": 1589
       },
       {
        "dia": "30/12",
-       "v": 2515
+       "v": 2523
       },
       {
        "dia": "31/12",
-       "v": 1240
+       "v": 1307
       }
      ]
     },
@@ -236,16 +236,16 @@
       },
       {
        "dia": "31/12",
-       "v": 3345
+       "v": 3434
       }
      ],
-     "alcance7": 8290,
+     "alcance7": 8379,
      "alcance7_ant": 9081,
      "novos7": 51,
      "novos_d1": 0,
-     "views7": 14252,
+     "views7": 14409,
      "views7_ant": 14421,
-     "engajadas7": 551,
+     "engajadas7": 555,
      "d7": 33,
      "d7_desde": "25/12"
     },
@@ -253,8 +253,8 @@
      "seguidores": 2535,
      "d7": 159,
      "d1": 8,
-     "views7": 8615,
-     "views7_ant": 20679,
+     "views7": 8629,
+     "views7_ant": 20688,
      "views_dias": [
       {
        "dia": "25/12",
@@ -282,7 +282,7 @@
       },
       {
        "dia": "31/12",
-       "v": 1645
+       "v": 1659
       }
      ]
     },
