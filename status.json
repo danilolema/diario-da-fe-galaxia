@@ -1,11 +1,11 @@
 {
- "atualizado": "31/12 21:16",
+ "atualizado": "31/12 21:26",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 31/12 21:07 | mulher | https://youtu.be/I9UBJU9D9jg 22:12-23:00",
+   "texto": "Editando desde 31/12 21:21 | mulher | https://youtu.be/I9UBJU9D9jg 26:26-27:26",
    "orbita": 1,
    "grande": true
   },
@@ -33,28 +33,28 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "45 de 100 hoje · próxima 21:17",
+   "texto": "46 de 100 hoje · próxima 21:17",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "45 de 100 hoje · próxima 21:17",
+   "texto": "46 de 100 hoje · próxima 21:17",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "44 de 100 hoje · próxima 21:11",
+   "texto": "45 de 100 hoje · próxima 21:21",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "44 de 100 hoje · próxima 21:11",
+   "texto": "45 de 100 hoje · próxima 21:21",
    "orbita": 2,
    "grande": true
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "concluiu",
-   "texto": "Carga 1.2 · 17 GB livres",
+   "estado": "trabalhando",
+   "texto": "Carga 2.6 · 17 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,13 +109,13 @@
   }
  ],
  "metricas": {
-  "lido": "31/12 20:22",
+  "lido": "31/12 21:18",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
     "instagram": {
      "seguidores": 33955,
-     "posts": 535,
+     "posts": 540,
      "alcance_dias": [
       {
        "dia": "24/12",
@@ -194,13 +194,13 @@
      ]
     },
     "estoque": {
-     "videos": 24,
+     "videos": 21,
      "carrosseis": 0,
-     "dias_videos": 2.0,
+     "dias_videos": 1.8,
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 45,
+     "feitos": 46,
      "total": 100
     }
    },
@@ -208,7 +208,7 @@
     "nome": "Diário da Fé Mulher",
     "instagram": {
      "seguidores": 18479,
-     "posts": 410,
+     "posts": 414,
      "alcance_dias": [
       {
        "dia": "24/12",
@@ -287,13 +287,13 @@
      ]
     },
     "estoque": {
-     "videos": 23,
+     "videos": 19,
      "carrosseis": 0,
-     "dias_videos": 1.9,
+     "dias_videos": 1.6,
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 44,
+     "feitos": 45,
      "total": 100
     }
    },
