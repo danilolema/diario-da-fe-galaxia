@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01 17:54",
+ "atualizado": "01/01 18:06",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -46,15 +46,15 @@
   },
   {
    "nome": "Instagram Mulher",
-   "estado": "falha",
-   "texto": "14:20 20261231-225550-1ddb789cfd.mp4 | tiktok publicado | instagram erro | https://www.tiktok.com/@diariodafemulher/video/7725898604354866438 | motivo instagra…",
+   "estado": "concluiu",
+   "texto": "9 de 12 hoje · próxima 19:03",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "8 de 12 hoje · próxima 17:52",
+   "texto": "9 de 12 hoje · próxima 19:03",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.7 · 16 GB livres",
+   "texto": "Carga 0.5 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 8,
+     "feitos": 9,
      "total": 12
     }
    },
