@@ -1,11 +1,11 @@
 {
- "atualizado": "31/12 21:50",
+ "atualizado": "31/12 22:02",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 31/12 21:49 | mulher | https://youtu.be/I9UBJU9D9jg 34:29-35:07",
+   "texto": "Editando desde 31/12 21:57 | mulher | https://youtu.be/I9UBJU9D9jg 40:18-41:30",
    "orbita": 1,
    "grande": true
   },
@@ -33,28 +33,28 @@
   {
    "nome": "Instagram Homem",
    "estado": "concluiu",
-   "texto": "49 de 100 hoje · próxima 21:58",
+   "texto": "50 de 100 hoje · próxima 22:08",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "49 de 100 hoje · próxima 21:58",
+   "texto": "50 de 100 hoje · próxima 22:08",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "Instagram Mulher",
    "estado": "concluiu",
-   "texto": "48 de 100 hoje · próxima 21:52",
+   "texto": "49 de 100 hoje · próxima 22:03",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "48 de 100 hoje · próxima 21:52",
+   "texto": "49 de 100 hoje · próxima 22:03",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 4.4 · 17 GB livres",
+   "texto": "Carga 5.7 · 17 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -200,7 +200,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 49,
+     "feitos": 50,
      "total": 100
     }
    },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 48,
+     "feitos": 49,
      "total": 100
     }
    },
