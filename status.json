@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01 14:22",
+ "atualizado": "01/01 14:34",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -25,8 +25,8 @@
   },
   {
    "nome": "Postador",
-   "estado": "trabalhando",
-   "texto": "Publicando agora",
+   "estado": "concluiu",
+   "texto": "Grade rodando nas duas redes",
    "orbita": 1,
    "grande": true
   },
@@ -46,15 +46,15 @@
   },
   {
    "nome": "Instagram Mulher",
-   "estado": "concluiu",
-   "texto": "5 de 12 hoje · próxima 14:20",
+   "estado": "falha",
+   "texto": "14:20 20261231-225550-1ddb789cfd.mp4 | tiktok enviado | instagram erro | motivo instagram: IG não processou: {'id': '17928567342532755', 'status': 'Error: Medi…",
    "orbita": 2,
    "grande": true
   },
   {
    "nome": "TikTok Mulher",
    "estado": "concluiu",
-   "texto": "5 de 12 hoje · próxima 14:20",
+   "texto": "6 de 12 hoje · próxima 15:30",
    "orbita": 2,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.3 · 15 GB livres",
+   "texto": "Carga 0.4 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -293,7 +293,7 @@
      "dias_carrosseis": null
     },
     "grade": {
-     "feitos": 5,
+     "feitos": 6,
      "total": 12
     }
    },
