@@ -1,11 +1,11 @@
 {
- "atualizado": "01/01 04:42",
+ "atualizado": "01/01 04:54",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
    "estado": "trabalhando",
-   "texto": "Editando desde 01/01 04:32 | mulher | https://youtu.be/4dP5PFHWZoY 43:22-44:26",
+   "texto": "Editando desde 01/01 04:48 | mulher | https://youtu.be/4dP5PFHWZoY 45:34-46:32",
    "orbita": 1,
    "grande": true
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 3.8 · 15 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 0.7 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "01/01 03:50",
+  "lido": "01/01 04:46",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "31/12",
-       "v": 2107
+       "v": 2170
       }
      ],
-     "alcance7": 8041,
+     "alcance7": 8104,
      "alcance7_ant": 8792,
      "novos7": 49,
      "novos_d1": 0,
-     "views7": 17284,
+     "views7": 17440,
      "views7_ant": 18261,
-     "engajadas7": 527,
+     "engajadas7": 530,
      "d7": -38,
      "d7_desde": "25/12"
     },
@@ -160,8 +160,8 @@
      "seguidores": 2695,
      "d7": 115,
      "d1": 59,
-     "views7": 8715,
-     "views7_ant": 16364,
+     "views7": 8755,
+     "views7_ant": 16365,
      "views_dias": [
       {
        "dia": "25/12",
@@ -185,11 +185,11 @@
       },
       {
        "dia": "30/12",
-       "v": 2523
+       "v": 2527
       },
       {
        "dia": "31/12",
-       "v": 1307
+       "v": 1343
       }
      ]
     },
@@ -236,16 +236,16 @@
       },
       {
        "dia": "31/12",
-       "v": 3466
+       "v": 3488
       }
      ],
-     "alcance7": 8411,
+     "alcance7": 8433,
      "alcance7_ant": 9081,
      "novos7": 51,
      "novos_d1": 0,
-     "views7": 14493,
+     "views7": 14529,
      "views7_ant": 14421,
-     "engajadas7": 559,
+     "engajadas7": 560,
      "d7": 33,
      "d7_desde": "25/12"
     },
