@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01 17:18",
+ "atualizado": "01/01 17:30",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -40,7 +40,7 @@
   {
    "nome": "TikTok Homem",
    "estado": "concluiu",
-   "texto": "8 de 12 hoje · próxima 17:27",
+   "texto": "8 de 12 hoje · próxima 18:38",
    "orbita": 3,
    "grande": true
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.1 · 16 GB livres",
+   "texto": "Carga 0.8 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
