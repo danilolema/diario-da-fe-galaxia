@@ -1,5 +1,5 @@
 {
- "atualizado": "02/01 04:54",
+ "atualizado": "02/01 05:06",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.2 · 16 GB livres",
+   "texto": "Carga 0.6 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "02/01 04:06",
+  "lido": "02/01 05:02",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,14 +143,14 @@
       },
       {
        "dia": "01/01",
-       "v": 1980
+       "v": 1988
       }
      ],
-     "alcance7": 8427,
+     "alcance7": 8435,
      "alcance7_ant": 9565,
      "novos7": 55,
      "novos_d1": 0,
-     "views7": 17927,
+     "views7": 17960,
      "views7_ant": 19983,
      "engajadas7": 548,
      "d7": -43,
@@ -236,16 +236,16 @@
       },
       {
        "dia": "01/01",
-       "v": 1704
+       "v": 1711
       }
      ],
-     "alcance7": 9168,
+     "alcance7": 9175,
      "alcance7_ant": 8837,
      "novos7": 62,
      "novos_d1": 0,
-     "views7": 15873,
+     "views7": 15883,
      "views7_ant": 14105,
-     "engajadas7": 572,
+     "engajadas7": 573,
      "d7": 26,
      "d7_desde": "26/12"
     },
