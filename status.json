@@ -1,18 +1,18 @@
 {
- "atualizado": "02/01 08:46",
+ "atualizado": "02/01 08:58",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
    "nome": "Editor",
-   "estado": "trabalhando",
-   "texto": "Editando desde 02/01 08:27 | mulher | https://youtu.be/4dP5PFHWZoY 33:22-34:16",
+   "estado": "parada",
+   "texto": "Sem corte novo na última rodada",
    "orbita": 1,
    "grande": true
   },
   {
    "nome": "Aprovação",
-   "estado": "concluiu",
-   "texto": "Nada esperando aprovação",
+   "estado": "esperando",
+   "texto": "2 corte(s) segurado(s) para conferência",
    "orbita": 1,
    "grande": false
   },
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "trabalhando",
-   "texto": "Carga 3.0 · 16 GB livres",
+   "texto": "Carga 1.8 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
