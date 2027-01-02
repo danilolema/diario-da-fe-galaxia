@@ -1,5 +1,5 @@
 {
- "atualizado": "02/01 09:10",
+ "atualizado": "02/01 09:22",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -33,14 +33,14 @@
   {
    "nome": "Instagram Homem",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 09:11",
+   "texto": "0 de 12 hoje · próxima 10:22",
    "orbita": 3,
    "grande": true
   },
   {
    "nome": "TikTok Homem",
    "estado": "parada",
-   "texto": "0 de 12 hoje · próxima 09:11",
+   "texto": "0 de 12 hoje · próxima 10:22",
    "orbita": 3,
    "grande": true
   },
@@ -74,8 +74,8 @@
   },
   {
    "nome": "Servidor",
-   "estado": "trabalhando",
-   "texto": "Carga 2.9 · 16 GB livres",
+   "estado": "concluiu",
+   "texto": "Carga 1.0 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
