@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01 23:16",
+ "atualizado": "01/01 23:26",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "01/01 22:30",
+  "lido": "01/01 23:26",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -253,7 +253,7 @@
      "seguidores": 2552,
      "d7": 176,
      "d1": 17,
-     "views7": 8735,
+     "views7": 8766,
      "views7_ant": 20743,
      "views_dias": [
       {
@@ -274,15 +274,15 @@
       },
       {
        "dia": "29/12",
-       "v": 3635
+       "v": 3644
       },
       {
        "dia": "30/12",
-       "v": 269
+       "v": 271
       },
       {
        "dia": "31/12",
-       "v": 1717
+       "v": 1737
       }
      ]
     },
