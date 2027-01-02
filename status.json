@@ -1,5 +1,5 @@
 {
- "atualizado": "02/01 01:10",
+ "atualizado": "02/01 01:22",
  "central": "Central do Diário da Fé",
  "planetas": [
   {
@@ -75,7 +75,7 @@
   {
    "nome": "Servidor",
    "estado": "concluiu",
-   "texto": "Carga 0.4 · 16 GB livres",
+   "texto": "Carga 0.7 · 16 GB livres",
    "orbita": 1,
    "grande": false
   },
@@ -109,7 +109,7 @@
   }
  ],
  "metricas": {
-  "lido": "02/01 00:22",
+  "lido": "02/01 01:18",
   "canais": {
    "homem": {
     "nome": "Diário da Fé Homem",
@@ -143,16 +143,16 @@
       },
       {
        "dia": "01/01",
-       "v": 1895
+       "v": 1923
       }
      ],
-     "alcance7": 8342,
+     "alcance7": 8370,
      "alcance7_ant": 9565,
      "novos7": 55,
      "novos_d1": 0,
-     "views7": 17754,
+     "views7": 17823,
      "views7_ant": 19983,
-     "engajadas7": 546,
+     "engajadas7": 547,
      "d7": -42,
      "d7_desde": "26/12"
     },
@@ -236,14 +236,14 @@
       },
       {
        "dia": "01/01",
-       "v": 1648
+       "v": 1682
       }
      ],
-     "alcance7": 9112,
+     "alcance7": 9146,
      "alcance7_ant": 8837,
      "novos7": 62,
      "novos_d1": 0,
-     "views7": 15753,
+     "views7": 15823,
      "views7_ant": 14105,
      "engajadas7": 571,
      "d7": 26,
@@ -253,8 +253,8 @@
      "seguidores": 2552,
      "d7": 150,
      "d1": 17,
-     "views7": 9631,
-     "views7_ant": 18284,
+     "views7": 10030,
+     "views7_ant": 18287,
      "views_dias": [
       {
        "dia": "26/12",
@@ -270,7 +270,7 @@
       },
       {
        "dia": "29/12",
-       "v": 3644
+       "v": 3656
       },
       {
        "dia": "30/12",
@@ -278,11 +278,11 @@
       },
       {
        "dia": "31/12",
-       "v": 1737
+       "v": 1741
       },
       {
        "dia": "01/01",
-       "v": 3212
+       "v": 3595
       }
      ]
     },
